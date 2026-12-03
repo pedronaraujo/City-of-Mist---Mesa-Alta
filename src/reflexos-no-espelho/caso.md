@@ -203,14 +203,14 @@ illustration for a tabletop RPG book, noir, suspense, close-up of a hand-sized p
 
 ### Figurantes
 
-- **Rafael, gerente do Aqua Miragem:** quer abafar tudo antes que o hotel vire ponto turístico mórbido.
+- **Otávio, gerente do Aqua Miragem:** quer abafar tudo antes que o hotel vire ponto turístico mórbido.
 - **Dona Célia, camareira do 31º andar:** viu Amir no lobby, não no andar, e ninguém perguntou a ela.
 - **Júlia, recepcionista de Tirésias:** lê para ele o mundo digital em voz alta e protege o patrão como uma leoa.
 - **Duda Prata, jornalista de fofoca:** dona de um portal de celebridades, quer a exclusiva e transmite tudo ao vivo.
 
 **Falas dos figurantes:**
 
-- **Rafael:** "Uma tragédia, claro. Mas a piscina está liberada para os hóspedes desde ontem. A vida continua."
+- **Otávio:** "Uma tragédia, claro. Mas a piscina está liberada para os hóspedes desde ontem. A vida continua."
 - **Dona Célia:** "O rapaz de capuz ficou lá embaixo o tempo todo. Eu passei três vezes com o carrinho. Ele nem subiu."
 - **Júlia:** "O doutor não atende sem hora marcada. Mas para vocês ele deixou recado. Ele sabia que viriam."
 - **Duda Prata:** "Estamos ao vivo, gente! Vocês são da polícia? Da família? Do fandom? Dá um oi para o chat!"
@@ -267,7 +267,7 @@ A galera investiga um "assassinato" e descobre que não houve luta, que o vídeo
 
 #### 1.2 Hotel Aqua Miragem — a suíte e a piscina
 
-**Clima:** luxo silencioso, cheiro de cloro e flores frescas, a piscina de borda infinita brilhando como se não tivesse fim. **Obstáculo:** o gerente Rafael quer abafar tudo e trata qualquer pergunta como ameaça à reputação do hotel.
+**Clima:** luxo silencioso, cheiro de cloro e flores frescas, a piscina de borda infinita brilhando como se não tivesse fim. **Obstáculo:** o gerente Otávio quer abafar tudo e trata qualquer pergunta como ameaça à reputação do hotel.
 
 O hotel tem duas piscinas. Nico caiu na piscina de borda infinita do terraço, alguns andares abaixo da varanda da suíte. A outra fica no rooftop, andares acima, e é lá que acontece a Sessão 3.
 
@@ -275,8 +275,8 @@ O hotel tem duas piscinas. Nico caiu na piscina de borda infinita do terraço, a
 
 **Falas:**
 
-- **Rafael, o gerente:** "Uma tragédia, claro. Mas a piscina está liberada para os hóspedes desde ontem. A vida continua."
-- **Rafael:** "A reserva era corporativa. Não, eu não posso dizer de quem. Política do hotel."
+- **Otávio, o gerente:** "Uma tragédia, claro. Mas a piscina está liberada para os hóspedes desde ontem. A vida continua."
+- **Otávio:** "A reserva era corporativa. Não, eu não posso dizer de quem. Política do hotel."
 - **Dona Célia, a camareira:** "O rapaz de capuz ficou lá embaixo o tempo todo. Eu passei três vezes com o carrinho. Ele nem subiu."
 
 > **Post-it — Dicas**
@@ -547,7 +547,7 @@ A galera encara Tezca, junta as provas da obra forjada e disputa a narrativa no 
 
 ### Camada 3 — "O espelho não mostra. Ele é visto."
 
-> **Resumo:** quatro cenas de preparação e uma grande cena final. As Dicas mostram que Tezca jogou dos dois lados desde o início e que a obra estava planejada antes da morte. Cada prova conquistada abre o espectro Expor a figura no lançamento.
+> **Resumo:** quatro cenas de preparação e uma grande cena final. As Dicas mostram que Tezca jogou dos dois lados desde o início e que a obra estava planejada antes da morte. Cada prova conquistada abre o espectro Exposto do Tezca no lançamento.
 
 #### 3.1 A Galeria Quinto Sol — conversa com o vilão
 
@@ -683,7 +683,7 @@ A obra é a própria revelação, feita de material mundano que qualquer dorment
 >
 > - **A virada de Elisa:** na etapa 3 ela entende que é a obra, e não a parceira. Se a galera plantou sementes antes, ela aceita ajuda aqui.
 > - **Amir** chega por conta própria, como aliado, instável ou ameaça, conforme o relógio de atitude.
-> - **Derrotar a figura:** só provas, testemunhas (Tirésias, Clara) e a própria Elisa sobem Expor a figura.
+> - **Derrotar a figura:** só provas, testemunhas (Tirésias, Clara) e a própria Elisa sobem o espectro Exposto.
 > - **Derrotar a pessoa:** qualquer confronto aberto contra Tezca vira "vândalos atacando o artista", e ele ganha *aclamado*.
 > - Quem controla a mesa da sala técnica controla o que aparece no telão.
 
@@ -715,7 +715,7 @@ illustration for a tabletop RPG book, noir, suspense, quiet analog therapist off
 
 ## As provas da obra forjada
 
-Para cancelar Tezca, os PJs precisam provar ao público que a *Espelho* foi forjada desde o início. Não há contagem fixa: a decisão é narrativa, e as provas abrem o espectro Expor a figura.
+Para cancelar Tezca, os PJs precisam provar ao público que a *Espelho* foi forjada desde o início. Não há contagem fixa: a decisão é narrativa, e as provas abrem o espectro Exposto do Tezca.
 
 | Prova | O que mostra | Onde está | Cena |
 | --- | --- | --- | --- |
@@ -760,132 +760,52 @@ Em qualquer final, ele percebe que foi quem ajudou Nico a "se conhecer". A profe
 
 ## Perigos sociais
 
-Cada Perigo tem uma versão narrativa, para consulta rápida, e um perfil completo. Os espectros usam **travas**: ficam como X (não podem ser afetados) até que os PJs tenham a prova ou estejam na cena certa, para que uma rolagem alta não pule etapas do iceberg. Ajuste os termos para os do seu Guia do MC.
+Os espectros usam **travas**: ficam presos até a galera ter a prova ou estar na cena certa, para que uma rolagem alta não pule etapas do iceberg.
 
-### Teo Tezca
+**Teo Tezca, Tezcatlipoca** (Sessões 2 e 3). *Um anfitrião perfeito, que nunca levanta a voz nem admite nada. Dá a cada pessoa o que ela deseja e cobra depois.*
 
-**Versão narrativa.** Um anfitrião perfeito, que nunca levanta a voz nem admite nada. Dá a cada pessoa o que ela deseja e cobra depois.
+- Espectros: Ferido 3 · Abalado 5 (trava: fechado até a galera confrontá-lo com pelo menos uma prova concreta da manipulação) · Exposto 6 (trava: só abre na cena 3.5 e só sobe com o que a galera mostra de fato, como provas, testemunhas ou a própria Elisa; rolagem alta sem prova não marca nada). Ele não pode ser convencido.
+- Especial, Mártir: sempre que um PJ o fere ou o ataca em público, Tezca ganha a condição Aclamado no mesmo nível. Se Aclamado chegar a 3 antes de Exposto se completar, ele vira mártir.
+- Fortes: gentileza envenenada (dá a um PJ um rótulo tentador, como um acesso ou um contato; usá-lo cria um débito com Tezca); virar a plateia (Desacreditado 2 num PJ diante do público ou da imprensa); os censores (incorpora a galera à obra: Vilão da Narrativa 2 em todos); silenciar uma ponta solta (afasta uma testemunha ou some com uma prova)
+- Fracos: elogiar; convidar; presentear; aparecer onde não era esperado; revelar que sabe algo íntimo sobre um PJ
 
-- Oferece a um PJ exatamente o que ele deseja.
-- Vira a opinião pública contra quem o confronta.
-- Transforma qualquer ataque em parte da obra.
+**Elisa Côrtes, Eco** (Sessões 1 a 3). *Prestativa demais na Sessão 1. Na Sessão 2, uma ameaça que fala com a voz dos outros.*
 
-**Espectros:**
+- Espectros: Ferido 2 · Encurralado 4 (trava: fechado até a cena 2.5; antes disso, ela sempre escapa) · Desmascarado 5 (trava: fechado até a galera ter o vídeo original, na 2.2, ou revistar o santuário, na 2.1; os níveis 4 e 5 só no confronto direto, na 2.5, ou em público, na 3.5) · Convencido 5 (trava: fechado até ela ver os próprios rascunhos expostos, na 3.5)
+- Escalada: na Sessão 1, ela mente, aponta para o Amir, vaza as DMs e "perde" o celular de Nico. Quando a galera começa a desconfiar dela, ela passa ao ataque com a voz.
+- Fortes: com a voz de outro (áudio ou ligação falsa: Enganado 2 ou Incriminado 3 num PJ); esquecida (ela escapa da cena e todos ficam com Não Lembra Dela 1); vazar (a imprensa recebe material novo, e o Amir ou um PJ fica Suspeito 2)
+- Fracos: chorar no momento certo; oferecer ajuda; repetir as últimas palavras de quem fala; mudar de assunto para o Amir; "perder" algo importante
 
-- **Ferir 3**, com o especial Mártir.
-- **Convencer X**, sempre.
-- **Abalar 5.** Fica X até os PJs o confrontarem com pelo menos uma prova concreta da manipulação.
-- **Expor a figura 6.** Fica X até a cena 3.5 e só sobe com o que os PJs mostram de fato: provas, testemunhas, a própria Elisa. Uma rolagem alta sem prova não marca nenhum tier.
+**Amir Neves, Ameínias** (Sessões 1 a 3). *Um cancelado cheio de raiva, que enxerga a Névoa pela primeira vez e carrega uma "espada": a vontade de cobrar o que lhe fizeram.*
 
-**Especial (Mártir):** sempre que um PJ o fere ou o ataca em público, Tezca ganha o status *aclamado* no mesmo nível. Se *aclamado* chegar a 3 ou mais antes de Expor a figura se completar, ele vira mártir.
-
-**Movimentos duros:**
-
-- **Gentileza envenenada:** dá a um PJ uma tag tentadora, como um acesso ou um contato. Usá-la cria um débito com Tezca.
-- **Virar a plateia:** *desacreditado-2* para um PJ diante do público ou da imprensa.
-- **Os censores:** incorpora os PJs à obra. Todos ficam com *vilão da narrativa-2*.
-- **Silenciar uma ponta solta:** afasta uma testemunha ou some com uma prova.
-
-**Movimentos suaves:** elogiar, convidar, presentear, aparecer onde não era esperado, revelar que sabe algo íntimo sobre um PJ.
-
-### Elisa Côrtes
-
-**Versão narrativa.** Na Sessão 1 é prestativa demais. Na Sessão 2 vira uma ameaça que fala com a voz dos outros.
-
-- Fala com a voz de alguém próximo a um PJ.
-- Some sem que ninguém lembre para onde foi.
-- Empurra os PJs de volta para o Amir.
-
-**Escalada:** na Sessão 1, ela é passiva: mente, aponta para o Amir, vaza as DMs e "perde" o celular de Nico. Quando os PJs começam a desconfiar dela, ela passa ao ataque com a voz na Sessão 2.
-
-**Espectros:**
-
-- **Ferir 2.**
-- **Encurralar 4.** Fica X até a cena 2.5; antes disso, ela sempre escapa (Esquecida).
-- **Desmascarar 5.** Fica X até os PJs terem o vídeo original (2.2) ou revistado o santuário (2.1). Os tiers 4 e 5 só podem ser marcados num confronto direto (2.5) ou em público (3.5).
-- **Convencer 5.** Fica X até ela ver os próprios rascunhos expostos (3.5).
-
-**Movimentos duros:**
-
-- **Com a voz de outro:** áudio ou ligação falsa. Dá *enganado-2* ou *incriminado-3* a um PJ.
-- **Esquecida:** ela escapa da cena. Todos ficam com *não lembra dela-1*.
-- **Vazar:** a imprensa recebe material novo, e o Amir ou um PJ ganha *suspeito-2*.
-
-**Movimentos suaves:** chorar no momento certo, oferecer ajuda, repetir as últimas palavras de quem fala, mudar de assunto para o Amir, "perder" algo importante.
-
-### Amir Neves
-
-**Versão narrativa.** Um cancelado cheio de raiva, que enxerga a Névoa pela primeira vez. Carrega uma "espada": a vontade de cobrar o que lhe fizeram. Age conforme o relógio de atitude.
-
-- **Aliado:** conta ao vivo quem Nico era e desvia a performance.
-- **Instável:** hesita, e uma ação dos PJs decide o rumo dele.
-- **Ameaça:** expõe ou ataca Elisa em público.
-
-**Espectros:** Ferir 3 · Acalmar 3 · Conquistar confiança 3 (comece com tiers já marcados conforme o relógio de atitude).
-
-**Movimentos duros:**
-
-- **A espada:** cobra de alguém. Dá *humilhado-3* ou *ferido-2* ao alvo, geralmente a Elisa.
-- **Explodir em público:** dá *escândalo-2* a todos os presentes.
-- **Desabafo ao vivo:** abre uma live sem aviso, o que pode ajudar ou atrapalhar os PJs.
-
-**Movimentos suaves:** duvidar dos PJs, pedir provas, sumir das redes, aparecer sem ser chamado.
+- Espectros: Ferido 3 · Acalmado 3 · Confiante 3 (comece com níveis já marcados conforme o relógio de atitude)
+- Na festa: como aliado, conta ao vivo quem Nico era e desvia a performance; instável, hesita até uma ação da galera decidir o rumo dele; como ameaça, expõe ou ataca Elisa em público.
+- Fortes: a espada (Humilhado 3 ou Ferido 2 no alvo, geralmente a Elisa); explodir em público (Escândalo 2 em todos os presentes); desabafo ao vivo (abre uma live sem aviso, que pode ajudar ou atrapalhar a galera)
+- Fracos: duvidar da galera; pedir provas; sumir das redes; aparecer sem ser chamado
 
 ## Perigos de combate
 
 Estes são os únicos Perigos de combate do caso. Ferir dormentes em público sempre tem custo narrativo.
 
-### Segurança da agência (cena 2.2)
+**Segurança da agência** (cena 2.2). *Experiente e desconfiado. Não sabe nada da Névoa, só sabe que ninguém entra sem autorização.*
 
-**Versão narrativa.** Um segurança experiente e desconfiado. Não sabe nada da Névoa, só sabe que ninguém entra sem autorização. Desconfia e pede identificação, chama reforço ou a polícia, contém o invasor à força.
+- Espectros: Ferido 3 · Enganado 3 · Despistado 2
+- Fortes: conter (Imobilizado 2); chamar a polícia (Procurado 2, e a armadilha da cena 2.3 fica mais perigosa); golpe (Ferido 2)
+- Fracos: fazer ronda; conferir crachás; olhar duas vezes; falar no rádio
 
-**Espectros:** Ferir 3 · Enganar 3 · Despistar 2
+**Multidão de fãs** (cena 1.4). *Dezenas de fãs revoltados, com celulares no alto, transmitindo tudo. Ninguém ali é mau sozinho, mas juntos são perigosos.*
 
-**Movimentos duros:**
+- Espectros: Dispersos 4 · Acalmados 3. Ferir a multidão não resolve: gera Escândalo 3.
+- Fortes: empurra-empurra (Ferido 2 ou Pisoteado 2); viralizar (Exposto 2: o vídeo da galera circula); isolar (Separado 2 de um aliado ou do Amir); invadir o prédio (o Amir corre perigo)
+- Fracos: gritar hashtags; cercar um carro; jogar objetos; cantar o nome de Nico
 
-- **Conter:** *imobilizado-2*.
-- **Chamar a polícia:** *procurado-2*, e a armadilha (cena 2.3) fica mais perigosa.
-- **Golpe:** *ferido-2*.
+**Segurança da exposição** (cenas 3.4 e 3.5). *Equipe profissional, paga para proteger o segredo da obra. Na montagem, numerosa e vigilante; no lançamento, discreta e misturada aos convidados.*
 
-**Movimentos suaves:** fazer ronda, conferir crachás, olhar duas vezes, falar no rádio.
-
-### Multidão de fãs (cena 1.4)
-
-**Versão narrativa.** Dezenas de fãs revoltados, com celulares no alto, transmitindo tudo. Ninguém ali é mau individualmente, mas juntos são perigosos. Avançam contra o prédio ou contra o Amir, filmam tudo e separam os PJs.
-
-**Espectros:** Dispersar 4 · Acalmar 3 · Ferir X (ferir a multidão não resolve; gera *escândalo-3*)
-
-**Movimentos duros:**
-
-- **Empurra-empurra:** *ferido-2* ou *pisoteado-2*.
-- **Viraliza:** *exposto-2*. O vídeo dos PJs circula.
-- **Isolar:** *separado-2* de um aliado ou do Amir.
-- **Invadir:** a multidão entra no prédio e o Amir corre perigo.
-
-**Movimentos suaves:** gritar hashtags, cercar um carro, jogar objetos, cantar o nome de Nico.
-
-### Segurança da exposição (cenas 3.4 e 3.5)
-
-**Versão narrativa.** Uma equipe profissional, paga para proteger o segredo da obra. Na montagem, é numerosa e vigilante; no lançamento, discreta e misturada aos convidados. Ser pego aciona uma consequência narrativa, à escolha do MC conforme a necessidade:
-
-- **Expulsão discreta:** o PJ sai da cena e precisa voltar por outro caminho.
-- **Escândalo:** a briga é filmada, e a Névoa e a imprensa viram os PJs em "radicais contra a arte".
-- **A obra se apropria:** Tezca incorpora os PJs à performance como "os censores".
-
-**Espectros:**
-
-| Cena | Ferir | Enganar | Despistar |
-| --- | --- | --- | --- |
-| Montagem (3.4) | 4 | 4 | 4 |
-| Lançamento (3.5) | 3 | 3 | 3 |
-
-**Movimentos duros:**
-
-- **Flagrante:** a segurança entra em alerta, e todos os espectros de furtividade sobem 1 até o fim da cena.
-- **Conter:** *detido-2*, mais uma consequência narrativa.
-- **Força:** *ferido-2*. No lançamento, cada confronto visível dá *aclamado-1* a Tezca.
-
-**Movimentos suaves:** trocar o turno, revistar bolsas, fechar um acesso, falar baixo no ponto.
+- Espectros na montagem (3.4): Ferido 4 · Enganado 4 · Despistado 4
+- Espectros no lançamento (3.5): Ferido 3 · Enganado 3 · Despistado 3
+- Ser pego aciona uma consequência à escolha da MC: expulsão discreta (o PJ sai da cena e precisa voltar por outro caminho); escândalo (a briga é filmada, e a Névoa e a imprensa viram a galera em "radicais contra a arte"); a obra se apropria (Tezca incorpora a galera à performance como "os censores")
+- Fortes: flagrante (a segurança entra em alerta e os espectros de furtividade sobem 1 até o fim da cena); conter (Detido 2, mais uma consequência); força (Ferido 2; no lançamento, cada confronto visível dá Aclamado 1 a Tezca)
+- Fracos: trocar o turno; revistar bolsas; fechar um acesso; falar baixo no ponto
 
 ## Apêndice: usando este caso com Asas de Cera
 

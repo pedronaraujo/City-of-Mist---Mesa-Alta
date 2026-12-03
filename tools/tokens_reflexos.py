@@ -12,5 +12,5 @@ for n, fac, top in [('teo-tezca', 'obsidiana', .05), ('elisa-cortes', 'noite', .
 tk.emblem('SEGURANÇA', '◉', 'policia', T + 'seguranca-agencia.webp')
 tk.emblem('FÃS', '♥', 'sol', T + 'multidao.webp')
 tk.emblem('EXPOSIÇÃO', '◐', 'obsidiana', T + 'seguranca-exposicao.webp')
-for k, lab in [('rafael', 'RAFAEL'), ('celia', 'DONA CÉLIA'), ('julia', 'JÚLIA'), ('duda', 'DUDA PRATA')]:
+for k, lab in [('otavio', 'OTÁVIO'), ('celia', 'DONA CÉLIA'), ('julia', 'JÚLIA'), ('duda', 'DUDA PRATA')]:
     tk.emblem(lab, lab[0] if k != 'celia' else 'C', 'neutro', T + k + '.webp', glyph_font=tk.ANTON)

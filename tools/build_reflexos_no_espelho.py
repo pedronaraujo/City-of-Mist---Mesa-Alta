@@ -96,11 +96,10 @@ ACTORS = [
           "O artista do ano, dono da Galeria Quinto Sol", "O Espelho Fumegante. Candidato à Mesa Alta.",
           P("Quarentão, terno preto impecável, faixa de tinta preta sobre os olhos nas noites de gala, um pequeno espelho de obsidiana no peito. Anfitrião perfeito, generoso, curioso sobre a galera. Nunca admite nada e nunca levanta a voz.",
             "<strong>Quer:</strong> ser adorado; não precisa de corpo, só de holofotes.",
-            "<strong>Travas:</strong> Abalar fica X até a galera confrontá-lo com pelo menos uma prova concreta da manipulação. Expor a figura fica X até a cena 3.5 e só sobe com o que a galera mostra de fato (provas, testemunhas, a própria Elisa); uma rolagem alta sem prova não marca nenhum nível.",
+            "<strong>Travas:</strong> Abalado fica fechado até a galera confrontá-lo com pelo menos uma prova concreta da manipulação. Exposto só abre na cena 3.5 e só sobe com o que a galera mostra de fato (provas, testemunhas, a própria Elisa); uma rolagem alta sem prova não marca nenhum nível.",
             "<em>“Arte não é crime. É só a parte do crime que a gente aplaude.”</em>"),
-          [("Ferir ou Incapacitar", 3), ("Convencer (X: impossível)", 0), ("Abalar (X até haver prova)", 5),
-           ("Expor a figura (X até a cena 3.5)", 6)],
-          [("custom", "Mártir", "Sempre que um personagem fere ou ataca $name em público, ele ganha a condição [aclamado] no mesmo nível. Se [aclamado] chegar a 3 ou mais antes de Expor a figura se completar, ele vira mártir da censura à arte e sai mais forte."),
+          [("Ferido", 3), ("Abalado (trava: fechado até haver prova)", 5), ("Exposto (trava: só abre na cena 3.5)", 6)],
+          [("custom", "Mártir", "Sempre que um personagem fere ou ataca $name em público, ele ganha a condição [aclamado] no mesmo nível. Se [aclamado] chegar a 3 ou mais antes de Exposto se completar, ele vira mártir da censura à arte e sai mais forte."),
            ("hard", "Gentileza envenenada", "Dá a um personagem um rótulo tentador (um acesso, um contato). Usá-lo cria um débito com $name."),
            ("hard", "Virar a plateia", "[desacreditado-2] para um personagem diante do público ou da imprensa."),
            ("hard", "Os censores", "Incorpora a galera à obra: todos recebem [vilão-da-narrativa-2]."),
@@ -113,10 +112,10 @@ ACTORS = [
           P("Trinta e poucos anos, roupa escura e discreta, crachá da equipe que ninguém lê. Escreveu cada legenda famosa de Nico. Termina as frases repetindo as últimas palavras de quem fala com ela.",
             "<strong>Quer:</strong> manter vivo o Nico que ela inventou, e finalmente ser ouvida. <strong>Tem:</strong> o espelho de obsidiana e o celular de Nico.",
             "<strong>Escalada:</strong> na Sessão 1 é passiva (mente, aponta para o Amir, vaza as DMs, “perde” o celular). Quando a galera desconfia dela, na Sessão 2, passa ao ataque com a voz.",
-            "<strong>Travas:</strong> Encurralar fica X até a cena 2.5. Desmascarar fica X até a galera ter o vídeo original (2.2) ou revistar o santuário (2.1); os níveis 4 e 5 só no confronto direto (2.5) ou em público (3.5). Convencer fica X até ela ver os próprios rascunhos expostos (3.5).",
+            "<strong>Travas:</strong> Encurralado fica fechado até a cena 2.5. Desmascarado fica fechado até a galera ter o vídeo original (2.2) ou revistar o santuário (2.1); os níveis 4 e 5 só no confronto direto (2.5) ou em público (3.5). Convencido fica fechado até ela ver os próprios rascunhos expostos (3.5).",
             "<em>“Esse não era ele. O Nico que vocês conheceram fui eu que escrevi.”</em>"),
-          [("Ferir ou Incapacitar", 2), ("Encurralar (X até a cena 2.5)", 4), ("Desmascarar (travado)", 5),
-           ("Convencer (X até a cena 3.5)", 5)],
+          [("Ferido", 2), ("Encurralado (trava: fechado até a cena 2.5)", 4), ("Desmascarado (trava: ver biografia)", 5),
+           ("Convencido (trava: fechado até a cena 3.5)", 5)],
           [("hard", "Com a voz de outro", "Áudio ou ligação falsa: [enganado-2] ou [incriminado-3] em um personagem."),
            ("hard", "Esquecida", "$name escapa da cena. Todos recebem [não-lembra-dela-1]."),
            ("hard", "Vazar", "A imprensa recebe material novo: Amir ou um personagem recebe [suspeito-2]."),
@@ -128,7 +127,7 @@ ACTORS = [
           P("Namorou Nico em segredo e foi destruído por um vídeo dele. Estava no hotel porque Nico o chamou para pedir desculpas; nunca subiu. Desperta no fim da Sessão 2 e carrega uma “espada”: a vontade de cobrar.",
             "<strong>Relógio de atitude (oculto):</strong> marque desde a cena 1.4. Aliado, instável ou ameaça na festa. Comece os espectros com níveis já marcados conforme o relógio.",
             "<em>“Eu fui cancelado por ele uma vez. Agora sou assassino dele. Pelo menos dessa vez eu sei o motivo.”</em>"),
-          [("Ferir ou Incapacitar", 3), ("Acalmar", 3), ("Conquistar confiança", 3)],
+          [("Ferido", 3), ("Acalmado", 3), ("Confiante", 3)],
           [("hard", "A espada", "$name cobra de alguém: [humilhado-3] ou [ferido-2] no alvo, geralmente a Elisa."),
            ("hard", "Explodir em público", "Todos os presentes recebem [escândalo-2]."),
            ("hard", "Desabafo ao vivo", "Abre uma live sem aviso, que pode ajudar ou atrapalhar a galera."),
@@ -138,7 +137,7 @@ ACTORS = [
           "Cena 2.2: o cofre.",
           P("Experiente e desconfiado. Não sabe nada da Névoa, só sabe que ninguém sobe sem autorização. Perfil próximo de <strong>Tiras / Seguranças</strong> do Guia da MC (cap. 3).",
             "<em>“O escritório está fechado. Ninguém sobe sem autorização da dona Elisa. Dona Elisa? É… a assistente.”</em>"),
-          [("Ferir ou Incapacitar", 3), ("Enganar", 3), ("Despistar", 2)],
+          [("Ferido", 3), ("Enganado", 3), ("Despistado", 2)],
           [("hard", "Conter", "[imobilizado-2]."),
            ("hard", "Chamar a polícia", "[procurado-2], e a armadilha da cena 2.3 fica mais perigosa."),
            ("hard", "Golpe", "[ferido-2]."),
@@ -147,7 +146,7 @@ ACTORS = [
     actor("multidao", "Multidão de fãs", "adv", "multidao", None, "", "Fãs revoltados", "Cena 1.4: o cerco.",
           P("Dezenas de fãs com celulares no alto, transmitindo tudo. Ninguém ali é mau sozinho; juntos são perigosos. Ferir dormentes em público é sempre escândalo.",
             "<em>“Ele destruiu o Nico uma vez, agora terminou o serviço! Todo mundo está vendo!”</em>"),
-          [("Dispersar", 4), ("Acalmar", 3), ("Ferir (X: gera [escândalo-3])", 0)],
+          [("Dispersos", 4), ("Acalmados", 3)],
           [("hard", "Empurra-empurra", "[ferido-2] ou [pisoteado-2]."),
            ("hard", "Viraliza", "[exposto-2]: o vídeo da galera circula."),
            ("hard", "Isolar", "[separado-2] de um aliado ou do Amir."),
@@ -158,7 +157,7 @@ ACTORS = [
           "Equipe de segurança da galeria", "Cena 3.4: segurança pesada.",
           P("Equipe profissional paga para proteger o segredo da obra. Na noite anterior, numerosa e vigilante.",
             "<strong>Ser pego</strong> aciona uma consequência à escolha da MC: expulsão discreta, escândalo ou “os censores”."),
-          [("Ferir ou Incapacitar", 4), ("Enganar", 4), ("Despistar", 4)],
+          [("Ferido", 4), ("Enganado", 4), ("Despistado", 4)],
           [("hard", "Flagrante", "A segurança entra em alerta: os espectros de furtividade sobem 1 até o fim da cena."),
            ("hard", "Conter", "[detido-2], mais uma consequência narrativa."),
            ("hard", "Força", "[ferido-2]."),
@@ -168,7 +167,7 @@ ACTORS = [
           "Equipe de segurança da galeria", "Cena 3.5: volume normal, misturada aos convidados.",
           P("Na festa, discreta e misturada aos convidados. Qualquer confronto visível vira espetáculo.",
             "<strong>Ser pego</strong> aciona uma consequência à escolha da MC: expulsão discreta, escândalo ou “os censores”."),
-          [("Ferir ou Incapacitar", 3), ("Enganar", 3), ("Despistar", 3)],
+          [("Ferido", 3), ("Enganado", 3), ("Despistado", 3)],
           [("hard", "Flagrante", "A segurança entra em alerta: os espectros de furtividade sobem 1 até o fim da cena."),
            ("hard", "Conter", "[detido-2], mais uma consequência narrativa."),
            ("hard", "Força", "[ferido-2]. Cada confronto visível dá [aclamado-1] a Tezca."),
@@ -184,7 +183,7 @@ NPCS = [
     ("clara", "Clara Moura", "clara-moura", "clara-moura", "", "Curadora da Galeria Quinto Sol",
      "Dormente. Montou a Espelho e sabe que o conceito mudou de última hora. Pode testemunhar (prova 5).",
      "<em>“O conceito era outro. Mudou na semana em que ele morreu.”</em>"),
-    ("rafael", "Rafael, gerente do Aqua Miragem", "rafael", None, "", "Gerente do hotel",
+    ("rafael", "Otávio, gerente do Aqua Miragem", "otavio", None, "", "Gerente do hotel",
      "Quer abafar tudo antes que o hotel vire ponto turístico mórbido.", "<em>“A reserva era corporativa. Política do hotel.”</em>"),
     ("celia", "Dona Célia", "celia", None, "", "Camareira do 31º andar",
      "Viu Amir no lobby a noite toda, nunca no andar.", "<em>“O rapaz de capuz ficou lá embaixo o tempo todo.”</em>"),
@@ -497,13 +496,13 @@ for prefix, key in [("Dr. Tiago Resende", "tiresias"), ("Nico Valença", "nico")
     html = re.sub(r"(<h3>" + re.escape(prefix) + r"[^<]*</h3>)", lambda m: m.group(1) + actor_link(key), html, count=1)
 html = html.replace("<h3>Figurantes</h3>", "<h3>Figurantes</h3>" + "".join(
     f'<p class="adc-cap">@UUID[Actor.{A[k_]}]{{{n_}}}</p>' for k_, n_ in
-    [("rafael", "Rafael"), ("celia", "Dona Célia"), ("julia", "Júlia"), ("duda", "Duda Prata")]), 1)
-for title, key in [("<h3>Teo Tezca</h3>", "tezca"), ("<h3>Elisa Côrtes</h3>", "elisa"), ("<h3>Amir Neves</h3>", "amir"),
-                   ("<h3>Segurança da agência (cena 2.2)</h3>", "seg-agencia"), ("<h3>Multidão de fãs (cena 1.4)</h3>", "multidao")]:
-    html = html.replace(title, title + actor_link(key), 1)
-html = html.replace("<h3>Segurança da exposição (cenas 3.4 e 3.5)</h3>",
-                    "<h3>Segurança da exposição (cenas 3.4 e 3.5)</h3>" + actor_link("seg-montagem", "Abrir a ficha (montagem)")
-                    + actor_link("seg-lancamento", "Abrir a ficha (lançamento)"), 1)
+    [("rafael", "Otávio"), ("celia", "Dona Célia"), ("julia", "Júlia"), ("duda", "Duda Prata")]), 1)
+for name, keys in [("Teo Tezca, Tezcatlipoca", [("tezca", "Abrir a ficha")]), ("Elisa Côrtes, Eco", [("elisa", "Abrir a ficha")]),
+                   ("Amir Neves, Ameínias", [("amir", "Abrir a ficha")]), ("Segurança da agência", [("seg-agencia", "Abrir a ficha")]),
+                   ("Multidão de fãs", [("multidao", "Abrir a ficha")]),
+                   ("Segurança da exposição", [("seg-montagem", "Abrir a ficha (montagem)"), ("seg-lancamento", "Abrir a ficha (lançamento)")])]:
+    html = re.sub(r"(<p><strong>" + re.escape(name) + r"</strong>.*?</p>)",
+                  lambda m: m.group(1) + "".join(actor_link(k_, l_) for k_, l_ in keys), html, count=1, flags=re.S)
 # cenas sem arte própria: link direto
 for h4, key in [("1.1 O consultório", "consultorio")]:
     html = re.sub(r"(<h4>" + re.escape(h4) + r"[^<]*</h4>)", lambda m: m.group(1) + link_scene(key), html, count=1)
