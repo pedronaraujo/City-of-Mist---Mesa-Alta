@@ -2672,7 +2672,7 @@
    "_id": "srMR2qWa9a7OzbnR",
    "name": "Rui Ambrosio",
    "type": "threat",
-   "img": "modules/mesa-alta/assets/a-casa-sempre-ganha/tokens/hugo.webp",
+   "img": "modules/mesa-alta/assets/a-casa-sempre-ganha/tokens/rui.webp",
    "folder": "9GCyuoYCHYjYGCJP",
    "sort": 0,
    "system": {
@@ -2703,7 +2703,7 @@
     "actorLink": true,
     "appendNumber": false,
     "texture": {
-     "src": "modules/mesa-alta/assets/a-casa-sempre-ganha/tokens/hugo.webp",
+     "src": "modules/mesa-alta/assets/a-casa-sempre-ganha/tokens/rui.webp",
      "scaleX": 1,
      "scaleY": 1,
      "fit": "contain"
@@ -2956,7 +2956,7 @@
    "_id": "Y2R59cIOkvLgEZti",
    "name": "Dra. Lúcia Barreto",
    "type": "threat",
-   "img": "modules/mesa-alta/assets/a-casa-sempre-ganha/tokens/helena.webp",
+   "img": "modules/mesa-alta/assets/a-casa-sempre-ganha/tokens/lucia.webp",
    "folder": "9GCyuoYCHYjYGCJP",
    "sort": 0,
    "system": {
@@ -2987,7 +2987,7 @@
     "actorLink": true,
     "appendNumber": false,
     "texture": {
-     "src": "modules/mesa-alta/assets/a-casa-sempre-ganha/tokens/helena.webp",
+     "src": "modules/mesa-alta/assets/a-casa-sempre-ganha/tokens/lucia.webp",
      "scaleX": 1,
      "scaleY": 1,
      "fit": "contain"

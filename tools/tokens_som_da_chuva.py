@@ -15,6 +15,6 @@ tk.emblem('FÓLKVANGR', '◉', 'noite', T + 'segurancas-frida.webp')
 tk.emblem('BRUNO', 'B', 'noite', T + 'bruno.webp', glyph_font=tk.ANTON)
 tk.emblem('ARARATE', '▲', 'chuva', T + 'ararate.webp')
 tk.emblem('CORRENTEZA', '≈', 'chuva', T + 'correnteza.webp', gsize=230)
-for k, lab, g in [('enkidou', 'ENKIDU', 'E'), ('otavio', 'OTÁVIO', 'O'), ('sueli', 'SUELI', 'S'),
+for k, lab, g in [('enkidu', 'ENKIDU', 'E'), ('otavio', 'OTÁVIO', 'O'), ('sueli', 'SUELI', 'S'),
                   ('lourival', 'SEU LOURIVAL', 'L'), ('celina', 'DONA CELINA', 'C')]:
-    tk.emblem(lab, g, 'policia' if k == 'enkidou' else 'neutro', T + k + '.webp', glyph_font=tk.ANTON)
+    tk.emblem(lab, g, 'policia' if k == 'enkidu' else 'neutro', T + k + '.webp', glyph_font=tk.ANTON)

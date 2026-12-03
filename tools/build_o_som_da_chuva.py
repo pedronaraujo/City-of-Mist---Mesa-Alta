@@ -179,7 +179,7 @@ NPCS = [
     ("pietra", "Pietra — Pirra", "pietra", "pietra", "Pirra (despertando)", "Enfermeira do posto e da clínica",
      "A ponte. Escondida num bairro que alaga, caçada pela Frida. Sabe o caminho do subsolo. Relógio de atitude: aliada → instável → ameaça.",
      "<em>“Se ninguém cuidar deles, quem vai?”</em>"),
-    ("enkidou", "Detetive Enkidu", "enkidou", None, "", "Detetive responsável pelo caso",
+    ("enkidou", "Detetive Enkidu", "enkidu", None, "", "Detetive responsável pelo caso",
      "Viu a banheira, sabe que não foi acidente e foi mandada arquivar. Não pode registrar Mythos como prova.",
      "<em>“Torneira fechada. Banheira cheia. Água de rio. Me explica.”</em>"),
     ("otavio", "Otávio Brandt", "otavio", None, "", "Editor do jornal",

@@ -17,7 +17,7 @@ tk.emblem('MÊNADES', '❦', 'vinho', T + 'menades.webp', gsize=230)
 tk.emblem('SEGURANÇA', '◉', 'cego', T + 'segurancas-plaut.webp')
 tk.emblem('FÚRIA DO RIO', '⚑', 'ouro', T + 'torcida.webp')
 tk.emblem('BRANDÃO', '$', 'noite', T + 'brandao.webp', glyph_font=tk.ANTON)
-for k, lab, g, fac in [('hugo', 'RUI', 'R', 'neutro'), ('wellington', 'WELLINGTON', 'W', 'neutro'),
+for k, lab, g, fac in [('rui', 'RUI', 'R', 'neutro'), ('wellington', 'WELLINGTON', 'W', 'neutro'),
                        ('epidauro', 'DR. EPIDAURO', 'E', 'neutro'), ('tavares', 'TAVARES', 'T', 'policia'),
-                       ('helena', 'DRA. LÚCIA', 'L', 'policia')]:
+                       ('lucia', 'DRA. LÚCIA', 'L', 'policia')]:
     tk.emblem(lab, g, fac, T + k + '.webp', glyph_font=tk.ANTON)

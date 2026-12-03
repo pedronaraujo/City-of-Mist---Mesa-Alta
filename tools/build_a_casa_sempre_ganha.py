@@ -182,7 +182,7 @@ NPCS = [
     ("fabio", "Fábio Junco", "fabio-junco", "fabio-junco", "", "Assistente pessoal de Victor",
      "O “barbeiro” do mito: grava áudios anônimos no aplicativo Juncos. Quer que Victor saia dessa vivo.",
      "<em>“Ele ganhou tudo e não tem nada. Vocês entendem isso?”</em>"),
-    ("hugo", "Rui Ambrosio", "hugo", None, "", "Preparador físico do Pactolo",
+    ("hugo", "Rui Ambrosio", "rui", None, "", "Preparador físico do Pactolo",
      "Suspeito plantado: dava suplementos importados sem registro, irregulares mas inofensivos.",
      "<em>“Era só vitamina! Eu dou para o time inteiro!”</em>"),
     ("wellington", "Wellington Souza", "wellington", None, "", "Garçom do buffet",
@@ -193,7 +193,7 @@ NPCS = [
      "<em>“Eu assino embaixo: aquele coração não tinha nada.”</em>"),
     ("tavares", "Marcos Tavares", "tavares", None, "", "Prefeito eleito",
      "Político medíocre e dormente, comprado pela Mesa.", "<em>“Foi uma tragédia, mas a cidade precisa seguir em frente.”</em>"),
-    ("helena", "Dra. Lúcia Barreto", "helena", None, "", "Juíza do processo da Cornucópia Bet",
+    ("helena", "Dra. Lúcia Barreto", "lucia", None, "", "Juíza do processo da Cornucópia Bet",
      "Pode ser salva na cena 2.5, mas é afastada por saúde. Salva, vira testemunha contra Plaut.",
      "<em>“Não me importa quem é o dono. Fraude é fraude.”</em>"),
 ]

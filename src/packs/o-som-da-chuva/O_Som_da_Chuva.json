@@ -2699,7 +2699,7 @@
    "_id": "Nu7kBXIWyO8F2DHa",
    "name": "Detetive Enkidu",
    "type": "threat",
-   "img": "modules/mesa-alta/assets/o-som-da-chuva/tokens/enkidou.webp",
+   "img": "modules/mesa-alta/assets/o-som-da-chuva/tokens/enkidu.webp",
    "folder": "UZEuUU8n0HzartEi",
    "sort": 0,
    "system": {
@@ -2730,7 +2730,7 @@
     "actorLink": true,
     "appendNumber": false,
     "texture": {
-     "src": "modules/mesa-alta/assets/o-som-da-chuva/tokens/enkidou.webp",
+     "src": "modules/mesa-alta/assets/o-som-da-chuva/tokens/enkidu.webp",
      "scaleX": 1,
      "scaleY": 1,
      "fit": "contain"
