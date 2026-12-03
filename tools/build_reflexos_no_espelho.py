@@ -136,7 +136,7 @@ ACTORS = [
            ("soft", "Sem ser chamado", "$name aparece sem ser chamado.", True)], disposition=0),
     actor("seg-agencia", "Segurança da agência", "adv", "seguranca-agencia", None, "", "Segurança noturno",
           "Cena 2.2: o cofre.",
-          P("Experiente e desconfiado. Não sabe nada da Névoa, só sabe que ninguém sobe sem autorização. Perfil próximo de <strong>Tiras / Seguranças</strong> do Guia da MC (cap. 3).",
+          P("Experiente e desconfiado. Não sabe nada da Névoa, só sabe que ninguém sobe sem autorização. Perfil próximo de <strong>Tiras / Seguranças</strong> do Guia do MC (cap. 3).",
             "<em>“O escritório está fechado. Ninguém sobe sem autorização da dona Elisa. Dona Elisa? É… a assistente.”</em>"),
           [("Ferir ou Incapacitar", 3), ("Enganar", 3), ("Despistar", 2)],
           [("hard", "Conter", "[imobilizado-2]."),
@@ -427,6 +427,7 @@ md = re.sub(r"^\*\*Estilo visual:\*\*.*\n", "", md, flags=re.M)
 md = re.sub(r" Os \*\*Post-its de Dicas\*\*.*?Todo o resto é só para você\.",
             " Os **Post-its de Dicas** listam o que cada cena pode revelar. Todo o resto é só para você.", md)
 md = re.sub(r"^\*Um caso de City of Mist.*?\*\n", "", md, flags=re.M)
+md = md.split("\n## Créditos")[0]
 
 PORTRAITS = {"dr-tiago-resende", "nico-valenca", "elisa-cortes", "teo-tezca", "amir-neves", "clara-moura", "o-espelho-de-obsidiana"}
 ART_SCENE = {"a-piscina-de-borda-infinita-ambientacao": "piscina", "a-vigilia-ambientacao": "vigilia", "o-cerco-ambientacao": "cerco",

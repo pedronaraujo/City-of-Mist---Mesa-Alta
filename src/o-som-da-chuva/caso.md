@@ -45,13 +45,13 @@ Elias Lil passou a vida ouvindo o que ninguém contava. No começo era um dom: a
 
 Foi o Prof. Natan Arcanjo quem o mandou às Águas de Jade. O professor conhece os mitos e sabe que um dilúvio é sempre a mesma história contada em outra língua. Madame Jade, a intermediária que sabe quem resolve qualquer problema, ouviu o pedido do Elias ("quero que a cidade se cale") e respondeu que a pessoa certa era ela mesma. O pacto foi simples: a chuva cai até que Elias peça que pare. Sob a chuva, a cidade se recolhe, fecha as janelas e fala baixo.
 
-O Natan não queria o silêncio. Queria a enchente. Com os bairros baixos alagando, ele abriu o Residencial Monte Ararate e virou o herói da cidade. Embaixo, famílias dormentes de verdade. Em cima, de acesso restrito, a sua coleção: casais de Portais de mitos equivalentes, dois de cada espécie. No posto de saúde do residencial, exames de rotina coletam o material desses casais. Uma van leva tudo ao Instituto Fólkvangr, a clínica da Dra. Frida Vanir, onde os primeiros bebês já nasceram. O Natan quer provar que dois mitos iguais geram um terceiro. A Frida quer um exército para proteger o Odin, que não sabe de nada.
+O Natan não queria o silêncio. Queria a enchente. Com os bairros baixos alagando, ele abriu o Residencial Monte Ararate e virou o herói da cidade. Embaixo, famílias dormentes de verdade. Em cima, de acesso restrito, a sua coleção: casais de Portais de mitos equivalentes, dois de cada espécie. No posto de saúde do residencial, exames de rotina coletam o material desses casais. Uma van leva tudo ao Instituto Fólkvangr, a clínica da Dra. Frida Vanir, onde os primeiros bebês já nasceram. O Natan e a Frida se conheceram num jantar beneficente organizado pela agência de Lucas Laufer, que adora apresentar pessoas. O Natan quer provar que dois mitos iguais geram um terceiro. A Frida quer um exército para proteger o Odin, que, até onde ela sabe, não sabe de nada.
 
 No dia 31, a enfermeira Pietra, transferida do posto para a clínica, chorou numa sala fechada e disse à Dra. Frida que não aguentava mais. Do outro lado da cidade, Elias ouviu cada palavra. Entendeu o que a chuva estava alimentando e decidiu voltar às Águas de Jade para pedir que ela parasse. Escreveu isso no caderno. A Frida, que sentiu algo errado na conversa, contou ao Natan.
 
 Na noite do dia 32, antes que Elias saísse de casa, o Natan foi até ele como amigo preocupado. Afogou-o na banheira. Depois encheu a banheira de novo com água da chuva tirada de um bueiro (turva, com cheiro de rio) e fechou as torneiras: a assinatura de uma deusa da água, para quem souber ler. Levou o último caderno. Os outros, deixou para trás.
 
-No dia 34 o caso foi arquivado. Faltavam provas, e sobrava pressão: muita gente exposta pela coluna ganhou com a morte, e os cadernos vazados transformaram cada furo do Elias em delírio. A detetive Enkidou viu a banheira e sabe o que viu, mas não pode registrar Mythos como prova. No dia 35, ela começa a chamar gente de fora.
+No dia 34 o caso foi arquivado. Faltavam provas, e sobrava pressão: muita gente exposta pela coluna ganhou com a morte, e os cadernos vazados transformaram cada furo do Elias em delírio. A detetive Enkidu viu a banheira e sabe o que viu, mas não pode registrar Mythos como prova. No dia 35, ela começa a chamar gente de fora.
 
 ### Quem é quem
 
@@ -62,7 +62,7 @@ No dia 34 o caso foi arquivado. Faltavam provas, e sobrava pressão: muita gente
 | Prof. Dr. Natan Arcanjo | Noé | O assassino. Benfeitor público e colecionador de Mythos |
 | Dra. Frida Vanir | Freyja | Cúmplice. Gera bebês em laboratório para um exército |
 | Pietra | Pirra (despertando) | A ponte. Enfermeira escondida, caçada pela Frida |
-| Detetive Enkidou | — | Ponto de partida. Caso arquivado, mãos atadas |
+| Detetive Enkidu | — | Ponto de partida. Caso arquivado, mãos atadas |
 
 ### Linha do tempo
 
@@ -75,7 +75,7 @@ No dia 34 o caso foi arquivado. Faltavam provas, e sobrava pressão: muita gente
 | 32 (noite) | Natan afoga o Elias e monta a cena. Leva o último caderno |
 | 33 | Pietra sabe da morte, entende a ligação e foge. A Frida manda procurá-la |
 | 34 | Caso arquivado. Cadernos vazam como "palavras de um louco" |
-| **35** | **A Enkidou chama os PJs. O caso começa** |
+| **35** | **A Enkidu chama os PJs. O caso começa** |
 | 40 | As portas do Residencial se fecham. Sem o pedido do Elias, a chuva não para nunca |
 
 ### O iceberg
@@ -154,7 +154,7 @@ illustration for a tabletop RPG book, noir, suspense, portrait of a man in his s
 
 ### Dra. Frida Vanir — a cientista do Fólkvangr
 
-Quarenta e poucos anos, alta, cabelo claro preso, jaleco impecável por cima de roupa cara. Diretora do Instituto Fólkvangr, clínica de reprodução premiada. Encantadora com pacientes, fria com funcionários. **Mythos:** Freyja, deusa da fertilidade que fica com metade dos mortos em batalha, enquanto o Odin leva a outra metade. **Quer:** um exército com Mythos para proteger o Odin de uma queda que ela teme. Ele não sabe e não aprovaria. **Tem:** o laboratório no subsolo, incubadoras onde o Mythos dela acelera a gestação para semanas, os primeiros bebês, seguranças particulares e gente procurando a Pietra. **Como interpretar:** sedutora, objetiva, general disfarçada de médica. Trata os bebês como "o futuro". O ponto fraco dela é o Odin: só a ideia de ele descobrir a faz hesitar.
+Quarenta e poucos anos, alta, cabelo claro preso, jaleco impecável por cima de roupa cara. Diretora do Instituto Fólkvangr, clínica de reprodução premiada. Encantadora com pacientes, fria com funcionários. **Mythos:** Freyja, deusa da fertilidade que fica com metade dos mortos em batalha, enquanto o Odin leva a outra metade. **Quer:** um exército com Mythos para proteger o Odin de uma queda que ela teme. Ela acredita que ele não sabe e não aprovaria. **Tem:** o laboratório no subsolo, incubadoras onde o Mythos dela acelera a gestação para semanas, os primeiros bebês, seguranças particulares e gente procurando a Pietra. **Como interpretar:** sedutora, objetiva, general disfarçada de médica. Trata os bebês como "o futuro". O ponto fraco dela é o Odin: só a ideia de ele descobrir a faz hesitar.
 
 **Falas da Frida:**
 
@@ -190,11 +190,11 @@ Trinta anos, cansada, cabelo molhado o tempo todo, uniforme de enfermagem por ba
 illustration for a tabletop RPG book, noir, suspense, portrait of a tired woman around thirty with wet hair, nurse scrubs under a soaked raincoat, standing in a dim doorway of a run-down flooded house, wary expression --ar 2:3
 ```
 
-### Detetive Enkidou
+### Detetive Enkidu
 
-A detetive responsável pelo caso. Viu a banheira, sabe que não foi acidente e foi mandada arquivar. Entra no caso como ponte para os PJs: chama, abre portas por fora da polícia e recebe as provas mundanas no final. Use a sua versão da Enkidou, ou uma detetive da sua mesa, com outro nome.
+A detetive responsável pelo caso. Viu a banheira, sabe que não foi acidente e foi mandada arquivar. Entra no caso como ponte para os PJs: chama, abre portas por fora da polícia e recebe as provas mundanas no final. Use a sua versão da Enkidu, ou uma detetive da sua mesa, com outro nome. Se ela terminou o Asas de Cera foragida, ela investiga por fora: sem distintivo, chama os PJs por conta própria e não abre nenhuma porta oficial. Os PJs entram nos lugares por conta deles.
 
-**Falas da Enkidou:**
+**Falas da Enkidu:**
 
 - "Oficialmente, esse caso não existe. Extraoficialmente, preciso de vocês."
 - "Torneira fechada. Banheira cheia. Água de rio. Me explica."
@@ -210,18 +210,18 @@ A detetive responsável pelo caso. Viu a banheira, sabe que não foi acidente e 
 
 ## Ganchos para os PJs
 
-Cada PJ chega por um caminho diferente: pela detetive Enkidou ou pelo próprio Elias, antes ou depois de morrer. Os ganchos convergem no apartamento do Elias, na manhã do dia 35.
+Cada PJ chega por um caminho diferente: pela detetive Enkidu ou pelo próprio Elias, antes ou depois de morrer. Os ganchos convergem no apartamento do Elias, na manhã do dia 35.
 
 | Gancho | Ligação | Como chega |
 | --- | --- | --- |
-| Dívida | A Enkidou já livrou o PJ de uma acusação | "Lembra daquela vez? Preciso que você olhe uma banheira comigo." |
-| A chuva | O PJ já investigava a chuva que não para | A Enkidou o chama: "Você vive dizendo que essa chuva não é normal. Vem ver a água dessa banheira." |
+| Dívida | A Enkidu já livrou o PJ de uma acusação | "Lembra daquela vez? Preciso que você olhe uma banheira comigo." |
+| A chuva | O PJ já investigava a chuva que não para | A Enkidu o chama: "Você vive dizendo que essa chuva não é normal. Vem ver a água dessa banheira." |
 | Recado do morto | O Elias ouviu o PJ dias antes | Mensagem de voz do dia 31: "Eu ouvi você. Você entende dessas coisas. Preciso de ajuda." |
 | Caderno pelo correio | O Elias despachou algo antes de morrer | Chega uma página arrancada de caderno, com o nome do PJ e a frase "Águas de Jade. Pedir que pare." |
 | Ligação com a vítima | Ex-fonte, vizinho antigo ou terapeuta do sono do Elias | Não acredita em acidente: "Ele tinha pavor de banheira. Tomava banho de chuveiro com a porta aberta." |
 | Profecia cumprida | O PJ sonhou, semanas antes, com um homem afogado numa banheira enquanto chovia | Vê a notícia e reconhece o banheiro do sonho |
 | Aviso | Alguém não quer o PJ perto do caso | Bilhete sem assinatura: "Deixe o afogado em paz." É o aviso que desperta a curiosidade |
-| Família | Um parente do PJ está na fila do Residencial Monte Ararate | A Enkidou liga: o nome do parente aparece num dos cadernos vazados do Elias |
+| Família | Um parente do PJ está na fila do Residencial Monte Ararate | A Enkidu liga: o nome do parente aparece num dos cadernos vazados do Elias |
 
 Um PJ Portal de um deus da chuva tem um gancho próprio: veja o *Adendo* no fim do caso.
 
@@ -239,14 +239,14 @@ illustration for a tabletop RPG book, noir, suspense, a detective's cluttered de
 
 #### 1.1 Apartamento do Elias — a banheira
 
-**Clima:** apartamento abafado, cheiro de papel molhado, fita policial rasgada na porta. **Obstáculo:** o lugar está lacrado; a Enkidou só pode deixá-los entrar por pouco tempo, e o porteiro está de olho.
+**Clima:** apartamento abafado, cheiro de papel molhado, fita policial rasgada na porta. **Obstáculo:** o lugar está lacrado; a Enkidu só pode deixá-los entrar por pouco tempo, e o porteiro está de olho.
 
 > **Leia em voz alta:** A fita amarela já está descolando com a umidade. Lá dentro, pilhas de cadernos tomam a mesa, o sofá, o chão. Nenhum barulho, só a chuva na janela. A detetive empurra a porta do banheiro: a banheira continua cheia, de uma água turva que ninguém esvaziou.
 
 **Falas:**
 
-- **Enkidou:** "Torneira fechada. Banheira cheia. Água de rio. Me explica."
-- **Enkidou:** "O laudo diz que ele escorregou. O chefe diz que é pra esquecer."
+- **Enkidu:** "Torneira fechada. Banheira cheia. Água de rio. Me explica."
+- **Enkidu:** "O laudo diz que ele escorregou. O chefe diz que é pra esquecer."
 - **Seu Lourival:** "A água do prédio tava cortada desde as dez. Eu mesmo fechei o registro."
 
 > **Post-it — Dicas**
@@ -280,7 +280,7 @@ illustration for a tabletop RPG book, noir, suspense, a small cluttered apartmen
 > **Post-it — Dicas**
 >
 > - Os cadernos vazados chegaram sem remetente, no dia 33. Quem os entregou queria desacreditar o Elias.
-> - A coluna do Elias, semanas antes da chuva: "Alguém nesta cidade prometeu me dar silêncio."
+> - A coluna do Elias, dias antes da chuva: "Alguém nesta cidade prometeu me dar silêncio."
 > - A lista dos expostos nos últimos meses: vereadores, empresários, uma socialite. Bom material para 1.3.
 > - Um rascunho não publicado, dia 31: "Ouvi uma conversa numa clínica. Ainda não sei o que é."
 
@@ -389,7 +389,7 @@ illustration for a tabletop RPG book, noir, suspense, an elegant indoor bathhous
 >
 > - O Natan se apresenta como amigo e "conselheiro" do Elias. É gentil demais e faz perguntas demais sobre os PJs.
 > - Trava: nada liga o Natan ao crime nesta sessão. Ele é só o benfeitor da TV.
-> - **Prova: página arrancada do caderno 48**, achada no bolso do terno do morto pela vizinha: "A enfermeira chorando com a doutora. Ouvi tudo."
+> - **Prova: página arrancada do caderno 48**, achada pela vizinha no bolso do casaco que ficou pendurado atrás da porta do banheiro: "A enfermeira chorando com a doutora. Ouvi tudo."
 > - O bilhete do Aviso foi deixado por alguém da equipe da Frida, de luvas. Ninguém viu quem.
 
 **Saídas:** gancho para a Sessão 2. Quem é a enfermeira? (2.1) O que a Madame Jade esconde? (2.2) Por que o professor sabia tanto? (2.3)
@@ -423,7 +423,7 @@ As cenas não têm ordem fixa. A 2.1 e a 2.2 costumam vir primeiro; a 2.3 depend
 
 > **Post-it — Dicas**
 >
-> - Para achá-la: a página do caderno 48 menciona "a enfermeira do posto do morro"; vizinhos falam da "moça de uniforme que chegou há três dias".
+> - Para achá-la: a página do caderno 48 menciona "a enfermeira do posto do morro"; vizinhos falam da "moça de uniforme que chegou há quatro dias".
 > - **Prova: o depoimento da Pietra.** No dia 31 ela disse à Dra. Frida, numa sala fechada, que não aguentava mais. A Frida perguntou se alguém mais sabia.
 > - Ela conta do posto de saúde, da van e de um subsolo com incubadoras. Trava: só descreve o subsolo depois que confia nos PJs; só os leva até lá na Sessão 3.
 > - Seixos e pedras lisas aparecem no chão perto dela. Para Portais: algo nela está acordando.
@@ -474,14 +474,14 @@ illustration for a tabletop RPG book, noir, suspense, a small private room in an
 
 #### 2.3 Sala do professor — a parede dos pares
 
-**Clima:** universidade vazia por causa da enchente, corredores escuros, um gabinete com luz acesa. **Obstáculo:** entrar sem autorização; a Enkidou pode ajudar, mas arrisca o distintivo.
+**Clima:** universidade vazia por causa da enchente, corredores escuros, um gabinete com luz acesa. **Obstáculo:** entrar sem autorização; a Enkidu pode ajudar, mas arrisca o distintivo.
 
 > **Leia em voz alta:** O prédio de Humanidades está fechado há semanas. No terceiro andar, o gabinete do professor tem a porta encostada. Livros do chão ao teto, uma janela alta e, cobrindo a parede inteira, um painel de fotos e fichas ligadas por barbantes.
 
 **Falas:**
 
-- **Enkidou:** "O pedido pra arquivar veio de um telefonema. Do gabinete do reitor. Que almoça com o professor toda sexta."
-- **Enkidou:** "Se vocês acharem algo aqui, eu nunca estive aqui."
+- **Enkidu:** "O pedido pra arquivar veio de um telefonema. Do gabinete do reitor. Que almoça com o professor toda sexta."
+- **Enkidu:** "Se vocês acharem algo aqui, eu nunca estive aqui."
 
 > **Post-it — Dicas**
 >
@@ -579,7 +579,7 @@ illustration for a tabletop RPG book, noir, suspense, a small meeting room turne
 > - **Prova: fichas dos casais.** Cada ficha tem um campo "espécie" com nomes de mitos e um par indicado.
 > - O nome riscado na escala é o da Pietra.
 > - Caixas térmicas com a etiqueta do Instituto Fólkvangr. Horário da van: 3h.
-> - Prova mundana para a Enkidou: coleta de material genético sem consentimento informado.
+> - Prova mundana para a Enkidu: coleta de material genético sem consentimento informado.
 
 **Saídas:** van na madrugada (3.2).
 
@@ -665,7 +665,7 @@ illustration for a tabletop RPG book, noir, suspense, the luxurious reception of
 > - Uma sala de estratégia: mapas da cidade, uma lista de "ameaças ao Pai de Todos" e a palavra *Ragnarök* num quadro branco.
 > - A gestação é acelerada pelo Mythos da Frida: semanas em vez de meses. Os bebês são bebês, frágeis e reais.
 > - Combate possível com a segurança. A Pietra se recusa a sair sem um plano para os bebês.
-> - Prova mundana para a Enkidou: experimentos genéticos sem autorização e registros falsificados.
+> - Prova mundana para a Enkidu: experimentos genéticos sem autorização e registros falsificados.
 
 **Saídas:** confronto com a Frida (3.5), Águas de Jade (4.1).
 
@@ -698,6 +698,7 @@ illustrated top-down orthographic battlemap for a tabletop RPG, a secret undergr
 >
 > - A alavanca: ameaçar contar ao Odin. Isso move o relógio de atitude dela mais do que qualquer rolagem.
 > - Ela confirma que contou ao Natan sobre a conversa da Pietra, e que não sabia que ele ia matar. É meia verdade.
+> - Se perguntada como conheceu o professor: "Num jantar beneficente da agência do Laufer. Ele adora apresentar pessoas." (rastro para campanhas; ver o Apêndice).
 > - Pressionada certo, ela trai o Natan: entrega o álibi falso dele e o horário em que ele saiu na noite do dia 32.
 > - **Prova: o depoimento da Frida**, se ela trair o Natan.
 > - Trava: ela nunca entrega os bebês. Os bebês são decididos no clímax e no epílogo.
@@ -761,7 +762,7 @@ illustration for a tabletop RPG book, noir, suspense, an empty elegant bathhouse
 > - Derrotar a figura, não o homem: expor o Natan diante das câmeras com provas mundanas, abrir os blocos de cima para a imprensa ou fazer a Frida falar em público.
 > - Atacar o Natan sem provas: a multidão o protege, e ele sai herói. Combate com moradores e seguranças.
 > - Se a Madame Jade aceitou o pedido, a chuva para aqui, diante de todos. Se estiver vingativa, a água sobe o morro atrás do Natan, e os casais dos blocos de cima estão no caminho.
-> - Os PJs decidem: abrir os portões para todos, deixar a arca fechar ou entregar o Natan à Enkidou.
+> - Os PJs decidem: abrir os portões para todos, deixar a arca fechar ou entregar o Natan à Enkidu.
 > - Ver *Relógios e finais possíveis*.
 
 **Saídas:** epílogo (4.3).
@@ -790,7 +791,7 @@ illustrated top-down orthographic battlemap for a tabletop RPG, the entrance of 
 >
 > - **Os bebês:** o que a cidade faz com eles? Um destino possível: o Instituto Fólkvangr vira um centro de adoção, talvez dirigido pela Pietra, que desperta de vez como a mãe de uma humanidade nova.
 > - **O Elias:** com o caso reaberto, as reportagens dele voltam a valer. A vereadora e outros perdem a proteção.
-> - **A Enkidou:** reabre o caso, ou perde o distintivo tentando.
+> - **A Enkidu:** reabre o caso, ou perde o distintivo tentando.
 > - **A Frida:** se escapou, o Odin pode acabar sabendo (ver *Apêndice*).
 > - **Os casais dos blocos de cima:** livres, perdidos ou ainda na coleção, conforme o clímax.
 
@@ -802,20 +803,20 @@ illustration for a tabletop RPG book, noir, suspense, a flooded city at early mo
 
 ## Provas, relógios e finais possíveis
 
-O caso tem duas vitórias separadas. **A chuva para** quando a Madame Jade recebe a prova do assassinato e o pedido do Elias. **O Natan cai** quando a Enkidou recebe provas mundanas suficientes para reabrir o caso. Não há contagem fixa: o MC decide, pela narrativa, quando as provas bastam.
+O caso tem duas vitórias separadas. **A chuva para** quando a Madame Jade recebe a prova do assassinato e o pedido do Elias. **O Natan cai** quando a Enkidu recebe provas mundanas suficientes para reabrir o caso. Não há contagem fixa: o MC decide, pela narrativa, quando as provas bastam.
 
 ### Provas do crime
 
 | Prova | Onde | Serve para |
 | --- | --- | --- |
-| A água da banheira (de bueiro, registro fechado) | 1.1 | Jade: assinatura falsa. Enkidou: não foi acidente |
+| A água da banheira (de bueiro, registro fechado) | 1.1 | Jade: assinatura falsa. Enkidu: não foi acidente |
 | Página arrancada do caderno 48 | 1.6 | Liga a morte à enfermeira e à doutora |
-| Depoimento da Pietra | 2.1 | Jade e Enkidou: o motivo e a ligação com a clínica |
-| Caderno 48 na gaveta do professor | 2.3 | Jade: as palavras do Elias. Enkidou: o Natan estava com o caderno do morto |
-| E-mails da pressão para arquivar | 2.3 | Enkidou: obstrução |
-| Fichas dos casais com o campo "espécie" | 3.1 | Enkidou: coleta sem consentimento |
-| Prontuários dos bebês | 3.4 | Enkidou: experimentos ilegais |
-| Depoimento da Frida | 3.5 | Enkidou: álibi falso e horário do Natan na noite do crime |
+| Depoimento da Pietra | 2.1 | Jade e Enkidu: o motivo e a ligação com a clínica |
+| Caderno 48 na gaveta do professor | 2.3 | Jade: as palavras do Elias. Enkidu: o Natan estava com o caderno do morto |
+| E-mails da pressão para arquivar | 2.3 | Enkidu: obstrução |
+| Fichas dos casais com o campo "espécie" | 3.1 | Enkidu: coleta sem consentimento |
+| Prontuários dos bebês | 3.4 | Enkidu: experimentos ilegais |
+| Depoimento da Frida | 3.5 | Enkidu: álibi falso e horário do Natan na noite do crime |
 
 ### Relógios
 
@@ -843,53 +844,53 @@ Cada perigo social tem uma **trava**: um espectro que fica bloqueado até os PJs
 
 **Madame Jade, a intermediária**
 
-- *Espectros:* Convencida-4 (parar a chuva), Fala-2 (revelar o pacto), Vingativa-3.
+- *Espectros:* Convencida 4 (parar a chuva) · Fala 2 (revelar o pacto) · Vingativa 3
 - *Trava:* Fala só avança a partir da Sessão 2 e com a amostra da banheira. Convencida só completa com a prova do assassinato e o caderno 48.
 - *Movimentos suaves:* cobrar um favor em troca de informação; apresentar os PJs a alguém que vai cobrar depois.
 - *Movimentos duros:* encerrar a conversa e fechar as Águas de Jade para eles; avançar Vingativa e partir sozinha atrás do Natan.
 
 **Prof. Natan Arcanjo, o benfeitor**
 
-- *Espectros:* Desmascarado-5 (diante da cidade), Suspeita (relógio do Natan).
+- *Espectros:* Desmascarado 5 (diante da cidade) · Suspeita (relógio do Natan)
 - *Trava:* Desmascarado não passa de 2 antes do clímax. Acima disso, só com provas mundanas mostradas em público.
 - *Movimentos suaves:* ler o Mythos de um PJ e dizer o nome do mito em voz alta; oferecer vaga na arca.
-- *Movimentos duros:* virar a cidade contra os PJs na TV; ligar para o reitor e tirar a Enkidou do caso; antecipar o fechamento.
+- *Movimentos duros:* virar a cidade contra os PJs na TV; ligar para o reitor e tirar a Enkidu do caso; antecipar o fechamento.
 
 **Dra. Frida Vanir, a cientista**
 
-- *Espectros:* Traição-3 (entregar o Natan), Recuo-2 (abandonar o projeto).
+- *Espectros:* Traição 3 (entregar o Natan) · Recuo 2 (abandonar o projeto)
 - *Trava:* sem mencionar o Odin, Traição não passa de 1.
 - *Movimentos suaves:* encantar, oferecer tratamento ou ajuda; mandar o Bruno "acompanhar" os PJs.
 - *Movimentos duros:* mandar sumir com as provas do subsolo; levar a Pietra de volta.
 
 **A multidão do Ararate** (clímax)
 
-- *Espectros:* Virada-4 (a multidão passa a duvidar do professor).
+- *Espectros:* Virada 4 (a multidão passa a duvidar do professor)
 - *Trava:* só avança com provas mostradas às câmeras ou com moradores dos blocos de cima falando por si.
 - *Movimento duro:* a multidão protege o Natan fisicamente; alguém se machuca e as câmeras culpam os PJs.
 
 ### Perigos de combate
 
-O caso é social. O combate aparece só em quatro cenas, e nunca contra os bebês nem contra a multidão desarmada.
+O caso é social. O combate aparece só em cinco cenas, e nunca contra os bebês nem contra a multidão desarmada.
 
 **Seguranças da Frida (2.1, 3.2, 3.4)**
 
 - *Versão narrativa:* profissionais, educados e firmes. Preferem cercar e levar a Pietra a lutar. Recuam se o tiroteio chamar atenção.
-- *Perfil:* Ferido-3, Contido-3. Movimentos suaves: cercar, cortar a rota de fuga. Movimentos duros: tirar alguém do jogo com um golpe, levar a Pietra, chamar reforço (Bruno).
+- *Perfil:* Ferido 3 · Contido 3. Movimentos suaves: cercar, cortar a rota de fuga. Movimentos duros: tirar alguém do jogo com um golpe, levar a Pietra, chamar reforço (Bruno).
 
 **Bruno, chefe da segurança**
 
-- *Perfil:* Ferido-4, Convencido-3 (ele não sabe de tudo e pode desistir ao ver o subsolo). Movimento duro: atirar para assustar e derrubar quem estiver na água.
+- *Perfil:* Ferido 4 · Convencido 3 (ele não sabe de tudo e pode desistir ao ver o subsolo). Movimento duro: atirar para assustar e derrubar quem estiver na água.
 
 **Correnteza (1.4, 2.1, 4.2)**
 
 - *Versão narrativa:* a água não luta, mas leva. É travessia, não inimigo.
-- *Perfil:* Arrastado-3. Movimento duro: separar o grupo, levar um objeto ou uma prova.
+- *Perfil:* Arrastado 3. Movimento duro: separar o grupo, levar um objeto ou uma prova.
 
 **Seguranças e moradores fiéis do Residencial (4.2)**
 
 - *Versão narrativa:* gente que acredita no professor. Machucar um deles avança o relógio contra os PJs e protege o Natan.
-- *Perfil:* Contido-3, Dispersos-3. Movimento duro: a multidão empurra, alguém cai, as câmeras gravam.
+- *Perfil:* Contido 3 · Dispersos 3. Movimento duro: a multidão empurra, alguém cai, as câmeras gravam.
 
 ## Adendo — Se um PJ for Portal de um deus da chuva
 
@@ -906,22 +907,25 @@ Um PJ com Mythos de chuva, tempestade ou águas do céu, de qualquer mitologia, 
 
 *O Som da Chuva* funciona sozinho. Numa campanha que já passou por *Asas de Cera*, ele se liga à Mesa Alta, o clube de deuses daquele caso, por um nome que nunca aparece em cena: o Odin.
 
-- **O Odin é membro da Mesa Alta.** A Frida age por conta própria, com medo de uma profecia sobre a queda dele. Ele não sabe de nada e não aprovaria.
+- **O Odin é membro da Mesa Alta.** A Frida age por conta própria, com medo de uma profecia sobre a queda dele, e acredita que ele não sabe de nada. Em campanha, a verdade é pior: o Odin sabia e deixou correr, porque um exército lhe servia. Ela nunca soube disso.
 - **A alavanca dos PJs:** ameaçar contar ao Odin, ou procurar um contato na Mesa Alta, pressiona a Frida (3.5). Em campanha, os PJs podem de fato levar a história à Mesa.
 - **Como a Mesa reage:** um exército de Portais gerados em laboratório, "para proteger" um dos seus, é exatamente o tipo de ameaça que a Mesa prefere resolver em silêncio. Os membros podem querer os bebês, ou querer que eles não existam.
 - **O Natan e a Mesa:** um colecionador que reconhece qualquer Mythos numa frase é valioso. Se ele escapar, um convite da Mesa Alta é um ótimo gancho para o próximo caso.
-- **O Odin descobre:** se a Frida escapar, conte como ele fica sabendo. A reação dele à "ajuda" que nunca pediu pode abrir outro caso.
+- **O Odin "descobre":** se a Frida escapar, ele finge que acabou de saber. A reação dele à "ajuda" que nunca pediu pode abrir outro caso.
+- **O rastro de Laufer:** quem apresentou o Natan à Frida foi Lucas Laufer, o socialite do *Asas de Cera*, num jantar da agência dele. A profecia que assusta a Frida também saiu dele. Essas pistas pagam em *Último Lugar à Mesa*.
 
 ## Créditos
 
-Caso escrito por **Pedro Tostes**.
+Texto e criação: Pedro Tostes. City of Mist é uma marca da Son of Oak Game Studio. Este é um material independente, sem afiliação com a Son of Oak.
 
-City of Mist é uma marca da Son of Oak Game Studio. Este é um material independente, sem afiliação com a Son of Oak.
+## Contracapa
+
+*Chove há 35 dias. A cidade aprendeu a falar baixo. No alto do morro, um professor gentil abre as portas para quem precisa de abrigo, e um colunista que ouvia tudo está morto. Faltam cinco dias para as portas da arca se fecharem. Depois disso, a chuva não para nunca mais.*
+
+*Um caso de City of Mist em quatro sessões.*
 
 > **Arte — Contracapa do documento**
 
 ```text
 illustration for a tabletop RPG book, noir, suspense, an old umbrella left open upside down on a wet sidewalk, slowly filling with rain, blurred city lights in the background --ar 2:3
 ```
-
-*Chove há 35 dias. A cidade aprendeu a falar baixo. No alto do morro, um professor gentil abre as portas para quem precisa de abrigo, e um colunista que ouvia tudo está morto. Faltam cinco dias para as portas da arca se fecharem. Depois disso, a chuva não para nunca mais.*

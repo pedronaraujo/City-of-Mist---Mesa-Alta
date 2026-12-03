@@ -44,7 +44,7 @@ if __name__ == '__main__':
     portrait(R + 'seth-desmond.webp', 'sol', top=0.13, size=0.72, out=T + 'seth-desmond.webp')
     for n, fac, top in [('ray-solaris', 'sol', .05), ('leona-sekh', 'sol', .05), ('capitao-teles', 'policia', .07),
                         ('dimitri-daidalos', 'neutro', .07), ('ian-caruso', 'neutro', .05),
-                        ('lucas-lokken', 'neutro', .06), ('isadora-iset', 'neutro', .05),
+                        ('lucas-laufer', 'neutro', .06), ('isadora-iset', 'neutro', .05),
                         ('hugo-corvino-o-emissario', 'neutro', .04)]:
         portrait(R + n + '.webp', fac, top=top, out=T + n + '.webp')
     emblem('ESCARAVELHO', '☉', 'sol', T + 'escaravelhos.webp')
@@ -54,5 +54,5 @@ if __name__ == '__main__':
     emblem('HELIÓPOLIS', '☀', 'sol', T + 'heliopolis.webp')
     emblem('ENKIDU', 'E', 'policia', T + 'enkidu.webp', glyph_font=ANTON)
     emblem('DRA. LUÍSA', 'L', 'neutro', T + 'luisa.webp', glyph_font=ANTON)
-    emblem('NICO', 'N', 'noite', T + 'nico.webp', glyph_font=ANTON)
+    emblem('TITO', 'T', 'noite', T + 'tito.webp', glyph_font=ANTON)
     emblem('VALENTINA', 'V', 'neutro', T + 'valentina.webp', glyph_font=ANTON)

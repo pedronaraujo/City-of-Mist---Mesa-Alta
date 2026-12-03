@@ -181,7 +181,7 @@ NPCS = [
     ("fabio", "Fábio Junco", "fabio-junco", "fabio-junco", "", "Assistente pessoal de Victor",
      "O “barbeiro” do mito: grava áudios anônimos no aplicativo Juncos. Quer que Victor saia dessa vivo.",
      "<em>“Ele ganhou tudo e não tem nada. Vocês entendem isso?”</em>"),
-    ("hugo", "Hugo Ambrosio", "hugo", None, "", "Preparador físico do Pactolo",
+    ("hugo", "Rui Ambrosio", "rui", None, "", "Preparador físico do Pactolo",
      "Suspeito plantado: dava suplementos importados sem registro, irregulares mas inofensivos.",
      "<em>“Era só vitamina! Eu dou para o time inteiro!”</em>"),
     ("wellington", "Wellington Souza", "wellington", None, "", "Garçom do buffet",
@@ -192,7 +192,7 @@ NPCS = [
      "<em>“Eu assino embaixo: aquele coração não tinha nada.”</em>"),
     ("tavares", "Marcos Tavares", "tavares", None, "", "Prefeito eleito",
      "Político medíocre e dormente, comprado pela Mesa.", "<em>“Foi uma tragédia, mas a cidade precisa seguir em frente.”</em>"),
-    ("helena", "Dra. Helena Moura", "helena", None, "", "Juíza do processo da Cornucópia Bet",
+    ("helena", "Dra. Lúcia Barreto", "lucia", None, "", "Juíza do processo da Cornucópia Bet",
      "Pode ser salva na cena 2.5, mas é afastada por saúde. Salva, vira testemunha contra Plaut.",
      "<em>“Não me importa quem é o dono. Fraude é fraude.”</em>"),
 ]
@@ -369,7 +369,7 @@ md = open(os.path.join(ROOT, "src", CASE, "caso.md"), encoding="utf-8").read()
 md = re.sub(r"^# A Casa Sempre Ganha\n+.*?@\w+\n", "", md, flags=re.S)
 md = re.sub(r"^\*\*Estilo visual[.:]\*\*.*\n", "", md, flags=re.M)
 md = md.replace(" Os prompts de arte servem para gerar as imagens no Midjourney.", "")
-md = md.split("\n### Créditos")[0]
+md = md.split("\n## Créditos")[0]
 # blockquotes seguidos não podem se fundir
 _l = md.split("\n"); _o = []
 for _i, _ln in enumerate(_l):
@@ -446,10 +446,10 @@ for prefix, key in [("Victor Gordian", "victor"), ("Dênis Bacarat", "denis"), (
     html = re.sub(r"(<h3>" + re.escape(prefix) + r"[^<]*</h3>)", lambda m: m.group(1) + actor_link(key), html, count=1)
 html = html.replace("<h3>Os suspeitos mundanos</h3>", "<h3>Os suspeitos mundanos</h3>" + "".join(
     f'<p class="adc-cap">@UUID[Actor.{A[k_]}]{{{n_}}}</p>' for k_, n_ in
-    [("hugo", "Hugo Ambrosio"), ("silvano", "Silvano Arcádio"), ("wellington", "Wellington Souza")]), 1)
+    [("hugo", "Rui Ambrosio"), ("silvano", "Silvano Arcádio"), ("wellington", "Wellington Souza")]), 1)
 html = html.replace("<h3>Outros NPCs</h3>", "<h3>Outros NPCs</h3>" + "".join(
     f'<p class="adc-cap">@UUID[Actor.{A[k_]}]{{{n_}}}</p>' for k_, n_ in
-    [("epidauro", "Dr. Caio Epidauro"), ("tavares", "Marcos Tavares"), ("helena", "Dra. Helena Moura"),
+    [("epidauro", "Dr. Caio Epidauro"), ("tavares", "Marcos Tavares"), ("helena", "Dra. Lúcia Barreto"),
      ("brandao", "Irmãos Brandão")]), 1)
 html = re.sub(r"(<h2>Perigos sociais</h2>.*?</table>)", lambda m: m.group(1) + "".join(
     actor_link(k_, n_) for k_, n_ in [("victor", "Victor Gordian"), ("denis", "Dênis Bacarat"),
