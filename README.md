@@ -37,6 +37,14 @@ No último minuto, o artilheiro do Pactolo F.C. arma o chute que salvaria o club
 - 8 Perigos com espectros, travas e movimentos, 6 NPCs e tokens já posicionados (adversários ocultos).
 - Apêndice para ligar o caso à Mesa Alta e aos outros três casos numa campanha.
 
+### Fogo Trocado
+
+A Cidade queima aos pedaços, e cada fogo escolhe o que come. Um contador morreu no último incêndio, e o pai dele quer o incendiário entregue nas suas mãos. Mas fogo tem dono, e na Mesa Alta toda culpa tem um endereço. Um caso com foco em combate: um chefe por sessão.
+
+- Guia do MC em journal (10 páginas, com o iceberg do caso), 20 cenas de ambientação e 6 battlemaps com paredes, portas e luzes (a Galeria Floresta, o esgoto, o apartamento de Vicente, o galpão alfandegário, a avenida no apagão e a Subestação Leste).
+- 7 Perigos com espectros, travas e movimentos, 6 NPCs e tokens já posicionados (adversários ocultos). Na Subestação Leste, as luzes começam ocultas por causa do apagão: revele quando a luz voltar.
+- Apêndice para ligar o caso aos outros casos da Mesa Alta, com o rastro de Lucas Laufer.
+
 ## Instalação
 
 No Foundry: *Add-on Modules → Install Module* e cole o manifesto:
@@ -63,6 +71,9 @@ python3 tools/build_o_som_da_chuva.py             # src/packs/o-som-da-chuva a p
 python3 tools/prep_casa_sempre_ganha.py "<pasta com as artes>"  # artes de A Casa Sempre Ganha -> assets/
 python3 tools/tokens_casa_sempre_ganha.py         # tokens redondos (A Casa Sempre Ganha)
 python3 tools/build_a_casa_sempre_ganha.py        # src/packs/a-casa-sempre-ganha a partir de src/a-casa-sempre-ganha/caso.md
+python3 tools/prep_fogo_trocado.py "<pasta com as artes>"  # artes de Fogo Trocado -> assets/
+python3 tools/tokens_fogo_trocado.py              # tokens redondos (Fogo Trocado)
+python3 tools/build_fogo_trocado.py               # src/packs/fogo-trocado a partir de src/fogo-trocado/caso.md
 python3 tools/preview.py reflexos-no-espelho      # confere paredes, luzes e tokens dos battlemaps
 node tools/pack.mjs                               # compila os compêndios LevelDB em packs/
 # depois gere dist/mesa-alta.zip com module.json, README.md, styles, assets e packs
