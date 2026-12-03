@@ -1,6 +1,6 @@
 # O Som da Chuva
 
-Nov 23, 2026 · @Kachium
+Nov 23, 2026 · Pedro Tostes
 
 *Um caso de City of Mist em quatro sessões. Chove há 35 dias, e o único homem que podia pedir que a chuva parasse está morto.*
 
@@ -136,7 +136,7 @@ illustration for a tabletop RPG book, noir, suspense, portrait of an elegant wom
 
 ### Prof. Dr. Natan Arcanjo — o benfeitor
 
-Sessentão de barba bem aparada, casaco de tweed, sorriso paciente. Doutor em mitologia comparada; a especialidade dele são releituras e equivalências entre mitos. Fundador do Residencial Monte Ararate, aparece na TV toda noite pedindo calma e doações. **Mythos:** Noé, o escolhido que sobrevive ao dilúvio na arca, com dois de cada espécie. **Quer:** completar a coleção e provar que dois mitos equivalentes geram um terceiro. Para isso, a enchente não pode acabar. **Tem:** o Residencial, a confiança da cidade, contatos na polícia e na imprensa, o último caderno do Elias e o olhar de quem reconhece um Mythos numa frase. **Como interpretar:** professor gentil, que explica demais. Faz perguntas sobre a história de cada um e acerta o mito por trás. Nunca levanta a voz. Atacado em público, vira mártir.
+Sessentão de barba bem aparada, casaco de tweed, sorriso paciente. Doutor em mitologia comparada; a especialidade dele são releituras e equivalências entre mitos. Fundador do Residencial Monte Ararate, aparece na TV toda noite pedindo calma e doações. **Mythos:** Noé, o escolhido que sobrevive ao dilúvio na arca, com dois de cada espécie. **Quer:** completar a coleção e provar que dois mitos equivalentes geram um terceiro. Para isso, a enchente não pode acabar. **Tem:** o Residencial, a confiança da cidade, contatos na polícia e na imprensa, o último caderno do Elias e o olhar de quem reconhece um Mythos numa frase. **Como interpretar:** professor gentil, que explica demais. Faz perguntas sobre a história de cada um e acerta o mito por trás. Nunca levanta a voz. Atacado em público sem provas, a multidão o protege.
 
 **Falas do Natan:**
 
@@ -279,7 +279,7 @@ illustration for a tabletop RPG book, noir, suspense, a small cluttered apartmen
 
 > **Post-it — Dicas**
 >
-> - Os cadernos vazados chegaram sem remetente, no dia 33. Quem os entregou queria desacreditar o Elias.
+> - Os cadernos vazados chegaram sem remetente, no dia 33. Quem os entregou queria desacreditar o Elias. A caixa ainda está na redação, com a etiqueta de um malote interno da universidade.
 > - A coluna do Elias, dias antes da chuva: "Alguém nesta cidade prometeu me dar silêncio."
 > - A lista dos expostos nos últimos meses: vereadores, empresários, uma socialite. Bom material para 1.3.
 > - Um rascunho não publicado, dia 31: "Ouvi uma conversa numa clínica. Ainda não sei o que é."
@@ -440,7 +440,7 @@ illustration for a tabletop RPG book, noir, suspense, a poor neighborhood floode
 > **Arte — Bairro alagado (battlemap)**
 
 ```text
-illustrated top-down orthographic battlemap for a tabletop RPG, a flooded residential street with narrow two-story houses, water covering the street, floating debris and a mattress, a small rowboat, a parked black car at a corner, rooftops and balconies as high ground, noir, suspense --ar 16:9 --style raw --no perspective, isometric, 3d, front view, side view, elevation
+illustrated top-down orthographic battlemap for a tabletop RPG, camera directly overhead at 90 degrees, flat 2D floor plan, a flooded residential street with narrow two-story houses, water covering the street, floating debris and a mattress, a small rowboat, a parked black car at a corner, rooftops and balconies as high ground, noir, suspense --ar 16:9 --style raw --no perspective, isometric, 3d, front view, side view, elevation
 ```
 
 #### 2.2 Águas de Jade, de novo — o pacto
@@ -487,7 +487,7 @@ illustration for a tabletop RPG book, noir, suspense, a small private room in an
 >
 > - **A parede dos pares:** fotos de moradores dos blocos de cima, agrupadas em pares por mito equivalente. Alguns pares têm um terceiro espaço vazio, marcado com "F."
 > - **Prova: o caderno 48 do Elias**, numa gaveta trancada, etiquetado "Material de pesquisa: Enlil". A última página: "Amanhã eu peço que pare."
-> - A pressão para arquivar sai daqui: e-mails do professor com o reitor e com um delegado.
+> - A pressão para arquivar sai daqui: e-mails do professor com o reitor e com um delegado. No canto, caixas iguais à que chegou à redação, com a mesma etiqueta do malote: foi o professor quem vazou os cadernos.
 > - Uma foto de um PJ na parede, com um ponto de interrogação.
 > - Para Portais: a sala inteira cheira a chuva, embora a janela esteja fechada.
 
@@ -618,7 +618,7 @@ illustration for a tabletop RPG book, noir, suspense, an unmarked white van driv
 > **Arte — A van na madrugada (battlemap)**
 
 ```text
-illustrated top-down orthographic battlemap for a tabletop RPG, a flooded hillside road with sharp curves, a white van stopped across the lane, a back gate of a housing complex at the top, parked cars, low walls and drainage channels, noir, suspense --ar 16:9 --style raw --no perspective, isometric, 3d, front view, side view, elevation
+illustrated top-down orthographic battlemap for a tabletop RPG, camera directly overhead at 90 degrees, flat 2D floor plan, a flooded hillside road with sharp curves, a white van stopped across the lane, a back gate of a housing complex at the top, parked cars, low walls and drainage channels, noir, suspense --ar 16:9 --style raw --no perspective, isometric, 3d, front view, side view, elevation
 ```
 
 #### 3.3 Instituto Fólkvangr — a fachada
@@ -655,7 +655,7 @@ illustration for a tabletop RPG book, noir, suspense, the luxurious reception of
 
 **Falas:**
 
-- **Pietra:** "Esse é o Teo. Aquela é a Lia. Eu dei nome pra eles. Ninguém mais deu."
+- **Pietra:** "Esse é o Caio. Aquela é a Lia. Eu dei nome pra eles. Ninguém mais deu."
 - **Bruno:** "Área restrita. Última vez que eu peço."
 - **Enfermeira mascarada:** "Eles não são nossos. A gente só cuida."
 
@@ -678,7 +678,7 @@ illustration for a tabletop RPG book, noir, suspense, a long white underground c
 > **Arte — O subsolo (battlemap)**
 
 ```text
-illustrated top-down orthographic battlemap for a tabletop RPG, a secret underground medical laboratory, a white corridor with a service elevator, a nursery room behind a glass wall, a strategy room with a large table, a security post with monitors, storage rooms, noir, suspense --ar 16:9 --style raw --no perspective, isometric, 3d, front view, side view, elevation
+illustrated top-down orthographic battlemap for a tabletop RPG, camera directly overhead at 90 degrees, flat 2D floor plan, a secret underground medical laboratory, a white corridor with a service elevator, a nursery room behind a glass wall, a strategy room with a large table, a security post with monitors, storage rooms, noir, suspense --ar 16:9 --style raw --no perspective, isometric, 3d, front view, side view, elevation
 ```
 
 #### 3.5 Confronto com a Frida — o Pai de Todos
@@ -746,7 +746,7 @@ illustration for a tabletop RPG book, noir, suspense, an empty elegant bathhouse
 
 #### 4.2 Clímax — as portas fecham
 
-**Clima:** dia 40, fim de tarde. A água bate no pé do morro. Multidão no portão do Residencial, imprensa, o professor num palanque. **Obstáculo:** a cidade inteira está olhando. Atacar o Natan em público o transforma em mártir.
+**Clima:** dia 40, fim de tarde. A água bate no pé do morro. Multidão no portão do Residencial, imprensa, o professor num palanque. **Obstáculo:** a cidade inteira está olhando. Atacar o Natan em público sem provas faz a multidão protegê-lo.
 
 > **Leia em voz alta:** No 40º dia, a água chega ao pé do morro. Centenas de pessoas sobem a ladeira com o que conseguiram carregar. No alto, o Residencial brilha. Num palanque improvisado diante do portão, o professor fala ao microfone sobre esperança, e as câmeras de TV transmitem tudo. Atrás dele, os portões de ferro começam a se mover.
 
@@ -776,7 +776,7 @@ illustration for a tabletop RPG book, noir, suspense, a crowd climbing a flooded
 > **Arte — As portas do Ararate (battlemap)**
 
 ```text
-illustrated top-down orthographic battlemap for a tabletop RPG, the entrance of a hilltop housing complex, a wide plaza in front of tall iron gates, a makeshift stage with speakers, a sloped access road, crowd barriers, a covered courtyard behind the gates and the first apartment blocks, noir, suspense --ar 16:9 --style raw --no perspective, isometric, 3d, front view, side view, elevation
+illustrated top-down orthographic battlemap for a tabletop RPG, camera directly overhead at 90 degrees, flat 2D floor plan, the entrance of a hilltop housing complex, a wide plaza in front of tall iron gates, a makeshift stage with speakers, a sloped access road, crowd barriers, a covered courtyard behind the gates and the first apartment blocks, noir, suspense --ar 16:9 --style raw --no perspective, isometric, 3d, front view, side view, elevation
 ```
 
 #### 4.3 Epílogo — o som da chuva
@@ -820,7 +820,7 @@ O caso tem duas vitórias separadas. **A chuva para** quando a Madame Jade receb
 
 ### Relógios
 
-- **Os 40 dias (5 segmentos):** um segmento por dia, a partir do dia 35. Avança quando os PJs gastam tempo (tocaia, travessia, noite em claro) ou num movimento duro. Ao fechar, as portas do Residencial se fecham.
+- **Os 40 dias (5 segmentos):** um segmento por dia, a partir do dia 35. Avança quando os PJs gastam tempo (tocaia, travessia, noite em claro) ou num movimento forte. Ao fechar, as portas do Residencial se fecham.
 - **A água sobe (efeito visual):** a cada segmento, um bairro, local ou NPC sai do mapa. Sugestão: dia 36 a redação alaga; dia 37 o bairro da Pietra fica ilhado; dia 38 o apartamento do Elias some; dia 39 a água chega ao centro.
 - **Atitude da Madame Jade, da Frida e da Pietra (ocultos):** ver *Elenco*.
 - **Suspeita do Natan (4 segmentos):** avança quando os PJs fazem perguntas demais na triagem, invadem o posto ou a sala dele. Cheio: ele antecipa o fechamento para o dia 39 e manda a Frida sumir com as provas.
@@ -842,55 +842,53 @@ Em todos os finais, os PJs também decidem o destino dos bebês, da Pietra e dos
 
 Cada perigo social tem uma **trava**: um espectro que fica bloqueado até os PJs terem a prova certa ou estarem na cena certa. Uma rolagem alta dá vantagem, não pula etapas.
 
-**Madame Jade, a intermediária**
+**Madame Jade, Chalchiuhtlicue** (Sessões 1, 2 e 4). *Calma, cortês e sempre negociando. Nunca diz não, diz "isso tem um preço"; quando descobre que foi usada, a calma vira água parada.*
 
-- *Espectros:* Convencida 4 (parar a chuva) · Fala 2 (revelar o pacto) · Vingativa 3
-- *Trava:* Fala só avança a partir da Sessão 2 e com a amostra da banheira. Convencida só completa com a prova do assassinato e o caderno 48.
-- *Movimentos suaves:* cobrar um favor em troca de informação; apresentar os PJs a alguém que vai cobrar depois.
-- *Movimentos duros:* encerrar a conversa e fechar as Águas de Jade para eles; avançar Vingativa e partir sozinha atrás do Natan.
+- Espectros: Convencida 4 (trava: só completa com a prova do assassinato e o caderno 48) · Revelou o Pacto 2 (trava: só avança a partir da Sessão 2 e com a amostra da banheira) · Vingativa 3. Quando Convencida completa, ela aceita o pedido do Elias e a chuva para.
+- Especial, Contrato de água: a chuva só obedece a quem a pediu. Nenhum poder, nem o dela, a para sem o pedido do Elias.
+- Fortes: portas fechadas (encerra a conversa e fecha as Águas de Jade para a galera); atrás do professor (avança Vingativa e parte sozinha atrás do Natan, e a água sobe com ela); a água leva (Arrastado 2 ou Encharcado 2 em quem a ameaça)
+- Fracos: cobrar um favor em troca de informação; apresentar a galera a alguém que vai cobrar depois; lembrar que todo acordo tem preço
 
-**Prof. Natan Arcanjo, o benfeitor**
+**Prof. Natan Arcanjo, Noé** (Sessões 1 a 4). *Professor gentil que explica demais. Faz perguntas sobre a história de cada um, acerta o mito por trás e nunca levanta a voz.*
 
-- *Espectros:* Desmascarado 5 (diante da cidade) · Suspeita (relógio do Natan)
-- *Trava:* Desmascarado não passa de 2 antes do clímax. Acima disso, só com provas mundanas mostradas em público.
-- *Movimentos suaves:* ler o Mythos de um PJ e dizer o nome do mito em voz alta; oferecer vaga na arca.
-- *Movimentos duros:* virar a cidade contra os PJs na TV; ligar para o reitor e tirar a Enkidu do caso; antecipar o fechamento.
+- Espectros: Desmascarado 5 (trava: não passa de 2 antes do clímax; acima disso, só com provas mundanas mostradas em público) · Ferido 3. Quando Desmascarado completa, a cidade vê o colecionador por trás do benfeitor. O relógio Suspeita do Natan fica em *Relógios*.
+- Especial, Dois de cada: ele reconhece o Mythos de quem conversa com ele. O PJ recebe Catalogado 1, e o Natan passa a saber o que esse PJ teme perder.
+- Fortes: virar a cidade (na TV, aponta a galera como oportunista: Desacreditado 2); um telefonema (liga para o reitor e tira a Enkidu do caso); antecipar o fechamento (as portas do Residencial fecham um dia antes)
+- Fracos: dizer em voz alta o nome do mito por trás de um PJ; oferecer vaga na arca, se houver um par; servir chá e mudar de assunto
 
-**Dra. Frida Vanir, a cientista**
+**Dra. Frida Vanir, Freyja** (Sessões 3 e 4). *Sedutora e objetiva, general disfarçada de médica. Trata os bebês como "o futuro"; só a ideia de o Odin descobrir a faz hesitar.*
 
-- *Espectros:* Traição 3 (entregar o Natan) · Recuo 2 (abandonar o projeto)
-- *Trava:* sem mencionar o Odin, Traição não passa de 1.
-- *Movimentos suaves:* encantar, oferecer tratamento ou ajuda; mandar o Bruno "acompanhar" os PJs.
-- *Movimentos duros:* mandar sumir com as provas do subsolo; levar a Pietra de volta.
+- Espectros: Traiu o Natan 3 (trava: sem mencionar o Odin, não passa de 1) · Recuou 2 · Ferida 3. Quando Traiu o Natan completa, ela entrega o álibi falso dele e o horário em que ele saiu na noite do dia 32. Ela nunca entrega os bebês.
+- Fortes: sumir com as provas (o subsolo é limpo, e uma prova da 3.4 desaparece); levar a Pietra de volta; encanto (Confiante Demais 2 ou Em Dívida 2 em quem aceita a ajuda dela)
+- Fracos: oferecer tratamento ou ajuda; mandar o Bruno "acompanhar" a galera; elogiar o que um PJ tem de mais raro
 
-**A multidão do Ararate** (clímax)
+**A multidão do Ararate** (cena 4.2). *Moradores gratos e seguranças do Residencial. Ninguém ali é mau, e machucar um deles protege o Natan e avança o relógio contra a galera.*
 
-- *Espectros:* Virada 4 (a multidão passa a duvidar do professor)
-- *Trava:* só avança com provas mostradas às câmeras ou com moradores dos blocos de cima falando por si.
-- *Movimento duro:* a multidão protege o Natan fisicamente; alguém se machuca e as câmeras culpam os PJs.
+- Espectros: Virada 4 (trava: só avança com provas mostradas às câmeras ou com moradores dos blocos de cima falando por si) · Contidos 3 · Dispersos 3. Quando Virada completa, a multidão abre caminho e passa a duvidar do professor.
+- Fortes: proteger o professor (um muro humano se fecha em volta do Natan); as câmeras gravam (alguém cai, e as câmeras culpam a galera: Vilão da Noite 2); empurrar (Caído 2)
+- Fracos: cantar o nome do professor; filmar tudo; pedir que a galera vá embora
 
 ### Perigos de combate
 
 O caso é social. O combate aparece só em cinco cenas, e nunca contra os bebês nem contra a multidão desarmada.
 
-**Seguranças da Frida (2.1, 3.2, 3.4)**
+**Seguranças da Frida** (cenas 2.1, 3.2 e 3.4). *Profissionais, educados e firmes. Preferem cercar e levar a Pietra a lutar, e recuam se o tiroteio chamar atenção.*
 
-- *Versão narrativa:* profissionais, educados e firmes. Preferem cercar e levar a Pietra a lutar. Recuam se o tiroteio chamar atenção.
-- *Perfil:* Ferido 3 · Contido 3. Movimentos suaves: cercar, cortar a rota de fuga. Movimentos duros: tirar alguém do jogo com um golpe, levar a Pietra, chamar reforço (Bruno).
+- Espectros: Feridos 3 · Contidos 3
+- Fortes: golpe (tiram alguém do jogo: Atordoado 3); levar a Pietra para a van; chamar reforço (chega o Bruno)
+- Fracos: cercar; cortar a rota de fuga; falar baixo no rádio
 
-**Bruno, chefe da segurança**
+**Bruno, chefe da segurança** (cenas 3.2 e 3.4). *Educado e firme. Não sabe de tudo, e ver os bebês no subsolo pode virar o jogo.*
 
-- *Perfil:* Ferido 4 · Convencido 3 (ele não sabe de tudo e pode desistir ao ver o subsolo). Movimento duro: atirar para assustar e derrubar quem estiver na água.
+- Espectros: Ferido 4 · Convencido 3. Quando Convencido completa, ele desiste ao ver o subsolo e deixa a galera passar.
+- Fortes: tiro de aviso (derruba quem estiver na água: Caído 2); imobilizar (Imobilizado 2)
+- Fracos: pedir hora marcada; falar no rádio; bloquear a porta
 
-**Correnteza (1.4, 2.1, 4.2)**
+**Correnteza** (cenas 1.4, 2.1 e 4.2). *A água não luta, mas leva. É travessia, não inimigo.*
 
-- *Versão narrativa:* a água não luta, mas leva. É travessia, não inimigo.
-- *Perfil:* Arrastado 3. Movimento duro: separar o grupo, levar um objeto ou uma prova.
-
-**Seguranças e moradores fiéis do Residencial (4.2)**
-
-- *Versão narrativa:* gente que acredita no professor. Machucar um deles avança o relógio contra os PJs e protege o Natan.
-- *Perfil:* Contido 3 · Dispersos 3. Movimento duro: a multidão empurra, alguém cai, as câmeras gravam.
+- Espectros: Atravessada 3
+- Fortes: separar o grupo (um PJ fica do outro lado); levar um objeto ou uma prova
+- Fracos: o nível da água sobe um palmo; um carro boiando bloqueia o caminho
 
 ## Adendo — Se um PJ for Portal de um deus da chuva
 

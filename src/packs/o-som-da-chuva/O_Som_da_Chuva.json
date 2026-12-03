@@ -15,7 +15,7 @@
    "sort": 0,
    "system": {
     "locked": false,
-    "biography": "<p>Sessentão de barba bem aparada, casaco de tweed, sorriso paciente. Aparece na TV toda noite pedindo calma e doações. Reconhece o Mythos de alguém numa frase.</p><p><strong>Quer:</strong> completar a coleção e provar que dois mitos equivalentes geram um terceiro. Para isso, a enchente não pode acabar.</p><p><strong>Trava:</strong> Desmascarado não passa de 2 antes do clímax. Acima disso, só com provas mundanas mostradas em público. Atacado em público, vira mártir.</p><p><em>“Dois de cada. Nunca um só. Um só é sobra.”</em></p>",
+    "biography": "<p>Sessentão de barba bem aparada, casaco de tweed, sorriso paciente. Aparece na TV toda noite pedindo calma e doações. Reconhece o Mythos de alguém numa frase.</p><p><strong>Quer:</strong> completar a coleção e provar que dois mitos equivalentes geram um terceiro. Para isso, a enchente não pode acabar.</p><p><strong>Trava:</strong> Desmascarado não passa de 2 antes do clímax. Acima disso, só com provas mundanas mostradas em público. Atacado em público sem provas, a multidão o protege.</p><p><em>“Dois de cada. Nunca um só. Um só é sobra.”</em></p>",
     "description": "",
     "short_description": "O assassino. Colecionador de Mythos, dois de cada espécie.",
     "gmnotes": "",
@@ -62,74 +62,8 @@
    },
    "items": [
     {
-     "_id": "xPmlqusIGTX8PTpS",
-     "name": "Desmascarado (diante da cidade)",
-     "type": "spectrum",
-     "img": "icons/svg/target.svg",
-     "system": {
-      "description": "",
-      "locked": false,
-      "version": "1",
-      "free_content": false,
-      "locale_name": "",
-      "systemName": "",
-      "sourceBook": "",
-      "maxTier": 5
-     },
-     "effects": [],
-     "folder": null,
-     "sort": 0,
-     "ownership": {
-      "default": 0
-     },
-     "flags": {},
-     "_stats": {
-      "systemId": "city-of-mist",
-      "systemVersion": "4.5.3",
-      "coreVersion": "13.351",
-      "createdTime": 1795500000000,
-      "modifiedTime": 1795500000000,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null
-     }
-    },
-    {
-     "_id": "ekbmWZl1rl78bkM2",
-     "name": "Suspeita (relógio do Natan)",
-     "type": "spectrum",
-     "img": "icons/svg/target.svg",
-     "system": {
-      "description": "",
-      "locked": false,
-      "version": "1",
-      "free_content": false,
-      "locale_name": "",
-      "systemName": "",
-      "sourceBook": "",
-      "maxTier": 4
-     },
-     "effects": [],
-     "folder": null,
-     "sort": 0,
-     "ownership": {
-      "default": 0
-     },
-     "flags": {},
-     "_stats": {
-      "systemId": "city-of-mist",
-      "systemVersion": "4.5.3",
-      "coreVersion": "13.351",
-      "createdTime": 1795500000000,
-      "modifiedTime": 1795500000000,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null
-     }
-    },
-    {
-     "_id": "XBEvr0eEPtHg48St",
-     "name": "Ferir ou Incapacitar",
+     "_id": "tKY6CbhGU5wLReEN",
+     "name": "Ferido",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -161,12 +95,78 @@
      }
     },
     {
-     "_id": "TVK0Q26axtjSrQzu",
-     "name": "Mártir",
+     "_id": "qFaYXHGubnWqpTXT",
+     "name": "Desmascarado",
+     "type": "spectrum",
+     "img": "icons/svg/target.svg",
+     "system": {
+      "description": "",
+      "locked": false,
+      "version": "1",
+      "free_content": false,
+      "locale_name": "",
+      "systemName": "",
+      "sourceBook": "",
+      "maxTier": 5
+     },
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "ownership": {
+      "default": 0
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "city-of-mist",
+      "systemVersion": "4.5.3",
+      "coreVersion": "13.351",
+      "createdTime": 1795500000000,
+      "modifiedTime": 1795500000000,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null
+     }
+    },
+    {
+     "_id": "245cwXB2LCIX8rB0",
+     "name": "Suspeita (relógio)",
+     "type": "spectrum",
+     "img": "icons/svg/target.svg",
+     "system": {
+      "description": "",
+      "locked": false,
+      "version": "1",
+      "free_content": false,
+      "locale_name": "",
+      "systemName": "",
+      "sourceBook": "",
+      "maxTier": 4
+     },
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "ownership": {
+      "default": 0
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "city-of-mist",
+      "systemVersion": "4.5.3",
+      "coreVersion": "13.351",
+      "createdTime": 1795500000000,
+      "modifiedTime": 1795500000000,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null
+     }
+    },
+    {
+     "_id": "Upez7UhljbjOhHWz",
+     "name": "Dois de cada",
      "type": "gmmove",
      "img": "icons/svg/item-bag.svg",
      "system": {
-      "description": "Sempre que um personagem fere ou ataca $name em público sem provas, a multidão o protege e ele ganha [herói-da-enchente] no mesmo nível.",
+      "description": "$name reconhece o Mythos de quem conversa com ele: o PJ recebe [catalogado-1], e ele passa a saber o que esse PJ teme perder.",
       "locked": false,
       "version": "1",
       "free_content": false,
@@ -387,6 +387,44 @@
       "compendiumSource": null,
       "duplicateSource": null
      }
+    },
+    {
+     "_id": "vFj8m5oZikUvIzeq",
+     "name": "Chá",
+     "type": "gmmove",
+     "img": "icons/svg/item-bag.svg",
+     "system": {
+      "description": "$name serve chá e muda de assunto.",
+      "locked": false,
+      "version": "1",
+      "free_content": false,
+      "locale_name": "",
+      "systemName": "",
+      "sourceBook": "",
+      "subtype": "soft",
+      "taglist": [],
+      "statuslist": [],
+      "hideName": true,
+      "header": "symbols",
+      "superMoveId": ""
+     },
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "ownership": {
+      "default": 0
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "city-of-mist",
+      "systemVersion": "4.5.3",
+      "coreVersion": "13.351",
+      "createdTime": 1795500000000,
+      "modifiedTime": 1795500000000,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null
+     }
     }
    ],
    "effects": [],
@@ -414,7 +452,7 @@
    "sort": 0,
    "system": {
     "locked": false,
-    "biography": "<p>Elegante, saia verde-escura, voz baixa. Nunca diz não, diz “isso tem um preço”. Cumpre contratos; não sabia que o Elias queria parar a chuva.</p><p><strong>Travas:</strong> Fala só avança a partir da Sessão 2 e com a amostra da banheira. Convencida só completa com a prova do assassinato e o caderno 48.</p><p><strong>Relógio de atitude (oculto):</strong> suspeita → aliada perigosa → vingativa.</p><p><em>“Um acordo só acaba quando quem pediu diz que acabou.”</em></p>",
+    "biography": "<p>Elegante, saia verde-escura, voz baixa. Nunca diz não, diz “isso tem um preço”. Cumpre contratos; não sabia que o Elias queria parar a chuva.</p><p><strong>Travas:</strong> Revelou o Pacto só avança a partir da Sessão 2 e com a amostra da banheira. Convencida só completa com a prova do assassinato e o caderno 48.</p><p><strong>Relógio de atitude (oculto):</strong> suspeita → aliada perigosa → vingativa.</p><p><em>“Um acordo só acaba quando quem pediu diz que acabou.”</em></p>",
     "description": "",
     "short_description": "Causa da chuva e suspeita plantada. Só para com o pedido do Elias.",
     "gmnotes": "",
@@ -461,8 +499,8 @@
    },
    "items": [
     {
-     "_id": "DjfVe28MvXmp8TUQ",
-     "name": "Convencida (parar a chuva)",
+     "_id": "dBQoRIcmkrmy8CBj",
+     "name": "Convencida",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -494,8 +532,8 @@
      }
     },
     {
-     "_id": "EmvsVzWmNXdmsTfg",
-     "name": "Fala (revelar o pacto)",
+     "_id": "ew5fMEN2ypiY5n8A",
+     "name": "Revelou o Pacto",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -540,6 +578,44 @@
       "systemName": "",
       "sourceBook": "",
       "maxTier": 3
+     },
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "ownership": {
+      "default": 0
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "city-of-mist",
+      "systemVersion": "4.5.3",
+      "coreVersion": "13.351",
+      "createdTime": 1795500000000,
+      "modifiedTime": 1795500000000,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null
+     }
+    },
+    {
+     "_id": "8Ul5Pw2TPVdz9Phl",
+     "name": "Contrato de água",
+     "type": "gmmove",
+     "img": "icons/svg/item-bag.svg",
+     "system": {
+      "description": "A chuva só obedece a quem a pediu. Nenhum poder, nem o de $name, a para sem o pedido do Elias.",
+      "locked": false,
+      "version": "1",
+      "free_content": false,
+      "locale_name": "",
+      "systemName": "",
+      "sourceBook": "",
+      "subtype": "custom",
+      "taglist": [],
+      "statuslist": [],
+      "hideName": false,
+      "header": "text",
+      "superMoveId": ""
      },
      "effects": [],
      "folder": null,
@@ -748,6 +824,44 @@
       "compendiumSource": null,
       "duplicateSource": null
      }
+    },
+    {
+     "_id": "uNM8a7bVAe8zjEFv",
+     "name": "Todo acordo tem preço",
+     "type": "gmmove",
+     "img": "icons/svg/item-bag.svg",
+     "system": {
+      "description": "$name lembra que nada ali é de graça.",
+      "locked": false,
+      "version": "1",
+      "free_content": false,
+      "locale_name": "",
+      "systemName": "",
+      "sourceBook": "",
+      "subtype": "soft",
+      "taglist": [],
+      "statuslist": [],
+      "hideName": true,
+      "header": "symbols",
+      "superMoveId": ""
+     },
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "ownership": {
+      "default": 0
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "city-of-mist",
+      "systemVersion": "4.5.3",
+      "coreVersion": "13.351",
+      "createdTime": 1795500000000,
+      "modifiedTime": 1795500000000,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null
+     }
     }
    ],
    "effects": [],
@@ -775,7 +889,7 @@
    "sort": 0,
    "system": {
     "locked": false,
-    "biography": "<p>Alta, cabelo claro preso, jaleco impecável. Encantadora com pacientes, fria com funcionários. General disfarçada de médica.</p><p><strong>Trava:</strong> sem mencionar o Odin, Traição não passa de 1. Ela nunca entrega os bebês.</p><p><strong>Relógio de atitude (oculto):</strong> cúmplice → instável → traidora.</p><p><em>“O professor coleciona. Eu construo.”</em></p>",
+    "biography": "<p>Alta, cabelo claro preso, jaleco impecável. Encantadora com pacientes, fria com funcionários. General disfarçada de médica.</p><p><strong>Trava:</strong> sem mencionar o Odin, Traiu o Natan não passa de 1. Ela nunca entrega os bebês.</p><p><strong>Relógio de atitude (oculto):</strong> cúmplice → instável → traidora.</p><p><em>“O professor coleciona. Eu construo.”</em></p>",
     "description": "",
     "short_description": "Cúmplice. Gera bebês em laboratório para um exército que proteja o Odin.",
     "gmnotes": "",
@@ -822,8 +936,8 @@
    },
    "items": [
     {
-     "_id": "sRbwMHYzDjciUa06",
-     "name": "Traição (entregar o Natan)",
+     "_id": "SGXLys9HIBBY2roQ",
+     "name": "Ferida",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -855,8 +969,41 @@
      }
     },
     {
-     "_id": "POehxclCvBsAwVti",
-     "name": "Recuo (abandonar o projeto)",
+     "_id": "YNzzRbYXwelJYdVk",
+     "name": "Traiu o Natan",
+     "type": "spectrum",
+     "img": "icons/svg/target.svg",
+     "system": {
+      "description": "",
+      "locked": false,
+      "version": "1",
+      "free_content": false,
+      "locale_name": "",
+      "systemName": "",
+      "sourceBook": "",
+      "maxTier": 3
+     },
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "ownership": {
+      "default": 0
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "city-of-mist",
+      "systemVersion": "4.5.3",
+      "coreVersion": "13.351",
+      "createdTime": 1795500000000,
+      "modifiedTime": 1795500000000,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null
+     }
+    },
+    {
+     "_id": "DdFRKTC1aoAqberB",
+     "name": "Recuou",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -868,39 +1015,6 @@
       "systemName": "",
       "sourceBook": "",
       "maxTier": 2
-     },
-     "effects": [],
-     "folder": null,
-     "sort": 0,
-     "ownership": {
-      "default": 0
-     },
-     "flags": {},
-     "_stats": {
-      "systemId": "city-of-mist",
-      "systemVersion": "4.5.3",
-      "coreVersion": "13.351",
-      "createdTime": 1795500000000,
-      "modifiedTime": 1795500000000,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null
-     }
-    },
-    {
-     "_id": "glv6OkT3utf9KLIg",
-     "name": "Ferir ou Incapacitar",
-     "type": "spectrum",
-     "img": "icons/svg/target.svg",
-     "system": {
-      "description": "",
-      "locked": false,
-      "version": "1",
-      "free_content": false,
-      "locale_name": "",
-      "systemName": "",
-      "sourceBook": "",
-      "maxTier": 3
      },
      "effects": [],
      "folder": null,
@@ -1109,6 +1223,44 @@
       "compendiumSource": null,
       "duplicateSource": null
      }
+    },
+    {
+     "_id": "7Wmd8FAdteOL7swG",
+     "name": "Elogio",
+     "type": "gmmove",
+     "img": "icons/svg/item-bag.svg",
+     "system": {
+      "description": "$name elogia o que um PJ tem de mais raro.",
+      "locked": false,
+      "version": "1",
+      "free_content": false,
+      "locale_name": "",
+      "systemName": "",
+      "sourceBook": "",
+      "subtype": "soft",
+      "taglist": [],
+      "statuslist": [],
+      "hideName": true,
+      "header": "symbols",
+      "superMoveId": ""
+     },
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "ownership": {
+      "default": 0
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "city-of-mist",
+      "systemVersion": "4.5.3",
+      "coreVersion": "13.351",
+      "createdTime": 1795500000000,
+      "modifiedTime": 1795500000000,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null
+     }
     }
    ],
    "effects": [],
@@ -1183,8 +1335,8 @@
    },
    "items": [
     {
-     "_id": "eDh72emKv4s8adXo",
-     "name": "Ferir ou Incapacitar",
+     "_id": "8LFZjezJ7ruklPGo",
+     "name": "Feridos",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -1216,8 +1368,8 @@
      }
     },
     {
-     "_id": "uQFL00N8Rz7rutlx",
-     "name": "Conter",
+     "_id": "Zv5DYYyUKEuO0QKt",
+     "name": "Contidos",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -1437,6 +1589,44 @@
       "compendiumSource": null,
       "duplicateSource": null
      }
+    },
+    {
+     "_id": "j4ylJ12A3ThmhIh8",
+     "name": "Rádio",
+     "type": "gmmove",
+     "img": "icons/svg/item-bag.svg",
+     "system": {
+      "description": "Falam baixo no rádio.",
+      "locked": false,
+      "version": "1",
+      "free_content": false,
+      "locale_name": "",
+      "systemName": "",
+      "sourceBook": "",
+      "subtype": "soft",
+      "taglist": [],
+      "statuslist": [],
+      "hideName": true,
+      "header": "symbols",
+      "superMoveId": ""
+     },
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "ownership": {
+      "default": 0
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "city-of-mist",
+      "systemVersion": "4.5.3",
+      "coreVersion": "13.351",
+      "createdTime": 1795500000000,
+      "modifiedTime": 1795500000000,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null
+     }
     }
    ],
    "effects": [],
@@ -1511,8 +1701,8 @@
    },
    "items": [
     {
-     "_id": "wsW0RbwTnsqpvFZl",
-     "name": "Ferir ou Incapacitar",
+     "_id": "P302oGduYtErmddt",
+     "name": "Ferido",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -1544,8 +1734,8 @@
      }
     },
     {
-     "_id": "xzAyjwFILqALN1g6",
-     "name": "Convencer",
+     "_id": "406VYEWmpbIY6oZS",
+     "name": "Convencido",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -1689,6 +1879,44 @@
       "compendiumSource": null,
       "duplicateSource": null
      }
+    },
+    {
+     "_id": "DCeAfrYGEg5Boott",
+     "name": "Hora marcada",
+     "type": "gmmove",
+     "img": "icons/svg/item-bag.svg",
+     "system": {
+      "description": "$name pede hora marcada e bloqueia a porta.",
+      "locked": false,
+      "version": "1",
+      "free_content": false,
+      "locale_name": "",
+      "systemName": "",
+      "sourceBook": "",
+      "subtype": "soft",
+      "taglist": [],
+      "statuslist": [],
+      "hideName": true,
+      "header": "symbols",
+      "superMoveId": ""
+     },
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "ownership": {
+      "default": 0
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "city-of-mist",
+      "systemVersion": "4.5.3",
+      "coreVersion": "13.351",
+      "createdTime": 1795500000000,
+      "modifiedTime": 1795500000000,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null
+     }
     }
    ],
    "effects": [],
@@ -1763,8 +1991,8 @@
    },
    "items": [
     {
-     "_id": "9n5EjYRE9bbCAm1Q",
-     "name": "Atravessar (Arrastado)",
+     "_id": "hYpBHWYYPtjFZ54h",
+     "name": "Atravessada",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -1908,6 +2136,44 @@
       "compendiumSource": null,
       "duplicateSource": null
      }
+    },
+    {
+     "_id": "mtcROLyM5aofQWHs",
+     "name": "Bloqueio",
+     "type": "gmmove",
+     "img": "icons/svg/item-bag.svg",
+     "system": {
+      "description": "Um carro boiando bloqueia o caminho.",
+      "locked": false,
+      "version": "1",
+      "free_content": false,
+      "locale_name": "",
+      "systemName": "",
+      "sourceBook": "",
+      "subtype": "soft",
+      "taglist": [],
+      "statuslist": [],
+      "hideName": true,
+      "header": "symbols",
+      "superMoveId": ""
+     },
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "ownership": {
+      "default": 0
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "city-of-mist",
+      "systemVersion": "4.5.3",
+      "coreVersion": "13.351",
+      "createdTime": 1795500000000,
+      "modifiedTime": 1795500000000,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null
+     }
     }
    ],
    "effects": [],
@@ -1982,8 +2248,8 @@
    },
    "items": [
     {
-     "_id": "VBApVXc5Zh7Cgw8P",
-     "name": "Virada (duvidar do professor)",
+     "_id": "OauANSbTn2g0zm5o",
+     "name": "Virada",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -2015,8 +2281,8 @@
      }
     },
     {
-     "_id": "FbwdG210EyQ8B1Gp",
-     "name": "Conter",
+     "_id": "qhfSSLP5juW15M8S",
+     "name": "Contidos",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -2048,8 +2314,8 @@
      }
     },
     {
-     "_id": "o9OZoffaGaPahqgm",
-     "name": "Dispersar",
+     "_id": "KMo8eRRCU1s29Y4A",
+     "name": "Dispersos",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -2157,12 +2423,88 @@
      }
     },
     {
+     "_id": "6RzbMRDrlUx4dt9M",
+     "name": "Empurrar",
+     "type": "gmmove",
+     "img": "icons/svg/item-bag.svg",
+     "system": {
+      "description": "A multidão empurra: [caído-2].",
+      "locked": false,
+      "version": "1",
+      "free_content": false,
+      "locale_name": "",
+      "systemName": "",
+      "sourceBook": "",
+      "subtype": "hard",
+      "taglist": [],
+      "statuslist": [],
+      "hideName": false,
+      "header": "text",
+      "superMoveId": ""
+     },
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "ownership": {
+      "default": 0
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "city-of-mist",
+      "systemVersion": "4.5.3",
+      "coreVersion": "13.351",
+      "createdTime": 1795500000000,
+      "modifiedTime": 1795500000000,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null
+     }
+    },
+    {
      "_id": "2J1bIbpnLiipA6u6",
      "name": "Gritos",
      "type": "gmmove",
      "img": "icons/svg/item-bag.svg",
      "system": {
       "description": "Cantam o nome do professor.",
+      "locked": false,
+      "version": "1",
+      "free_content": false,
+      "locale_name": "",
+      "systemName": "",
+      "sourceBook": "",
+      "subtype": "soft",
+      "taglist": [],
+      "statuslist": [],
+      "hideName": true,
+      "header": "symbols",
+      "superMoveId": ""
+     },
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "ownership": {
+      "default": 0
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "city-of-mist",
+      "systemVersion": "4.5.3",
+      "coreVersion": "13.351",
+      "createdTime": 1795500000000,
+      "modifiedTime": 1795500000000,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null
+     }
+    },
+    {
+     "_id": "8nCyPKXsm89SuraM",
+     "name": "Filmar",
+     "type": "gmmove",
+     "img": "icons/svg/item-bag.svg",
+     "system": {
+      "description": "Filmam tudo com o celular.",
       "locked": false,
       "version": "1",
       "free_content": false,
@@ -2804,7 +3146,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<div class=\"mesa-alta o-som-da-chuva\">\n<h3>Elias Lil — o colunista que ouvia demais</h3><p class=\"adc-cap\">@UUID[Actor.RlYfYA9DZHOd9SuZ]{Abrir a ficha}</p><div class=\"adc-portrait\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/retratos/elias-lil.webp\"></div>\n<p>Cinquentão magro, olheiras fundas, sempre de fone sem música. Assinava \"Ouvi pela cidade\", a coluna de fofocas mais lida e mais odiada da cidade. Aparece só em fotos, nos cadernos e nas lembranças dos outros.<br><strong>Mythos:</strong> Enlil, o deus que mandou o dilúvio porque o barulho dos humanos não o deixava dormir.<br><strong>Queria:</strong> silêncio. No fim, queria desfazer o próprio pedido.<br><strong>Tem:</strong> dezenas de cadernos com tudo o que ouviu; o último, que registra a conversa da Pietra e a decisão de parar a chuva, está com o Natan.<br><strong>Como interpretar:</strong> pelos cadernos. Frases cortadas, vozes misturadas, de repente uma linha lúcida.</p>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas de Elias (nos cadernos):</p><ul>\n<li>\"Quarta, 3h12. Uma mulher reza no 14º andar. Um cachorro. Um bebê. Alguém mente para a mãe.\"</li>\n<li>\"Se a cidade calasse a boca por uma noite, uma só, eu dormiria.\"</li>\n<li>\"A chuva ajuda. A chuva não basta.\"</li>\n<li>\"Ouvi a enfermeira. Agora eu sei para que serve a chuva. Amanhã eu peço que pare.\"</li>\n</ul></div>\n\n\n<h3>Madame Jade — a intermediária das Águas de Jade</h3><p class=\"adc-cap\">@UUID[Actor.OXRy9DlR4l3djK0R]{Abrir a ficha}</p><div class=\"adc-portrait\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/retratos/madame-jade.webp\"></div>\n<p>Mulher de idade indefinida, elegante, saia verde-escura, voz baixa que obriga os outros a chegarem perto. Dona das Águas de Jade, uma casa de banhos refinada onde se vai pedir favores. Se alguém conhece a pessoa que resolve o seu problema, é ela.<br><strong>Mythos:</strong> Chalchiuhtlicue, \"a da saia de jade\", deusa asteca das águas correntes, dos partos e do dilúvio que encerrou o Sol de Água.<br><strong>Quer:</strong> que contratos sejam cumpridos. Ela não tem prazer na chuva; só cumpre o que acertou.<br><strong>Tem:</strong> uma rede de favores que cobre a cidade, e a chuva. Ela não sabia que o Elias queria parar.<br><strong>Como interpretar:</strong> calma, cortês, sempre negociando. Nunca diz não, diz \"isso tem um preço\". Quando descobre que foi usada, a calma vira água parada: perigosa.</p>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas de Madame Jade:</p><ul>\n<li>\"Aqui ninguém pede nada de graça. Nem eu.\"</li>\n<li>\"Eu não resolvo problemas, querido. Eu apresento pessoas.\"</li>\n<li>\"O senhor Lil era um cliente. Clientes têm sigilo, inclusive os mortos.\"</li>\n<li>\"Um acordo só acaba quando quem pediu diz que acabou.\"</li>\n<li>\"Alguém usou a minha água para assinar um crime. Isso também tem preço.\"</li>\n</ul></div>\n<p><strong>Relógio de atitude (oculto):</strong> suspeita → aliada perigosa → vingativa. Avança quando os PJs a ameaçam ou a expõem; recua quando trazem provas e respeito.</p>\n\n\n<h3>Prof. Dr. Natan Arcanjo — o benfeitor</h3><p class=\"adc-cap\">@UUID[Actor.HQCSaaMT4kJx9cdw]{Abrir a ficha}</p><div class=\"adc-portrait\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/retratos/prof-natan-arcanjo.webp\"></div>\n<p>Sessentão de barba bem aparada, casaco de tweed, sorriso paciente. Doutor em mitologia comparada; a especialidade dele são releituras e equivalências entre mitos. Fundador do Residencial Monte Ararate, aparece na TV toda noite pedindo calma e doações.<br><strong>Mythos:</strong> Noé, o escolhido que sobrevive ao dilúvio na arca, com dois de cada espécie.<br><strong>Quer:</strong> completar a coleção e provar que dois mitos equivalentes geram um terceiro. Para isso, a enchente não pode acabar.<br><strong>Tem:</strong> o Residencial, a confiança da cidade, contatos na polícia e na imprensa, o último caderno do Elias e o olhar de quem reconhece um Mythos numa frase.<br><strong>Como interpretar:</strong> professor gentil, que explica demais. Faz perguntas sobre a história de cada um e acerta o mito por trás. Nunca levanta a voz. Atacado em público, vira mártir.</p>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas do Natan:</p><ul>\n<li>\"Toda cultura conta a mesma enchente. Muda o nome do barco.\"</li>\n<li>\"Você me lembra alguém. Uma história antiga, de outro lugar. Conhece?\"</li>\n<li>\"Aqui em cima ninguém se molha. É só isso que eu ofereço.\"</li>\n<li>\"O Elias era um homem doente. Eu tentei ajudar. Todos tentamos.\"</li>\n<li>\"Dois de cada. Nunca um só. Um só é sobra.\"</li>\n</ul></div>\n\n\n<h3>Dra. Frida Vanir — a cientista do Fólkvangr</h3><p class=\"adc-cap\">@UUID[Actor.zdERk0BoSYHPmevw]{Abrir a ficha}</p><div class=\"adc-portrait\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/retratos/dra-frida-vanir.webp\"></div>\n<p>Quarenta e poucos anos, alta, cabelo claro preso, jaleco impecável por cima de roupa cara. Diretora do Instituto Fólkvangr, clínica de reprodução premiada. Encantadora com pacientes, fria com funcionários.<br><strong>Mythos:</strong> Freyja, deusa da fertilidade que fica com metade dos mortos em batalha, enquanto o Odin leva a outra metade.<br><strong>Quer:</strong> um exército com Mythos para proteger o Odin de uma queda que ela teme. Ela acredita que ele não sabe e não aprovaria.<br><strong>Tem:</strong> o laboratório no subsolo, incubadoras onde o Mythos dela acelera a gestação para semanas, os primeiros bebês, seguranças particulares e gente procurando a Pietra.<br><strong>Como interpretar:</strong> sedutora, objetiva, general disfarçada de médica. Trata os bebês como \"o futuro\". O ponto fraco dela é o Odin: só a ideia de ele descobrir a faz hesitar.</p>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas da Frida:</p><ul>\n<li>\"Fertilidade não é milagre. É método.\"</li>\n<li>\"Toda guerra é vencida antes de começar. Por quem se preparou.\"</li>\n<li>\"O professor coleciona. Eu construo.\"</li>\n<li>\"Algumas pessoas merecem ser protegidas mesmo que não peçam.\"</li>\n</ul></div>\n<p><strong>Relógio de atitude (oculto):</strong> cúmplice → instável → traidora. Avança quando os PJs mencionam o Odin ou mostram que o Natan só quer a coleção; no fim, ela pode entregar o Natan para salvar o projeto.</p>\n\n\n<h3>Pietra — a enfermeira escondida</h3><p class=\"adc-cap\">@UUID[Actor.eveWlJqsJxcoZLV3]{Abrir a ficha}</p><div class=\"adc-portrait\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/retratos/pietra.webp\"></div>\n<p>Trinta anos, cansada, cabelo molhado o tempo todo, uniforme de enfermagem por baixo do casaco. Trabalhou no posto de saúde do Residencial e foi transferida para a clínica. Viu o subsolo. Desde a morte do Elias, está escondida num bairro que alaga.<br><strong>Mythos (despertando):</strong> Pirra, a sobrevivente do dilúvio grego que repovoou o mundo jogando pedras por cima do ombro.<br><strong>Quer:</strong> sobreviver e, no fundo, salvar os bebês. Sente culpa pela morte do Elias.<br><strong>Tem:</strong> o caminho até o subsolo, os códigos de acesso, o nome dos primeiros bebês e o depoimento que liga a clínica à morte.<br><strong>Como interpretar:</strong> assustada, desconfiada, fala rápido. Pedras e seixos aparecem perto dela sem explicação.</p>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas da Pietra:</p><ul>\n<li>\"Eu só disse que não aguentava mais. Só isso. E no dia seguinte ele estava morto.\"</li>\n<li>\"Eles não choram como os outros bebês.\"</li>\n<li>\"Não me levem pro morro. Qualquer lugar, menos o morro.\"</li>\n<li>\"Se ninguém cuidar deles, quem vai?\"</li>\n</ul></div>\n<p><strong>Relógio de atitude (oculto):</strong> aliada → instável → ameaça. Tratada com cuidado, vira a aliada que abre o subsolo. Usada ou entregue, o Mythos de \"mãe de uma humanidade nova\" a puxa para o lado da Frida.</p>\n\n\n<h3>Detetive Enkidu</h3><p class=\"adc-cap\">@UUID[Actor.Nu7kBXIWyO8F2DHa]{Abrir a ficha}</p>\n<p>A detetive responsável pelo caso. Viu a banheira, sabe que não foi acidente e foi mandada arquivar. Entra no caso como ponte para os PJs: chama, abre portas por fora da polícia e recebe as provas mundanas no final. Use a sua versão da Enkidu, ou uma detetive da sua mesa, com outro nome. Se ela terminou o Asas de Cera foragida, ela investiga por fora: sem distintivo, chama os PJs por conta própria e não abre nenhuma porta oficial. Os PJs entram nos lugares por conta deles.</p>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas da Enkidu:</p><ul>\n<li>\"Oficialmente, esse caso não existe. Extraoficialmente, preciso de vocês.\"</li>\n<li>\"Torneira fechada. Banheira cheia. Água de rio. Me explica.\"</li>\n<li>\"Eu não posso escrever o que eu vi. Vocês podem provar.\"</li>\n</ul></div>\n<h3>Figurantes</h3><p class=\"adc-cap\">@UUID[Actor.ryeaaVdveFWEyFU6]{Otávio Brandt}</p><p class=\"adc-cap\">@UUID[Actor.8qPFg5oL3LE4iD3E]{Vereadora Sueli}</p><p class=\"adc-cap\">@UUID[Actor.nAFRJJRWBTBhrqp2]{Seu Lourival}</p><p class=\"adc-cap\">@UUID[Actor.gFtvhyjrWBJUqLbS]{Dona Celina}</p>\n<ul>\n<li><strong>Otávio Brandt, editor do jornal:</strong> cansado, defensivo. \"O Elias vendia jornal. Ninguém aqui gostava dele.\"</li>\n<li><strong>Vereadora Sueli Marques, exposta pela coluna:</strong> reabilitada depois do vazamento dos cadernos. \"Palavras de um louco. A cidade finalmente sabe.\"</li>\n<li><strong>Seu Lourival, porteiro do prédio do Elias:</strong> ouviu a água correr na noite do crime. \"A água do prédio tava cortada desde as dez.\"</li>\n<li><strong>Dona Celina, moradora do bloco de baixo do Residencial:</strong> grata, devota ao professor. \"Ele salvou a minha família. Quem fala mal dele não sabe o que é perder tudo.\"</li>\n<li><strong>Bruno, segurança da Frida:</strong> educado e firme. \"A doutora não atende sem hora marcada.\"</li>\n</ul>\n</div>",
+      "content": "<div class=\"mesa-alta o-som-da-chuva\">\n<h3>Elias Lil — o colunista que ouvia demais</h3><p class=\"adc-cap\">@UUID[Actor.RlYfYA9DZHOd9SuZ]{Abrir a ficha}</p><div class=\"adc-portrait\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/retratos/elias-lil.webp\"></div>\n<p>Cinquentão magro, olheiras fundas, sempre de fone sem música. Assinava \"Ouvi pela cidade\", a coluna de fofocas mais lida e mais odiada da cidade. Aparece só em fotos, nos cadernos e nas lembranças dos outros.<br><strong>Mythos:</strong> Enlil, o deus que mandou o dilúvio porque o barulho dos humanos não o deixava dormir.<br><strong>Queria:</strong> silêncio. No fim, queria desfazer o próprio pedido.<br><strong>Tem:</strong> dezenas de cadernos com tudo o que ouviu; o último, que registra a conversa da Pietra e a decisão de parar a chuva, está com o Natan.<br><strong>Como interpretar:</strong> pelos cadernos. Frases cortadas, vozes misturadas, de repente uma linha lúcida.</p>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas de Elias (nos cadernos):</p><ul>\n<li>\"Quarta, 3h12. Uma mulher reza no 14º andar. Um cachorro. Um bebê. Alguém mente para a mãe.\"</li>\n<li>\"Se a cidade calasse a boca por uma noite, uma só, eu dormiria.\"</li>\n<li>\"A chuva ajuda. A chuva não basta.\"</li>\n<li>\"Ouvi a enfermeira. Agora eu sei para que serve a chuva. Amanhã eu peço que pare.\"</li>\n</ul></div>\n\n\n<h3>Madame Jade — a intermediária das Águas de Jade</h3><p class=\"adc-cap\">@UUID[Actor.OXRy9DlR4l3djK0R]{Abrir a ficha}</p><div class=\"adc-portrait\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/retratos/madame-jade.webp\"></div>\n<p>Mulher de idade indefinida, elegante, saia verde-escura, voz baixa que obriga os outros a chegarem perto. Dona das Águas de Jade, uma casa de banhos refinada onde se vai pedir favores. Se alguém conhece a pessoa que resolve o seu problema, é ela.<br><strong>Mythos:</strong> Chalchiuhtlicue, \"a da saia de jade\", deusa asteca das águas correntes, dos partos e do dilúvio que encerrou o Sol de Água.<br><strong>Quer:</strong> que contratos sejam cumpridos. Ela não tem prazer na chuva; só cumpre o que acertou.<br><strong>Tem:</strong> uma rede de favores que cobre a cidade, e a chuva. Ela não sabia que o Elias queria parar.<br><strong>Como interpretar:</strong> calma, cortês, sempre negociando. Nunca diz não, diz \"isso tem um preço\". Quando descobre que foi usada, a calma vira água parada: perigosa.</p>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas de Madame Jade:</p><ul>\n<li>\"Aqui ninguém pede nada de graça. Nem eu.\"</li>\n<li>\"Eu não resolvo problemas, querido. Eu apresento pessoas.\"</li>\n<li>\"O senhor Lil era um cliente. Clientes têm sigilo, inclusive os mortos.\"</li>\n<li>\"Um acordo só acaba quando quem pediu diz que acabou.\"</li>\n<li>\"Alguém usou a minha água para assinar um crime. Isso também tem preço.\"</li>\n</ul></div>\n<p><strong>Relógio de atitude (oculto):</strong> suspeita → aliada perigosa → vingativa. Avança quando os PJs a ameaçam ou a expõem; recua quando trazem provas e respeito.</p>\n\n\n<h3>Prof. Dr. Natan Arcanjo — o benfeitor</h3><p class=\"adc-cap\">@UUID[Actor.HQCSaaMT4kJx9cdw]{Abrir a ficha}</p><div class=\"adc-portrait\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/retratos/prof-natan-arcanjo.webp\"></div>\n<p>Sessentão de barba bem aparada, casaco de tweed, sorriso paciente. Doutor em mitologia comparada; a especialidade dele são releituras e equivalências entre mitos. Fundador do Residencial Monte Ararate, aparece na TV toda noite pedindo calma e doações.<br><strong>Mythos:</strong> Noé, o escolhido que sobrevive ao dilúvio na arca, com dois de cada espécie.<br><strong>Quer:</strong> completar a coleção e provar que dois mitos equivalentes geram um terceiro. Para isso, a enchente não pode acabar.<br><strong>Tem:</strong> o Residencial, a confiança da cidade, contatos na polícia e na imprensa, o último caderno do Elias e o olhar de quem reconhece um Mythos numa frase.<br><strong>Como interpretar:</strong> professor gentil, que explica demais. Faz perguntas sobre a história de cada um e acerta o mito por trás. Nunca levanta a voz. Atacado em público sem provas, a multidão o protege.</p>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas do Natan:</p><ul>\n<li>\"Toda cultura conta a mesma enchente. Muda o nome do barco.\"</li>\n<li>\"Você me lembra alguém. Uma história antiga, de outro lugar. Conhece?\"</li>\n<li>\"Aqui em cima ninguém se molha. É só isso que eu ofereço.\"</li>\n<li>\"O Elias era um homem doente. Eu tentei ajudar. Todos tentamos.\"</li>\n<li>\"Dois de cada. Nunca um só. Um só é sobra.\"</li>\n</ul></div>\n\n\n<h3>Dra. Frida Vanir — a cientista do Fólkvangr</h3><p class=\"adc-cap\">@UUID[Actor.zdERk0BoSYHPmevw]{Abrir a ficha}</p><div class=\"adc-portrait\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/retratos/dra-frida-vanir.webp\"></div>\n<p>Quarenta e poucos anos, alta, cabelo claro preso, jaleco impecável por cima de roupa cara. Diretora do Instituto Fólkvangr, clínica de reprodução premiada. Encantadora com pacientes, fria com funcionários.<br><strong>Mythos:</strong> Freyja, deusa da fertilidade que fica com metade dos mortos em batalha, enquanto o Odin leva a outra metade.<br><strong>Quer:</strong> um exército com Mythos para proteger o Odin de uma queda que ela teme. Ela acredita que ele não sabe e não aprovaria.<br><strong>Tem:</strong> o laboratório no subsolo, incubadoras onde o Mythos dela acelera a gestação para semanas, os primeiros bebês, seguranças particulares e gente procurando a Pietra.<br><strong>Como interpretar:</strong> sedutora, objetiva, general disfarçada de médica. Trata os bebês como \"o futuro\". O ponto fraco dela é o Odin: só a ideia de ele descobrir a faz hesitar.</p>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas da Frida:</p><ul>\n<li>\"Fertilidade não é milagre. É método.\"</li>\n<li>\"Toda guerra é vencida antes de começar. Por quem se preparou.\"</li>\n<li>\"O professor coleciona. Eu construo.\"</li>\n<li>\"Algumas pessoas merecem ser protegidas mesmo que não peçam.\"</li>\n</ul></div>\n<p><strong>Relógio de atitude (oculto):</strong> cúmplice → instável → traidora. Avança quando os PJs mencionam o Odin ou mostram que o Natan só quer a coleção; no fim, ela pode entregar o Natan para salvar o projeto.</p>\n\n\n<h3>Pietra — a enfermeira escondida</h3><p class=\"adc-cap\">@UUID[Actor.eveWlJqsJxcoZLV3]{Abrir a ficha}</p><div class=\"adc-portrait\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/retratos/pietra.webp\"></div>\n<p>Trinta anos, cansada, cabelo molhado o tempo todo, uniforme de enfermagem por baixo do casaco. Trabalhou no posto de saúde do Residencial e foi transferida para a clínica. Viu o subsolo. Desde a morte do Elias, está escondida num bairro que alaga.<br><strong>Mythos (despertando):</strong> Pirra, a sobrevivente do dilúvio grego que repovoou o mundo jogando pedras por cima do ombro.<br><strong>Quer:</strong> sobreviver e, no fundo, salvar os bebês. Sente culpa pela morte do Elias.<br><strong>Tem:</strong> o caminho até o subsolo, os códigos de acesso, o nome dos primeiros bebês e o depoimento que liga a clínica à morte.<br><strong>Como interpretar:</strong> assustada, desconfiada, fala rápido. Pedras e seixos aparecem perto dela sem explicação.</p>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas da Pietra:</p><ul>\n<li>\"Eu só disse que não aguentava mais. Só isso. E no dia seguinte ele estava morto.\"</li>\n<li>\"Eles não choram como os outros bebês.\"</li>\n<li>\"Não me levem pro morro. Qualquer lugar, menos o morro.\"</li>\n<li>\"Se ninguém cuidar deles, quem vai?\"</li>\n</ul></div>\n<p><strong>Relógio de atitude (oculto):</strong> aliada → instável → ameaça. Tratada com cuidado, vira a aliada que abre o subsolo. Usada ou entregue, o Mythos de \"mãe de uma humanidade nova\" a puxa para o lado da Frida.</p>\n\n\n<h3>Detetive Enkidu</h3><p class=\"adc-cap\">@UUID[Actor.Nu7kBXIWyO8F2DHa]{Abrir a ficha}</p>\n<p>A detetive responsável pelo caso. Viu a banheira, sabe que não foi acidente e foi mandada arquivar. Entra no caso como ponte para os PJs: chama, abre portas por fora da polícia e recebe as provas mundanas no final. Use a sua versão da Enkidu, ou uma detetive da sua mesa, com outro nome. Se ela terminou o Asas de Cera foragida, ela investiga por fora: sem distintivo, chama os PJs por conta própria e não abre nenhuma porta oficial. Os PJs entram nos lugares por conta deles.</p>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas da Enkidu:</p><ul>\n<li>\"Oficialmente, esse caso não existe. Extraoficialmente, preciso de vocês.\"</li>\n<li>\"Torneira fechada. Banheira cheia. Água de rio. Me explica.\"</li>\n<li>\"Eu não posso escrever o que eu vi. Vocês podem provar.\"</li>\n</ul></div>\n<h3>Figurantes</h3><p class=\"adc-cap\">@UUID[Actor.ryeaaVdveFWEyFU6]{Otávio Brandt}</p><p class=\"adc-cap\">@UUID[Actor.8qPFg5oL3LE4iD3E]{Vereadora Sueli}</p><p class=\"adc-cap\">@UUID[Actor.nAFRJJRWBTBhrqp2]{Seu Lourival}</p><p class=\"adc-cap\">@UUID[Actor.gFtvhyjrWBJUqLbS]{Dona Celina}</p>\n<ul>\n<li><strong>Otávio Brandt, editor do jornal:</strong> cansado, defensivo. \"O Elias vendia jornal. Ninguém aqui gostava dele.\"</li>\n<li><strong>Vereadora Sueli Marques, exposta pela coluna:</strong> reabilitada depois do vazamento dos cadernos. \"Palavras de um louco. A cidade finalmente sabe.\"</li>\n<li><strong>Seu Lourival, porteiro do prédio do Elias:</strong> ouviu a água correr na noite do crime. \"A água do prédio tava cortada desde as dez.\"</li>\n<li><strong>Dona Celina, moradora do bloco de baixo do Residencial:</strong> grata, devota ao professor. \"Ele salvou a minha família. Quem fala mal dele não sabe o que é perder tudo.\"</li>\n<li><strong>Bruno, segurança da Frida:</strong> educado e firme. \"A doutora não atende sem hora marcada.\"</li>\n</ul>\n</div>",
       "markdown": ""
      },
      "image": {},
@@ -2915,7 +3257,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<div class=\"mesa-alta o-som-da-chuva\"><figure class=\"adc-hero\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/a-rua-alagada.webp\"></figure>\n<h3>Camada 1 — \"Palavras de um louco\"</h3>\n<blockquote class=\"adc-summary\">\n<p><strong>Resumo:</strong> dias 35 e 36. Os PJs descobrem que o Elias foi assassinado, que muita gente ganhou com a morte e que a água da banheira aponta para alguém ligado à chuva. A sessão termina com a Madame Jade como principal suspeita e a primeira menção à enfermeira.</p>\n</blockquote>\n<h4>1.1 Apartamento do Elias — a banheira</h4>\n<p><strong>Clima:</strong> apartamento abafado, cheiro de papel molhado, fita policial rasgada na porta. <strong>Obstáculo:</strong> o lugar está lacrado; a Enkidu só pode deixá-los entrar por pouco tempo, e o porteiro está de olho.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> A fita amarela já está descolando com a umidade. Lá dentro, pilhas de cadernos tomam a mesa, o sofá, o chão. Nenhum barulho, só a chuva na janela. A detetive empurra a porta do banheiro: a banheira continua cheia, de uma água turva que ninguém esvaziou.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Enkidu:</strong> \"Torneira fechada. Banheira cheia. Água de rio. Me explica.\"</li>\n<li><strong>Enkidu:</strong> \"O laudo diz que ele escorregou. O chefe diz que é pra esquecer.\"</li>\n<li><strong>Seu Lourival:</strong> \"A água do prédio tava cortada desde as dez. Eu mesmo fechei o registro.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li><strong>Prova: a água da banheira.</strong> Turva, com folhas e cheiro de rio. O registro do prédio estava fechado naquela noite.</li>\n<li>Faltam cadernos: a numeração vai até o 47, mas o 48 não está em lugar nenhum.</li>\n<li>Duas xícaras na pia: o Elias recebeu alguém.</li>\n<li>Um cartão de visita verde-escuro, sem nome, só um endereço: <em>Águas de Jade</em>.</li>\n<li>Para Portais: a água \"lembra\" de ter sido chuva e corre para o ralo mesmo parada. Alguém ligado à água passou por aqui, ou quer parecer que passou.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> redação do jornal (1.2), quem ganhou com a morte (1.3), Águas de Jade (1.5).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/apartamento-do-elias.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.Qt9FcwQ78qzM8Fi1]{Abrir a cena: 1.1 Apartamento do Elias}</p>\n\n<h4>1.2 Redação do jornal — \"Ouvi pela cidade\"</h4>\n<p><strong>Clima:</strong> redação esvaziada, telas ligadas, goteiras em baldes. <strong>Obstáculo:</strong> o editor Otávio está na defensiva; o jornal lucrou com a coluna e depois com o escândalo.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> Metade das mesas está vazia. Baldes espalhados pelo chão recolhem goteiras num ritmo irregular. Na parede, uma foto antiga do Elias recebendo um prêmio, com alguém já tendo rabiscado \"LOUCO\" por cima do vidro.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Otávio Brandt:</strong> \"O Elias vendia jornal. Ninguém aqui gostava dele.\"</li>\n<li><strong>Otávio Brandt:</strong> \"Os cadernos? Chegaram numa caixa, sem remetente, um dia depois da morte. A gente publicou. É notícia.\"</li>\n<li><strong>Otávio Brandt:</strong> \"Nas últimas semanas ele só falava de chuva e de um tal de silêncio.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>Os cadernos vazados chegaram sem remetente, no dia 33. Quem os entregou queria desacreditar o Elias.</li>\n<li>A coluna do Elias, dias antes da chuva: \"Alguém nesta cidade prometeu me dar silêncio.\"</li>\n<li>A lista dos expostos nos últimos meses: vereadores, empresários, uma socialite. Bom material para 1.3.</li>\n<li>Um rascunho não publicado, dia 31: \"Ouvi uma conversa numa clínica. Ainda não sei o que é.\"</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> quem ganhou com a morte (1.3), a rua alagada (1.4), o enterro (1.6).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/redacao-do-jornal.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.hG5kbrElUyk4PcP0]{Abrir a cena: 1.2 Redação do jornal}</p>\n\n<h4>1.3 Quem ganhou com a morte — a vereadora</h4>\n<p><strong>Clima:</strong> gabinete com ar-condicionado no máximo, sorrisos ensaiados, assessores por toda parte. <strong>Obstáculo:</strong> a vereadora Sueli Marques está reabilitada e não tem motivo nenhum para colaborar.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> O gabinete da vereadora parece de outro mundo: seco, iluminado, com flores frescas. Na TV da recepção, a própria Sueli dá uma entrevista sobre \"a importância de não acreditar em boatos\".</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Sueli Marques:</strong> \"Palavras de um louco. A cidade finalmente sabe.\"</li>\n<li><strong>Sueli Marques:</strong> \"Eu não matei ninguém. Eu só agradeci quando ele morreu.\"</li>\n<li><strong>Sueli Marques:</strong> \"Se querem alguém que ganhou mais que eu, procurem quem pediu para arquivar.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>Suspeito falso: a Sueli tem álibi sólido e motivo, mas não tem relação com água nem com Mythos.</li>\n<li>Ela confirma que a pressão para arquivar \"veio de cima, de gente muito bem vista\". Ainda sem nome.</li>\n<li>Ela ganhou o processo contra o jornal no dia 34, graças aos cadernos vazados.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> a rua alagada (1.4), Águas de Jade (1.5), o enterro (1.6).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/gabinete-da-vereadora.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.q7yXLRuhgDsOv9wU]{Abrir a cena: 1.3 Gabinete da vereadora}</p>\n\n<h4>1.4 A rua alagada — a cidade afundando</h4>\n<p><strong>Clima:</strong> água pelo joelho, carros abandonados, sirenes ao longe. <strong>Obstáculo:</strong> atravessar a cidade custa tempo, e a água se comporta errado.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> A avenida virou um rio. Gente atravessa com sacolas na cabeça, um ônibus parado serve de ilha. Num telão de loja, ainda funcionando, um professor de barba grisalha pede calma à cidade e mostra um conjunto habitacional iluminado no alto do morro.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Natan Arcanjo (no telão):</strong> \"Ninguém vai ficar para trás. O Residencial Monte Ararate está de portas abertas.\"</li>\n<li><strong>Morador ilhado:</strong> \"Faz trinta e cinco dias. Trinta e cinco. Isso não é chuva, é castigo.\"</li>\n<li><strong>Socorrista:</strong> \"Daqui a cinco dias fecham o Ararate. Depois disso, é cada um por si.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>O prazo: o Residencial fecha as portas no 40º dia. Faltam cinco.</li>\n<li>A chuva cai mais forte onde há discussão e barulho, e afina onde as pessoas se calam.</li>\n<li>Para Portais: a água corre morro abaixo, mas parece \"querer\" subir em direção ao Residencial.</li>\n<li>Perigo: a correnteza (ver <em>Perigos de combate</em>). Usar como travessia, não como luta.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> Águas de Jade (1.5), o enterro (1.6). Plantar o Residencial para a Sessão 2.</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/a-rua-alagada.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.SUop7Vekyi5quPUt]{Abrir a cena: 1.4 A rua alagada}</p>\n\n<h4>1.5 Águas de Jade — a intermediária</h4>\n<p><strong>Clima:</strong> vapor, mármore escuro, silêncio caro. Tudo lá dentro está seco, menos as piscinas. <strong>Obstáculo:</strong> ninguém fala com a Madame Jade sem oferecer algo. Ela não fala de clientes.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> Atrás de uma porta discreta, a chuva some. O ar é morno e cheira a eucalipto. Piscinas de água verde-escura refletem luminárias baixas, e pessoas importantes conversam em voz baixa enroladas em toalhas brancas. Uma mulher de saia verde ergue os olhos e sorri como quem já esperava vocês.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Madame Jade:</strong> \"Aqui ninguém pede nada de graça. Nem eu.\"</li>\n<li><strong>Madame Jade:</strong> \"O senhor Lil era um cliente. Clientes têm sigilo, inclusive os mortos.\"</li>\n<li><strong>Madame Jade:</strong> \"Eu não resolvo problemas, querido. Eu apresento pessoas.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>Ela confirma, com preço, que o Elias foi cliente e que \"conseguiu o que pediu\". Não diz o quê.</li>\n<li>Trava: ela não revela o pacto nesta sessão, por mais alta que seja a rolagem. Só com provas da Sessão 2.</li>\n<li>Ela não sabe que o Elias queria parar a chuva. Se ouvir isso sem prova, desconfia: \"Quem te contou isso?\"</li>\n<li>Para Portais: a água das piscinas e a da banheira parecem da mesma família, mas não são iguais. A da banheira é água de bueiro.</li>\n<li>Quem indicou o Elias a ela? \"Um amigo dele, um homem culto.\" Ela não diz o nome ainda.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> o enterro (1.6). Volta às Águas de Jade na Sessão 2 (2.2).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/aguas-de-jade.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.7m5EyMBE9b57DgL1]{Abrir a cena: 1.5 Águas de Jade}</p>\n\n<h4>1.6 O enterro na chuva — quem veio</h4>\n<p><strong>Clima:</strong> cemitério encharcado, poucos guarda-chuvas, coveiros com pressa. <strong>Obstáculo:</strong> quase ninguém veio, e quem veio tem algo a esconder.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> A cova está meio cheia de água antes mesmo de o caixão descer. Meia dúzia de guarda-chuvas pretos. Um senhor de barba grisalha e casaco de tweed segura o seu sobre a cabeça de uma viúva que não é de ninguém, só uma vizinha que chora.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Natan Arcanjo:</strong> \"O Elias era um homem doente. Eu tentei ajudar. Todos tentamos.\"</li>\n<li><strong>Natan Arcanjo:</strong> \"Você me lembra alguém. Uma história antiga, de outro lugar. Conhece?\"</li>\n<li><strong>Desconhecido (o recado do Aviso):</strong> um bilhete enfiado no bolso de um PJ: \"Deixe o afogado em paz.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>O Natan se apresenta como amigo e \"conselheiro\" do Elias. É gentil demais e faz perguntas demais sobre os PJs.</li>\n<li>Trava: nada liga o Natan ao crime nesta sessão. Ele é só o benfeitor da TV.</li>\n<li><strong>Prova: página arrancada do caderno 48</strong>, achada pela vizinha no bolso do casaco que ficou pendurado atrás da porta do banheiro: \"A enfermeira chorando com a doutora. Ouvi tudo.\"</li>\n<li>O bilhete do Aviso foi deixado por alguém da equipe da Frida, de luvas. Ninguém viu quem.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> gancho para a Sessão 2. Quem é a enfermeira? (2.1) O que a Madame Jade esconde? (2.2) Por que o professor sabia tanto? (2.3)</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/o-enterro-na-chuva.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.ENwGU35PfqOR5GvR]{Abrir a cena: 1.6 O enterro na chuva}</p>\n\n</div>",
+      "content": "<div class=\"mesa-alta o-som-da-chuva\"><figure class=\"adc-hero\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/a-rua-alagada.webp\"></figure>\n<h3>Camada 1 — \"Palavras de um louco\"</h3>\n<blockquote class=\"adc-summary\">\n<p><strong>Resumo:</strong> dias 35 e 36. Os PJs descobrem que o Elias foi assassinado, que muita gente ganhou com a morte e que a água da banheira aponta para alguém ligado à chuva. A sessão termina com a Madame Jade como principal suspeita e a primeira menção à enfermeira.</p>\n</blockquote>\n<h4>1.1 Apartamento do Elias — a banheira</h4>\n<p><strong>Clima:</strong> apartamento abafado, cheiro de papel molhado, fita policial rasgada na porta. <strong>Obstáculo:</strong> o lugar está lacrado; a Enkidu só pode deixá-los entrar por pouco tempo, e o porteiro está de olho.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> A fita amarela já está descolando com a umidade. Lá dentro, pilhas de cadernos tomam a mesa, o sofá, o chão. Nenhum barulho, só a chuva na janela. A detetive empurra a porta do banheiro: a banheira continua cheia, de uma água turva que ninguém esvaziou.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Enkidu:</strong> \"Torneira fechada. Banheira cheia. Água de rio. Me explica.\"</li>\n<li><strong>Enkidu:</strong> \"O laudo diz que ele escorregou. O chefe diz que é pra esquecer.\"</li>\n<li><strong>Seu Lourival:</strong> \"A água do prédio tava cortada desde as dez. Eu mesmo fechei o registro.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li><strong>Prova: a água da banheira.</strong> Turva, com folhas e cheiro de rio. O registro do prédio estava fechado naquela noite.</li>\n<li>Faltam cadernos: a numeração vai até o 47, mas o 48 não está em lugar nenhum.</li>\n<li>Duas xícaras na pia: o Elias recebeu alguém.</li>\n<li>Um cartão de visita verde-escuro, sem nome, só um endereço: <em>Águas de Jade</em>.</li>\n<li>Para Portais: a água \"lembra\" de ter sido chuva e corre para o ralo mesmo parada. Alguém ligado à água passou por aqui, ou quer parecer que passou.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> redação do jornal (1.2), quem ganhou com a morte (1.3), Águas de Jade (1.5).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/apartamento-do-elias.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.Qt9FcwQ78qzM8Fi1]{Abrir a cena: 1.1 Apartamento do Elias}</p>\n\n<h4>1.2 Redação do jornal — \"Ouvi pela cidade\"</h4>\n<p><strong>Clima:</strong> redação esvaziada, telas ligadas, goteiras em baldes. <strong>Obstáculo:</strong> o editor Otávio está na defensiva; o jornal lucrou com a coluna e depois com o escândalo.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> Metade das mesas está vazia. Baldes espalhados pelo chão recolhem goteiras num ritmo irregular. Na parede, uma foto antiga do Elias recebendo um prêmio, com alguém já tendo rabiscado \"LOUCO\" por cima do vidro.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Otávio Brandt:</strong> \"O Elias vendia jornal. Ninguém aqui gostava dele.\"</li>\n<li><strong>Otávio Brandt:</strong> \"Os cadernos? Chegaram numa caixa, sem remetente, um dia depois da morte. A gente publicou. É notícia.\"</li>\n<li><strong>Otávio Brandt:</strong> \"Nas últimas semanas ele só falava de chuva e de um tal de silêncio.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>Os cadernos vazados chegaram sem remetente, no dia 33. Quem os entregou queria desacreditar o Elias. A caixa ainda está na redação, com a etiqueta de um malote interno da universidade.</li>\n<li>A coluna do Elias, dias antes da chuva: \"Alguém nesta cidade prometeu me dar silêncio.\"</li>\n<li>A lista dos expostos nos últimos meses: vereadores, empresários, uma socialite. Bom material para 1.3.</li>\n<li>Um rascunho não publicado, dia 31: \"Ouvi uma conversa numa clínica. Ainda não sei o que é.\"</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> quem ganhou com a morte (1.3), a rua alagada (1.4), o enterro (1.6).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/redacao-do-jornal.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.hG5kbrElUyk4PcP0]{Abrir a cena: 1.2 Redação do jornal}</p>\n\n<h4>1.3 Quem ganhou com a morte — a vereadora</h4>\n<p><strong>Clima:</strong> gabinete com ar-condicionado no máximo, sorrisos ensaiados, assessores por toda parte. <strong>Obstáculo:</strong> a vereadora Sueli Marques está reabilitada e não tem motivo nenhum para colaborar.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> O gabinete da vereadora parece de outro mundo: seco, iluminado, com flores frescas. Na TV da recepção, a própria Sueli dá uma entrevista sobre \"a importância de não acreditar em boatos\".</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Sueli Marques:</strong> \"Palavras de um louco. A cidade finalmente sabe.\"</li>\n<li><strong>Sueli Marques:</strong> \"Eu não matei ninguém. Eu só agradeci quando ele morreu.\"</li>\n<li><strong>Sueli Marques:</strong> \"Se querem alguém que ganhou mais que eu, procurem quem pediu para arquivar.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>Suspeito falso: a Sueli tem álibi sólido e motivo, mas não tem relação com água nem com Mythos.</li>\n<li>Ela confirma que a pressão para arquivar \"veio de cima, de gente muito bem vista\". Ainda sem nome.</li>\n<li>Ela ganhou o processo contra o jornal no dia 34, graças aos cadernos vazados.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> a rua alagada (1.4), Águas de Jade (1.5), o enterro (1.6).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/gabinete-da-vereadora.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.q7yXLRuhgDsOv9wU]{Abrir a cena: 1.3 Gabinete da vereadora}</p>\n\n<h4>1.4 A rua alagada — a cidade afundando</h4>\n<p><strong>Clima:</strong> água pelo joelho, carros abandonados, sirenes ao longe. <strong>Obstáculo:</strong> atravessar a cidade custa tempo, e a água se comporta errado.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> A avenida virou um rio. Gente atravessa com sacolas na cabeça, um ônibus parado serve de ilha. Num telão de loja, ainda funcionando, um professor de barba grisalha pede calma à cidade e mostra um conjunto habitacional iluminado no alto do morro.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Natan Arcanjo (no telão):</strong> \"Ninguém vai ficar para trás. O Residencial Monte Ararate está de portas abertas.\"</li>\n<li><strong>Morador ilhado:</strong> \"Faz trinta e cinco dias. Trinta e cinco. Isso não é chuva, é castigo.\"</li>\n<li><strong>Socorrista:</strong> \"Daqui a cinco dias fecham o Ararate. Depois disso, é cada um por si.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>O prazo: o Residencial fecha as portas no 40º dia. Faltam cinco.</li>\n<li>A chuva cai mais forte onde há discussão e barulho, e afina onde as pessoas se calam.</li>\n<li>Para Portais: a água corre morro abaixo, mas parece \"querer\" subir em direção ao Residencial.</li>\n<li>Perigo: a correnteza (ver <em>Perigos de combate</em>). Usar como travessia, não como luta.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> Águas de Jade (1.5), o enterro (1.6). Plantar o Residencial para a Sessão 2.</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/a-rua-alagada.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.SUop7Vekyi5quPUt]{Abrir a cena: 1.4 A rua alagada}</p>\n\n<h4>1.5 Águas de Jade — a intermediária</h4>\n<p><strong>Clima:</strong> vapor, mármore escuro, silêncio caro. Tudo lá dentro está seco, menos as piscinas. <strong>Obstáculo:</strong> ninguém fala com a Madame Jade sem oferecer algo. Ela não fala de clientes.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> Atrás de uma porta discreta, a chuva some. O ar é morno e cheira a eucalipto. Piscinas de água verde-escura refletem luminárias baixas, e pessoas importantes conversam em voz baixa enroladas em toalhas brancas. Uma mulher de saia verde ergue os olhos e sorri como quem já esperava vocês.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Madame Jade:</strong> \"Aqui ninguém pede nada de graça. Nem eu.\"</li>\n<li><strong>Madame Jade:</strong> \"O senhor Lil era um cliente. Clientes têm sigilo, inclusive os mortos.\"</li>\n<li><strong>Madame Jade:</strong> \"Eu não resolvo problemas, querido. Eu apresento pessoas.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>Ela confirma, com preço, que o Elias foi cliente e que \"conseguiu o que pediu\". Não diz o quê.</li>\n<li>Trava: ela não revela o pacto nesta sessão, por mais alta que seja a rolagem. Só com provas da Sessão 2.</li>\n<li>Ela não sabe que o Elias queria parar a chuva. Se ouvir isso sem prova, desconfia: \"Quem te contou isso?\"</li>\n<li>Para Portais: a água das piscinas e a da banheira parecem da mesma família, mas não são iguais. A da banheira é água de bueiro.</li>\n<li>Quem indicou o Elias a ela? \"Um amigo dele, um homem culto.\" Ela não diz o nome ainda.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> o enterro (1.6). Volta às Águas de Jade na Sessão 2 (2.2).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/aguas-de-jade.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.7m5EyMBE9b57DgL1]{Abrir a cena: 1.5 Águas de Jade}</p>\n\n<h4>1.6 O enterro na chuva — quem veio</h4>\n<p><strong>Clima:</strong> cemitério encharcado, poucos guarda-chuvas, coveiros com pressa. <strong>Obstáculo:</strong> quase ninguém veio, e quem veio tem algo a esconder.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> A cova está meio cheia de água antes mesmo de o caixão descer. Meia dúzia de guarda-chuvas pretos. Um senhor de barba grisalha e casaco de tweed segura o seu sobre a cabeça de uma viúva que não é de ninguém, só uma vizinha que chora.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Natan Arcanjo:</strong> \"O Elias era um homem doente. Eu tentei ajudar. Todos tentamos.\"</li>\n<li><strong>Natan Arcanjo:</strong> \"Você me lembra alguém. Uma história antiga, de outro lugar. Conhece?\"</li>\n<li><strong>Desconhecido (o recado do Aviso):</strong> um bilhete enfiado no bolso de um PJ: \"Deixe o afogado em paz.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>O Natan se apresenta como amigo e \"conselheiro\" do Elias. É gentil demais e faz perguntas demais sobre os PJs.</li>\n<li>Trava: nada liga o Natan ao crime nesta sessão. Ele é só o benfeitor da TV.</li>\n<li><strong>Prova: página arrancada do caderno 48</strong>, achada pela vizinha no bolso do casaco que ficou pendurado atrás da porta do banheiro: \"A enfermeira chorando com a doutora. Ouvi tudo.\"</li>\n<li>O bilhete do Aviso foi deixado por alguém da equipe da Frida, de luvas. Ninguém viu quem.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> gancho para a Sessão 2. Quem é a enfermeira? (2.1) O que a Madame Jade esconde? (2.2) Por que o professor sabia tanto? (2.3)</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/o-enterro-na-chuva.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.ENwGU35PfqOR5GvR]{Abrir a cena: 1.6 O enterro na chuva}</p>\n\n</div>",
       "markdown": ""
      },
      "image": {},
@@ -2952,7 +3294,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<div class=\"mesa-alta o-som-da-chuva\"><figure class=\"adc-hero\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/bairro-alagado.webp\"></figure>\n<h3>Camada 2 — \"Quem pediu o silêncio\"</h3>\n<blockquote class=\"adc-summary\">\n<p><strong>Resumo:</strong> dias 37 e 38. Os PJs acham a Pietra, que conta o que ouviu e viu. A Madame Jade percebe que foi usada e revela o pacto: a chuva só para com o pedido do Elias. Ela dá o nome do Prof. Natan, e na sala dele estão o caderno que falta e a origem da pressão para arquivar. No Residencial Monte Ararate, os PJs descobrem a coleção de casais de Portais, e na triagem o professor lê o Mythos deles. A sessão termina com os PJs sabendo quem matou e o que a arca guarda, mas não para onde vai o que sai dela.</p>\n</blockquote>\n<p>As cenas não têm ordem fixa. A 2.1 e a 2.2 costumam vir primeiro; a 2.3 depende do nome que a Madame Jade revela; a 2.4 e a 2.5 fecham a sessão.</p>\n<h4>2.1 Um bairro que afunda — achar a Pietra</h4>\n<p><strong>Clima:</strong> casas com água até a cintura, gente no telhado, barcos improvisados. <strong>Obstáculo:</strong> a Pietra não quer ser achada, e os seguranças da Frida estão procurando o mesmo endereço.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> O bairro inteiro está com água pela cintura. Roupas penduradas nos varais do segundo andar, um colchão boiando na rua. Numa janela, uma vela acesa. Na esquina, um carro preto, limpo demais para este lugar, com o motor ligado.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Pietra:</strong> \"Eu só disse que não aguentava mais. Só isso. E no dia seguinte ele estava morto.\"</li>\n<li><strong>Pietra:</strong> \"Eles não choram como os outros bebês.\"</li>\n<li><strong>Pietra:</strong> \"Não me levem pro morro. Qualquer lugar, menos o morro.\"</li>\n<li><strong>Bruno (segurança):</strong> \"A doutora só quer conversar com ela. Vocês não têm nada com isso.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>Para achá-la: a página do caderno 48 menciona \"a enfermeira do posto do morro\"; vizinhos falam da \"moça de uniforme que chegou há quatro dias\".</li>\n<li><strong>Prova: o depoimento da Pietra.</strong> No dia 31 ela disse à Dra. Frida, numa sala fechada, que não aguentava mais. A Frida perguntou se alguém mais sabia.</li>\n<li>Ela conta do posto de saúde, da van e de um subsolo com incubadoras. Trava: só descreve o subsolo depois que confia nos PJs; só os leva até lá na Sessão 3.</li>\n<li>Seixos e pedras lisas aparecem no chão perto dela. Para Portais: algo nela está acordando.</li>\n<li>Combate possível com os seguranças da Frida, na água. Ver <em>Perigos de combate</em>.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> Águas de Jade (2.2), sala do professor (2.3).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/bairro-alagado.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.Tt1Dwv48zNe7fpkA]{Abrir a cena: 2.1 Bairro alagado}</p>\n\n<figure class=\"adc-fig adc-map\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/mapas/bairro-alagado.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.CqkWEKHdp1X7sTU4]{Abrir a cena: 2.1 Bairro alagado}</p>\n\n<h4>2.2 Águas de Jade, de novo — o pacto</h4>\n<p><strong>Clima:</strong> o mesmo vapor, mas a Madame Jade recebe os PJs numa sala reservada. <strong>Obstáculo:</strong> ela só fala do pacto diante de provas: a água da banheira e algo que mostre que o Elias queria parar.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> Desta vez não há clientes à vista. A Madame Jade espera numa sala pequena, com uma única piscina redonda no centro, tão parada que parece vidro. Ela não sorri.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Madame Jade:</strong> \"Um acordo só acaba quando quem pediu diz que acabou.\"</li>\n<li><strong>Madame Jade:</strong> \"Ele me pediu silêncio. Eu dei o único que eu sei dar.\"</li>\n<li><strong>Madame Jade:</strong> \"Alguém usou a minha água para assinar um crime. Isso também tem preço.\"</li>\n<li><strong>Madame Jade:</strong> \"Quem me apresentou o senhor Lil? Um professor. Muito culto. Muito gentil.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>Com a amostra da banheira, ela reconhece na hora: é água de bueiro imitando a dela. Ela foi usada.</li>\n<li>Ela revela o pacto: a chuva cai até o Elias pedir que pare. Com ele morto, <strong>a chuva não para nunca</strong>.</li>\n<li>Trava: ela só aceita o pedido do Elias com a prova do assassinato e as palavras dele. As duas coisas ainda faltam (ver 2.3 e 4.1).</li>\n<li>Ela dá o nome: Prof. Natan Arcanjo foi quem indicou o Elias.</li>\n<li>Relógio de atitude da Jade avança se os PJs a ameaçarem. Ela pode querer ir atrás do Natan sozinha.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> sala do professor (2.3), Residencial Monte Ararate (2.4).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/sala-reservada-das-aguas-de-jade.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.TjX8xWX8Nt1WIQNI]{Abrir a cena: 2.2 Sala reservada das Águas de Jade}</p>\n\n<h4>2.3 Sala do professor — a parede dos pares</h4>\n<p><strong>Clima:</strong> universidade vazia por causa da enchente, corredores escuros, um gabinete com luz acesa. <strong>Obstáculo:</strong> entrar sem autorização; a Enkidu pode ajudar, mas arrisca o distintivo.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> O prédio de Humanidades está fechado há semanas. No terceiro andar, o gabinete do professor tem a porta encostada. Livros do chão ao teto, uma janela alta e, cobrindo a parede inteira, um painel de fotos e fichas ligadas por barbantes.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Enkidu:</strong> \"O pedido pra arquivar veio de um telefonema. Do gabinete do reitor. Que almoça com o professor toda sexta.\"</li>\n<li><strong>Enkidu:</strong> \"Se vocês acharem algo aqui, eu nunca estive aqui.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li><strong>A parede dos pares:</strong> fotos de moradores dos blocos de cima, agrupadas em pares por mito equivalente. Alguns pares têm um terceiro espaço vazio, marcado com \"F.\"</li>\n<li><strong>Prova: o caderno 48 do Elias</strong>, numa gaveta trancada, etiquetado \"Material de pesquisa: Enlil\". A última página: \"Amanhã eu peço que pare.\"</li>\n<li>A pressão para arquivar sai daqui: e-mails do professor com o reitor e com um delegado.</li>\n<li>Uma foto de um PJ na parede, com um ponto de interrogação.</li>\n<li>Para Portais: a sala inteira cheira a chuva, embora a janela esteja fechada.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> Residencial Monte Ararate (2.4), triagem (2.5).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/sala-do-professor.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.XMlMfh8gKXJB3mgM]{Abrir a cena: 2.3 Sala do professor}</p>\n\n<h4>2.4 Residencial Monte Ararate — a arca</h4>\n<p><strong>Clima:</strong> blocos novos no alto do morro, a única parte seca da cidade, gratidão e fila. <strong>Obstáculo:</strong> os moradores amam o professor; os blocos de cima têm portão, crachá e segurança.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> Do alto do morro, a cidade parece um lago com prédios. O Residencial tem cheiro de tinta nova e café coado. Crianças correm no pátio coberto, uma fila de famílias com malas espera na portaria. Lá em cima, separados por um portão de ferro, os últimos blocos têm as janelas sempre fechadas.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Dona Celina:</strong> \"Ele salvou a minha família. Quem fala mal dele não sabe o que é perder tudo.\"</li>\n<li><strong>Porteiro:</strong> \"Os blocos de cima são para casais em situação especial. Triagem com o professor.\"</li>\n<li><strong>Morador de cima, de passagem:</strong> \"Aqui é seguro. A gente só não pode sair.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>Embaixo: dormentes, gratos e sinceros. Em cima: casais de Portais de mitos equivalentes (por exemplo, dois deuses do trovão de culturas diferentes).</li>\n<li>O parente do PJ do gancho <em>Família</em> está na fila, ou já lá dentro.</li>\n<li>Os moradores de cima não saem desde que entraram. Todos passam por \"exames de rotina\" no posto.</li>\n<li>Para Portais: os blocos de cima zumbem de Mythos, como um museu cheio.</li>\n<li>Trava: entrar nos blocos de cima exige passar pela triagem (2.5) ou invadir (perigo social e de segurança).</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> triagem (2.5), posto de saúde (3.1).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/residencial-monte-ararate.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.IDxma82k743uTCl2]{Abrir a cena: 2.4 Residencial Monte Ararate}</p>\n\n<h4>2.5 A triagem — o professor lê vocês</h4>\n<p><strong>Clima:</strong> sala de aula improvisada, quadro-negro, chá quente. <strong>Obstáculo:</strong> o Natan conduz a conversa; cada resposta dos PJs revela algo do Mythos deles.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> A triagem acontece numa sala que já foi de reunião de condomínio. Alguém trouxe um quadro-negro. O professor serve chá em xícaras desparelhadas e puxa uma cadeira para cada um, como se fosse uma aula particular.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Natan Arcanjo:</strong> \"Me conta de onde você vem. Não o bairro. A história.\"</li>\n<li><strong>Natan Arcanjo:</strong> \"Toda cultura conta a mesma enchente. Muda o nome do barco.\"</li>\n<li><strong>Natan Arcanjo:</strong> \"Dois de cada. Nunca um só. Um só é sobra.\"</li>\n<li><strong>Natan Arcanjo:</strong> \"Eu tenho um lugar para você. Falta só encontrar o seu par.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>Ele identifica o Mythos de um PJ pelo nome do mito, e oferece vaga se houver um \"par\" na coleção.</li>\n<li>Ele defende o Elias como \"um homem doente\" e escorrega: sabe detalhes da banheira que não saíram no jornal.</li>\n<li>Trava: ele não confessa nada. Rolagens altas dão contradições, nunca confissão.</li>\n<li>Para um PJ Portal de deus da chuva: \"Eu já tenho uma senhora da água. Você completaria o par.\" (Ver <em>Adendo</em>.)</li>\n<li>Perigo social: aceitar a vaga é entrar na coleção.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> posto de saúde (3.1), van na madrugada (3.2).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/sala-da-triagem.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.0hy7XHuBRCdme044]{Abrir a cena: 2.5 Sala da triagem}</p>\n\n</div>",
+      "content": "<div class=\"mesa-alta o-som-da-chuva\"><figure class=\"adc-hero\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/bairro-alagado.webp\"></figure>\n<h3>Camada 2 — \"Quem pediu o silêncio\"</h3>\n<blockquote class=\"adc-summary\">\n<p><strong>Resumo:</strong> dias 37 e 38. Os PJs acham a Pietra, que conta o que ouviu e viu. A Madame Jade percebe que foi usada e revela o pacto: a chuva só para com o pedido do Elias. Ela dá o nome do Prof. Natan, e na sala dele estão o caderno que falta e a origem da pressão para arquivar. No Residencial Monte Ararate, os PJs descobrem a coleção de casais de Portais, e na triagem o professor lê o Mythos deles. A sessão termina com os PJs sabendo quem matou e o que a arca guarda, mas não para onde vai o que sai dela.</p>\n</blockquote>\n<p>As cenas não têm ordem fixa. A 2.1 e a 2.2 costumam vir primeiro; a 2.3 depende do nome que a Madame Jade revela; a 2.4 e a 2.5 fecham a sessão.</p>\n<h4>2.1 Um bairro que afunda — achar a Pietra</h4>\n<p><strong>Clima:</strong> casas com água até a cintura, gente no telhado, barcos improvisados. <strong>Obstáculo:</strong> a Pietra não quer ser achada, e os seguranças da Frida estão procurando o mesmo endereço.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> O bairro inteiro está com água pela cintura. Roupas penduradas nos varais do segundo andar, um colchão boiando na rua. Numa janela, uma vela acesa. Na esquina, um carro preto, limpo demais para este lugar, com o motor ligado.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Pietra:</strong> \"Eu só disse que não aguentava mais. Só isso. E no dia seguinte ele estava morto.\"</li>\n<li><strong>Pietra:</strong> \"Eles não choram como os outros bebês.\"</li>\n<li><strong>Pietra:</strong> \"Não me levem pro morro. Qualquer lugar, menos o morro.\"</li>\n<li><strong>Bruno (segurança):</strong> \"A doutora só quer conversar com ela. Vocês não têm nada com isso.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>Para achá-la: a página do caderno 48 menciona \"a enfermeira do posto do morro\"; vizinhos falam da \"moça de uniforme que chegou há quatro dias\".</li>\n<li><strong>Prova: o depoimento da Pietra.</strong> No dia 31 ela disse à Dra. Frida, numa sala fechada, que não aguentava mais. A Frida perguntou se alguém mais sabia.</li>\n<li>Ela conta do posto de saúde, da van e de um subsolo com incubadoras. Trava: só descreve o subsolo depois que confia nos PJs; só os leva até lá na Sessão 3.</li>\n<li>Seixos e pedras lisas aparecem no chão perto dela. Para Portais: algo nela está acordando.</li>\n<li>Combate possível com os seguranças da Frida, na água. Ver <em>Perigos de combate</em>.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> Águas de Jade (2.2), sala do professor (2.3).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/bairro-alagado.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.Tt1Dwv48zNe7fpkA]{Abrir a cena: 2.1 Bairro alagado}</p>\n\n<figure class=\"adc-fig adc-map\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/mapas/bairro-alagado.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.CqkWEKHdp1X7sTU4]{Abrir a cena: 2.1 Bairro alagado}</p>\n\n<h4>2.2 Águas de Jade, de novo — o pacto</h4>\n<p><strong>Clima:</strong> o mesmo vapor, mas a Madame Jade recebe os PJs numa sala reservada. <strong>Obstáculo:</strong> ela só fala do pacto diante de provas: a água da banheira e algo que mostre que o Elias queria parar.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> Desta vez não há clientes à vista. A Madame Jade espera numa sala pequena, com uma única piscina redonda no centro, tão parada que parece vidro. Ela não sorri.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Madame Jade:</strong> \"Um acordo só acaba quando quem pediu diz que acabou.\"</li>\n<li><strong>Madame Jade:</strong> \"Ele me pediu silêncio. Eu dei o único que eu sei dar.\"</li>\n<li><strong>Madame Jade:</strong> \"Alguém usou a minha água para assinar um crime. Isso também tem preço.\"</li>\n<li><strong>Madame Jade:</strong> \"Quem me apresentou o senhor Lil? Um professor. Muito culto. Muito gentil.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>Com a amostra da banheira, ela reconhece na hora: é água de bueiro imitando a dela. Ela foi usada.</li>\n<li>Ela revela o pacto: a chuva cai até o Elias pedir que pare. Com ele morto, <strong>a chuva não para nunca</strong>.</li>\n<li>Trava: ela só aceita o pedido do Elias com a prova do assassinato e as palavras dele. As duas coisas ainda faltam (ver 2.3 e 4.1).</li>\n<li>Ela dá o nome: Prof. Natan Arcanjo foi quem indicou o Elias.</li>\n<li>Relógio de atitude da Jade avança se os PJs a ameaçarem. Ela pode querer ir atrás do Natan sozinha.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> sala do professor (2.3), Residencial Monte Ararate (2.4).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/sala-reservada-das-aguas-de-jade.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.TjX8xWX8Nt1WIQNI]{Abrir a cena: 2.2 Sala reservada das Águas de Jade}</p>\n\n<h4>2.3 Sala do professor — a parede dos pares</h4>\n<p><strong>Clima:</strong> universidade vazia por causa da enchente, corredores escuros, um gabinete com luz acesa. <strong>Obstáculo:</strong> entrar sem autorização; a Enkidu pode ajudar, mas arrisca o distintivo.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> O prédio de Humanidades está fechado há semanas. No terceiro andar, o gabinete do professor tem a porta encostada. Livros do chão ao teto, uma janela alta e, cobrindo a parede inteira, um painel de fotos e fichas ligadas por barbantes.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Enkidu:</strong> \"O pedido pra arquivar veio de um telefonema. Do gabinete do reitor. Que almoça com o professor toda sexta.\"</li>\n<li><strong>Enkidu:</strong> \"Se vocês acharem algo aqui, eu nunca estive aqui.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li><strong>A parede dos pares:</strong> fotos de moradores dos blocos de cima, agrupadas em pares por mito equivalente. Alguns pares têm um terceiro espaço vazio, marcado com \"F.\"</li>\n<li><strong>Prova: o caderno 48 do Elias</strong>, numa gaveta trancada, etiquetado \"Material de pesquisa: Enlil\". A última página: \"Amanhã eu peço que pare.\"</li>\n<li>A pressão para arquivar sai daqui: e-mails do professor com o reitor e com um delegado. No canto, caixas iguais à que chegou à redação, com a mesma etiqueta do malote: foi o professor quem vazou os cadernos.</li>\n<li>Uma foto de um PJ na parede, com um ponto de interrogação.</li>\n<li>Para Portais: a sala inteira cheira a chuva, embora a janela esteja fechada.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> Residencial Monte Ararate (2.4), triagem (2.5).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/sala-do-professor.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.XMlMfh8gKXJB3mgM]{Abrir a cena: 2.3 Sala do professor}</p>\n\n<h4>2.4 Residencial Monte Ararate — a arca</h4>\n<p><strong>Clima:</strong> blocos novos no alto do morro, a única parte seca da cidade, gratidão e fila. <strong>Obstáculo:</strong> os moradores amam o professor; os blocos de cima têm portão, crachá e segurança.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> Do alto do morro, a cidade parece um lago com prédios. O Residencial tem cheiro de tinta nova e café coado. Crianças correm no pátio coberto, uma fila de famílias com malas espera na portaria. Lá em cima, separados por um portão de ferro, os últimos blocos têm as janelas sempre fechadas.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Dona Celina:</strong> \"Ele salvou a minha família. Quem fala mal dele não sabe o que é perder tudo.\"</li>\n<li><strong>Porteiro:</strong> \"Os blocos de cima são para casais em situação especial. Triagem com o professor.\"</li>\n<li><strong>Morador de cima, de passagem:</strong> \"Aqui é seguro. A gente só não pode sair.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>Embaixo: dormentes, gratos e sinceros. Em cima: casais de Portais de mitos equivalentes (por exemplo, dois deuses do trovão de culturas diferentes).</li>\n<li>O parente do PJ do gancho <em>Família</em> está na fila, ou já lá dentro.</li>\n<li>Os moradores de cima não saem desde que entraram. Todos passam por \"exames de rotina\" no posto.</li>\n<li>Para Portais: os blocos de cima zumbem de Mythos, como um museu cheio.</li>\n<li>Trava: entrar nos blocos de cima exige passar pela triagem (2.5) ou invadir (perigo social e de segurança).</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> triagem (2.5), posto de saúde (3.1).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/residencial-monte-ararate.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.IDxma82k743uTCl2]{Abrir a cena: 2.4 Residencial Monte Ararate}</p>\n\n<h4>2.5 A triagem — o professor lê vocês</h4>\n<p><strong>Clima:</strong> sala de aula improvisada, quadro-negro, chá quente. <strong>Obstáculo:</strong> o Natan conduz a conversa; cada resposta dos PJs revela algo do Mythos deles.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> A triagem acontece numa sala que já foi de reunião de condomínio. Alguém trouxe um quadro-negro. O professor serve chá em xícaras desparelhadas e puxa uma cadeira para cada um, como se fosse uma aula particular.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Natan Arcanjo:</strong> \"Me conta de onde você vem. Não o bairro. A história.\"</li>\n<li><strong>Natan Arcanjo:</strong> \"Toda cultura conta a mesma enchente. Muda o nome do barco.\"</li>\n<li><strong>Natan Arcanjo:</strong> \"Dois de cada. Nunca um só. Um só é sobra.\"</li>\n<li><strong>Natan Arcanjo:</strong> \"Eu tenho um lugar para você. Falta só encontrar o seu par.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>Ele identifica o Mythos de um PJ pelo nome do mito, e oferece vaga se houver um \"par\" na coleção.</li>\n<li>Ele defende o Elias como \"um homem doente\" e escorrega: sabe detalhes da banheira que não saíram no jornal.</li>\n<li>Trava: ele não confessa nada. Rolagens altas dão contradições, nunca confissão.</li>\n<li>Para um PJ Portal de deus da chuva: \"Eu já tenho uma senhora da água. Você completaria o par.\" (Ver <em>Adendo</em>.)</li>\n<li>Perigo social: aceitar a vaga é entrar na coleção.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> posto de saúde (3.1), van na madrugada (3.2).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/sala-da-triagem.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.0hy7XHuBRCdme044]{Abrir a cena: 2.5 Sala da triagem}</p>\n\n</div>",
       "markdown": ""
      },
      "image": {},
@@ -2989,7 +3331,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<div class=\"mesa-alta o-som-da-chuva\"><figure class=\"adc-hero\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/a-clinica.webp\"></figure>\n<h3>Camada 3 — \"O futuro precisa de soldados\"</h3>\n<blockquote class=\"adc-summary\">\n<p><strong>Resumo:</strong> dia 39. O posto de saúde do Residencial coleta material dos casais, e uma van desce o morro toda madrugada até o Instituto Fólkvangr. Lá, os PJs encontram os bebês no subsolo e confrontam a Dra. Frida. A sessão termina com as provas nas mãos e um dia até as portas fecharem.</p>\n</blockquote>\n<h4>3.1 Posto de saúde — os exames</h4>\n<p><strong>Clima:</strong> posto limpo demais, geladeiras que zumbem, fichas por toda parte. <strong>Obstáculo:</strong> prontuários trancados, uma técnica nervosa e o horário da van.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> O posto de saúde do Residencial parece de hospital particular. Paredes brancas, equipamento novo, uma fila de geladeiras de amostras zumbindo no fundo. Num quadro de cortiça, uma escala de plantão com um nome riscado a caneta.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Técnica de enfermagem:</strong> \"São exames de rotina. Todo mundo dos blocos de cima faz.\"</li>\n<li><strong>Técnica de enfermagem:</strong> \"A Pietra? Foi transferida pra clínica da doutora. Depois sumiu.\"</li>\n<li><strong>Técnica de enfermagem:</strong> \"As caixas térmicas descem toda madrugada. Eu não pergunto pra onde.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li><strong>Prova: fichas dos casais.</strong> Cada ficha tem um campo \"espécie\" com nomes de mitos e um par indicado.</li>\n<li>O nome riscado na escala é o da Pietra.</li>\n<li>Caixas térmicas com a etiqueta do Instituto Fólkvangr. Horário da van: 3h.</li>\n<li>Prova mundana para a Enkidu: coleta de material genético sem consentimento informado.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> van na madrugada (3.2).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/posto-de-saude.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.Q6cKkTalX03BDZmJ]{Abrir a cena: 3.1 Posto de saúde}</p>\n\n<h4>3.2 A van na madrugada — descendo o morro</h4>\n<p><strong>Clima:</strong> 3h da manhã, ruas inundadas, faróis cortando a chuva. <strong>Obstáculo:</strong> seguir sem ser visto, ou parar a van.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> Às três em ponto, o portão dos fundos se abre. Uma van branca sem logotipo desce o morro devagar, empurrando água com o para-choque. Na cidade lá embaixo, quase tudo está apagado.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Motorista:</strong> \"Eu só dirijo. Pega a carga, entrega a carga.\"</li>\n<li><strong>Bruno (segurança):</strong> \"Vocês escolheram a noite errada pra passear.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>A van termina na garagem do Instituto Fólkvangr, no centro, um prédio elegante e seco.</li>\n<li>Na garagem, um elevador de serviço com botão para um subsolo que não aparece na planta.</li>\n<li>Combate possível com os seguranças, se os PJs forem vistos. Ver <em>Perigos de combate</em>.</li>\n<li>Se a van for parada: as caixas térmicas têm amostras etiquetadas com nomes de mitos.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> Instituto Fólkvangr (3.3).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/a-van-na-madrugada.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.h8X3al6coMARwxJp]{Abrir a cena: 3.2 A van na madrugada}</p>\n\n<figure class=\"adc-fig adc-map\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/mapas/a-van-na-madrugada.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.PkDw65pyU4wrntlc]{Abrir a cena: 3.2 A van na madrugada}</p>\n\n<h4>3.3 Instituto Fólkvangr — a fachada</h4>\n<p><strong>Clima:</strong> recepção de mármore claro, música ambiente, casais esperançosos. Seco e luminoso, como se não chovesse. <strong>Obstáculo:</strong> entrar como pacientes, visitantes ou invasores; a Dra. Frida é encantadora e já sabe quem eles são.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> A clínica ocupa um prédio inteiro no centro, e por dentro parece outro país. Piso claro, orquídeas brancas, fotos de bebês sorrindo nas paredes. Casais de mãos dadas esperam em sofás macios. Uma médica alta, de cabelo claro preso, atravessa a recepção e para na frente de vocês com um sorriso de boas-vindas.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Frida Vanir:</strong> \"Fertilidade não é milagre. É método.\"</li>\n<li><strong>Frida Vanir:</strong> \"Vocês devem ser os amigos do professor. Ele fala muito bem de vocês.\"</li>\n<li><strong>Bruno:</strong> \"A doutora não atende sem hora marcada.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>A clínica atende pacientes comuns de verdade. O subsolo não aparece na planta nem no elevador social.</li>\n<li>Caminhos para o subsolo: a Pietra (códigos e rotas), o elevador de serviço da garagem (3.2) ou um prontuário desviado.</li>\n<li>Para Portais: a clínica inteira pulsa com algo vivo e quente, mais forte para baixo.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> o subsolo (3.4), confronto com a Frida (3.5).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/a-clinica.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.Le4270qo8x7cbaMl]{Abrir a cena: 3.3 Instituto Fólkvangr — a clínica}</p>\n\n<h4>3.4 O subsolo — o futuro</h4>\n<p><strong>Clima:</strong> corredor branco, luz fria, zumbido de máquinas e um choro que não parece choro. <strong>Obstáculo:</strong> segurança armada e portas com código. Os bebês nunca são alvo.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> O elevador desce mais do que deveria. As portas se abrem para um corredor branco e silencioso, iluminado por luz fria. Ao fundo, atrás de um vidro, fileiras de berços transparentes. Uma enfermeira de máscara para no meio do caminho e olha para vocês sem dizer nada.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Pietra:</strong> \"Esse é o Teo. Aquela é a Lia. Eu dei nome pra eles. Ninguém mais deu.\"</li>\n<li><strong>Bruno:</strong> \"Área restrita. Última vez que eu peço.\"</li>\n<li><strong>Enfermeira mascarada:</strong> \"Eles não são nossos. A gente só cuida.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li><strong>Prova: os prontuários dos bebês.</strong> Cada um registra os dois \"pais\" (casais do Residencial) e o mito esperado. Alguns têm a anotação \"falhou: dormente\".</li>\n<li>Uma sala de estratégia: mapas da cidade, uma lista de \"ameaças ao Pai de Todos\" e a palavra <em>Ragnarök</em> num quadro branco.</li>\n<li>A gestação é acelerada pelo Mythos da Frida: semanas em vez de meses. Os bebês são bebês, frágeis e reais.</li>\n<li>Combate possível com a segurança. A Pietra se recusa a sair sem um plano para os bebês.</li>\n<li>Prova mundana para a Enkidu: experimentos genéticos sem autorização e registros falsificados.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> confronto com a Frida (3.5), Águas de Jade (4.1).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/o-subsolo.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.Q8AxMdvvyYJrAWXB]{Abrir a cena: 3.4 O subsolo}</p>\n\n<figure class=\"adc-fig adc-map\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/mapas/o-subsolo.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.Sw6yE1rHfJPK9gil]{Abrir a cena: 3.4 O subsolo}</p>\n\n<h4>3.5 Confronto com a Frida — o Pai de Todos</h4>\n<p><strong>Clima:</strong> escritório da diretora, vista para a cidade inundada, uma garrafa de hidromel aberta. <strong>Obstáculo:</strong> a Frida não se intimida com ameaças comuns nem com violência.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> O escritório da diretora fica no último andar. Pela parede de vidro, a cidade lá embaixo é só água e luzes apagadas. A Dra. Frida serve duas taças de uma garrafa antiga e senta, sem pressa, como quem espera a negociação começar.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Frida Vanir:</strong> \"Toda guerra é vencida antes de começar. Por quem se preparou.\"</li>\n<li><strong>Frida Vanir:</strong> \"O professor coleciona. Eu construo.\"</li>\n<li><strong>Frida Vanir:</strong> \"Algumas pessoas merecem ser protegidas mesmo que não peçam.\"</li>\n<li><strong>Frida Vanir (se citarem o Odin):</strong> \"Ele não pode saber. Ele nunca aceitaria ajuda.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>A alavanca: ameaçar contar ao Odin. Isso move o relógio de atitude dela mais do que qualquer rolagem.</li>\n<li>Ela confirma que contou ao Natan sobre a conversa da Pietra, e que não sabia que ele ia matar. É meia verdade.</li>\n<li>Se perguntada como conheceu o professor: \"Num jantar beneficente da agência do Laufer. Ele adora apresentar pessoas.\" (rastro para campanhas; ver o Apêndice).</li>\n<li>Pressionada certo, ela trai o Natan: entrega o álibi falso dele e o horário em que ele saiu na noite do dia 32.</li>\n<li><strong>Prova: o depoimento da Frida</strong>, se ela trair o Natan.</li>\n<li>Trava: ela nunca entrega os bebês. Os bebês são decididos no clímax e no epílogo.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> Águas de Jade (4.1), clímax (4.2).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/escritorio-da-diretora.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.y9D63zsSIBxtcRDr]{Abrir a cena: 3.5 Escritório da diretora}</p>\n\n</div>",
+      "content": "<div class=\"mesa-alta o-som-da-chuva\"><figure class=\"adc-hero\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/a-clinica.webp\"></figure>\n<h3>Camada 3 — \"O futuro precisa de soldados\"</h3>\n<blockquote class=\"adc-summary\">\n<p><strong>Resumo:</strong> dia 39. O posto de saúde do Residencial coleta material dos casais, e uma van desce o morro toda madrugada até o Instituto Fólkvangr. Lá, os PJs encontram os bebês no subsolo e confrontam a Dra. Frida. A sessão termina com as provas nas mãos e um dia até as portas fecharem.</p>\n</blockquote>\n<h4>3.1 Posto de saúde — os exames</h4>\n<p><strong>Clima:</strong> posto limpo demais, geladeiras que zumbem, fichas por toda parte. <strong>Obstáculo:</strong> prontuários trancados, uma técnica nervosa e o horário da van.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> O posto de saúde do Residencial parece de hospital particular. Paredes brancas, equipamento novo, uma fila de geladeiras de amostras zumbindo no fundo. Num quadro de cortiça, uma escala de plantão com um nome riscado a caneta.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Técnica de enfermagem:</strong> \"São exames de rotina. Todo mundo dos blocos de cima faz.\"</li>\n<li><strong>Técnica de enfermagem:</strong> \"A Pietra? Foi transferida pra clínica da doutora. Depois sumiu.\"</li>\n<li><strong>Técnica de enfermagem:</strong> \"As caixas térmicas descem toda madrugada. Eu não pergunto pra onde.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li><strong>Prova: fichas dos casais.</strong> Cada ficha tem um campo \"espécie\" com nomes de mitos e um par indicado.</li>\n<li>O nome riscado na escala é o da Pietra.</li>\n<li>Caixas térmicas com a etiqueta do Instituto Fólkvangr. Horário da van: 3h.</li>\n<li>Prova mundana para a Enkidu: coleta de material genético sem consentimento informado.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> van na madrugada (3.2).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/posto-de-saude.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.Q6cKkTalX03BDZmJ]{Abrir a cena: 3.1 Posto de saúde}</p>\n\n<h4>3.2 A van na madrugada — descendo o morro</h4>\n<p><strong>Clima:</strong> 3h da manhã, ruas inundadas, faróis cortando a chuva. <strong>Obstáculo:</strong> seguir sem ser visto, ou parar a van.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> Às três em ponto, o portão dos fundos se abre. Uma van branca sem logotipo desce o morro devagar, empurrando água com o para-choque. Na cidade lá embaixo, quase tudo está apagado.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Motorista:</strong> \"Eu só dirijo. Pega a carga, entrega a carga.\"</li>\n<li><strong>Bruno (segurança):</strong> \"Vocês escolheram a noite errada pra passear.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>A van termina na garagem do Instituto Fólkvangr, no centro, um prédio elegante e seco.</li>\n<li>Na garagem, um elevador de serviço com botão para um subsolo que não aparece na planta.</li>\n<li>Combate possível com os seguranças, se os PJs forem vistos. Ver <em>Perigos de combate</em>.</li>\n<li>Se a van for parada: as caixas térmicas têm amostras etiquetadas com nomes de mitos.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> Instituto Fólkvangr (3.3).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/a-van-na-madrugada.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.h8X3al6coMARwxJp]{Abrir a cena: 3.2 A van na madrugada}</p>\n\n<figure class=\"adc-fig adc-map\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/mapas/a-van-na-madrugada.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.PkDw65pyU4wrntlc]{Abrir a cena: 3.2 A van na madrugada}</p>\n\n<h4>3.3 Instituto Fólkvangr — a fachada</h4>\n<p><strong>Clima:</strong> recepção de mármore claro, música ambiente, casais esperançosos. Seco e luminoso, como se não chovesse. <strong>Obstáculo:</strong> entrar como pacientes, visitantes ou invasores; a Dra. Frida é encantadora e já sabe quem eles são.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> A clínica ocupa um prédio inteiro no centro, e por dentro parece outro país. Piso claro, orquídeas brancas, fotos de bebês sorrindo nas paredes. Casais de mãos dadas esperam em sofás macios. Uma médica alta, de cabelo claro preso, atravessa a recepção e para na frente de vocês com um sorriso de boas-vindas.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Frida Vanir:</strong> \"Fertilidade não é milagre. É método.\"</li>\n<li><strong>Frida Vanir:</strong> \"Vocês devem ser os amigos do professor. Ele fala muito bem de vocês.\"</li>\n<li><strong>Bruno:</strong> \"A doutora não atende sem hora marcada.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>A clínica atende pacientes comuns de verdade. O subsolo não aparece na planta nem no elevador social.</li>\n<li>Caminhos para o subsolo: a Pietra (códigos e rotas), o elevador de serviço da garagem (3.2) ou um prontuário desviado.</li>\n<li>Para Portais: a clínica inteira pulsa com algo vivo e quente, mais forte para baixo.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> o subsolo (3.4), confronto com a Frida (3.5).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/a-clinica.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.Le4270qo8x7cbaMl]{Abrir a cena: 3.3 Instituto Fólkvangr — a clínica}</p>\n\n<h4>3.4 O subsolo — o futuro</h4>\n<p><strong>Clima:</strong> corredor branco, luz fria, zumbido de máquinas e um choro que não parece choro. <strong>Obstáculo:</strong> segurança armada e portas com código. Os bebês nunca são alvo.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> O elevador desce mais do que deveria. As portas se abrem para um corredor branco e silencioso, iluminado por luz fria. Ao fundo, atrás de um vidro, fileiras de berços transparentes. Uma enfermeira de máscara para no meio do caminho e olha para vocês sem dizer nada.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Pietra:</strong> \"Esse é o Caio. Aquela é a Lia. Eu dei nome pra eles. Ninguém mais deu.\"</li>\n<li><strong>Bruno:</strong> \"Área restrita. Última vez que eu peço.\"</li>\n<li><strong>Enfermeira mascarada:</strong> \"Eles não são nossos. A gente só cuida.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li><strong>Prova: os prontuários dos bebês.</strong> Cada um registra os dois \"pais\" (casais do Residencial) e o mito esperado. Alguns têm a anotação \"falhou: dormente\".</li>\n<li>Uma sala de estratégia: mapas da cidade, uma lista de \"ameaças ao Pai de Todos\" e a palavra <em>Ragnarök</em> num quadro branco.</li>\n<li>A gestação é acelerada pelo Mythos da Frida: semanas em vez de meses. Os bebês são bebês, frágeis e reais.</li>\n<li>Combate possível com a segurança. A Pietra se recusa a sair sem um plano para os bebês.</li>\n<li>Prova mundana para a Enkidu: experimentos genéticos sem autorização e registros falsificados.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> confronto com a Frida (3.5), Águas de Jade (4.1).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/o-subsolo.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.Q8AxMdvvyYJrAWXB]{Abrir a cena: 3.4 O subsolo}</p>\n\n<figure class=\"adc-fig adc-map\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/mapas/o-subsolo.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.Sw6yE1rHfJPK9gil]{Abrir a cena: 3.4 O subsolo}</p>\n\n<h4>3.5 Confronto com a Frida — o Pai de Todos</h4>\n<p><strong>Clima:</strong> escritório da diretora, vista para a cidade inundada, uma garrafa de hidromel aberta. <strong>Obstáculo:</strong> a Frida não se intimida com ameaças comuns nem com violência.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> O escritório da diretora fica no último andar. Pela parede de vidro, a cidade lá embaixo é só água e luzes apagadas. A Dra. Frida serve duas taças de uma garrafa antiga e senta, sem pressa, como quem espera a negociação começar.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Frida Vanir:</strong> \"Toda guerra é vencida antes de começar. Por quem se preparou.\"</li>\n<li><strong>Frida Vanir:</strong> \"O professor coleciona. Eu construo.\"</li>\n<li><strong>Frida Vanir:</strong> \"Algumas pessoas merecem ser protegidas mesmo que não peçam.\"</li>\n<li><strong>Frida Vanir (se citarem o Odin):</strong> \"Ele não pode saber. Ele nunca aceitaria ajuda.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>A alavanca: ameaçar contar ao Odin. Isso move o relógio de atitude dela mais do que qualquer rolagem.</li>\n<li>Ela confirma que contou ao Natan sobre a conversa da Pietra, e que não sabia que ele ia matar. É meia verdade.</li>\n<li>Se perguntada como conheceu o professor: \"Num jantar beneficente da agência do Laufer. Ele adora apresentar pessoas.\" (rastro para campanhas; ver o Apêndice).</li>\n<li>Pressionada certo, ela trai o Natan: entrega o álibi falso dele e o horário em que ele saiu na noite do dia 32.</li>\n<li><strong>Prova: o depoimento da Frida</strong>, se ela trair o Natan.</li>\n<li>Trava: ela nunca entrega os bebês. Os bebês são decididos no clímax e no epílogo.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> Águas de Jade (4.1), clímax (4.2).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/escritorio-da-diretora.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.y9D63zsSIBxtcRDr]{Abrir a cena: 3.5 Escritório da diretora}</p>\n\n</div>",
       "markdown": ""
      },
      "image": {},
@@ -3026,7 +3368,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<div class=\"mesa-alta o-som-da-chuva\"><figure class=\"adc-hero\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/as-portas-do-ararate.webp\"></figure>\n<h3>Camada 4 — \"Dois de cada, nunca um só\"</h3>\n<blockquote class=\"adc-summary\">\n<p><strong>Resumo:</strong> dia 40. Com as provas, os PJs levam o pedido do Elias à Madame Jade. No fim da tarde, as portas do Residencial se fecham diante da cidade inteira, e o que os PJs fizeram decide se a chuva para, se o Natan cai e o que acontece com os bebês.</p>\n</blockquote>\n<h4>4.1 O pedido do Elias — Águas de Jade</h4>\n<p><strong>Clima:</strong> as piscinas fervendo devagar, vapor espesso. A Madame Jade sabe que os PJs vêm. <strong>Obstáculo:</strong> ela só aceita o pedido com a prova do assassinato e as palavras do Elias. E quer saber quem matou.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> As Águas de Jade estão fechadas. A porta se abre sozinha. Lá dentro, o vapor é tão espesso que as luminárias viram manchas. A água das piscinas se move como se respirasse. A Madame Jade está de pé na borda da maior delas, descalça, esperando.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Madame Jade:</strong> \"Me mostrem. Eu só acredito no que posso pesar.\"</li>\n<li><strong>Madame Jade:</strong> \"Então ele queria parar. E eu nunca soube.\"</li>\n<li><strong>Madame Jade:</strong> \"O professor. O homem gentil. Ele vai entender o que é água.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>Para parar a chuva, os PJs precisam mostrar: que foi assassinato (a água falsa, o depoimento da Pietra ou da Frida) e o pedido do Elias (o caderno 48).</li>\n<li>Com as duas coisas, ela aceita: a chuva vai parar. Ela escolhe quando, e quer estar no Residencial quando acontecer.</li>\n<li>Se o relógio de atitude dela estiver em \"vingativa\", ela quer afogar o Natan, e qualquer um no caminho, no clímax.</li>\n<li>Os PJs podem negociar: o preço dela é o Natan entregue, vivo ou desmascarado.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> clímax (4.2).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/aguas-de-jade-fechadas.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.lVjERawROkCsGnxD]{Abrir a cena: 4.1 Águas de Jade fechadas}</p>\n\n<h4>4.2 Clímax — as portas fecham</h4>\n<p><strong>Clima:</strong> dia 40, fim de tarde. A água bate no pé do morro. Multidão no portão do Residencial, imprensa, o professor num palanque. <strong>Obstáculo:</strong> a cidade inteira está olhando. Atacar o Natan em público o transforma em mártir.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> No 40º dia, a água chega ao pé do morro. Centenas de pessoas sobem a ladeira com o que conseguiram carregar. No alto, o Residencial brilha. Num palanque improvisado diante do portão, o professor fala ao microfone sobre esperança, e as câmeras de TV transmitem tudo. Atrás dele, os portões de ferro começam a se mover.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Natan Arcanjo:</strong> \"Hoje fechamos as portas para abrir um mundo novo.\"</li>\n<li><strong>Natan Arcanjo (se acuado):</strong> \"Vocês acham que eu fiz a chuva? Eu só fiz o barco.\"</li>\n<li><strong>Dona Celina:</strong> \"Deixem o professor em paz!\"</li>\n<li><strong>Madame Jade (se presente):</strong> \"Professor. O senhor me deve uma banheira.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>Derrotar a figura, não o homem: expor o Natan diante das câmeras com provas mundanas, abrir os blocos de cima para a imprensa ou fazer a Frida falar em público.</li>\n<li>Atacar o Natan sem provas: a multidão o protege, e ele sai herói. Combate com moradores e seguranças.</li>\n<li>Se a Madame Jade aceitou o pedido, a chuva para aqui, diante de todos. Se estiver vingativa, a água sobe o morro atrás do Natan, e os casais dos blocos de cima estão no caminho.</li>\n<li>Os PJs decidem: abrir os portões para todos, deixar a arca fechar ou entregar o Natan à Enkidu.</li>\n<li>Ver <em>Relógios e finais possíveis</em>.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> epílogo (4.3).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/as-portas-do-ararate.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.whQiyF5zr4EKhoC3]{Abrir a cena: 4.2 As portas do Ararate}</p>\n\n<figure class=\"adc-fig adc-map\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/mapas/as-portas-do-ararate.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.BLwO6xCkbIpqIkLb]{Abrir a cena: 4.2 As portas do Ararate}</p>\n\n<h4>4.3 Epílogo — o som da chuva</h4>\n<p><strong>Clima:</strong> depende do final. Pode ser a primeira manhã seca em 40 dias, ou a chuva caindo para sempre.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta (se a chuva parou):</strong> De manhã, a cidade acorda com um som que ninguém reconhece: nenhum. Sem chuva no telhado, sem goteira no balde. Só gente abrindo janelas e falando alto, todos ao mesmo tempo.</p>\n</blockquote>\n<!-- -->\n\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta (se a chuva continua):</strong> O Residencial está fechado. Lá embaixo, a água sobe mais um degrau. A chuva cai do mesmo jeito que caiu ontem, e vai cair amanhã. A cidade aprendeu a falar baixo.</p>\n</blockquote>\n<!-- -->\n\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li><strong>Os bebês:</strong> o que a cidade faz com eles? Um destino possível: o Instituto Fólkvangr vira um centro de adoção, talvez dirigido pela Pietra, que desperta de vez como a mãe de uma humanidade nova.</li>\n<li><strong>O Elias:</strong> com o caso reaberto, as reportagens dele voltam a valer. A vereadora e outros perdem a proteção.</li>\n<li><strong>A Enkidu:</strong> reabre o caso, ou perde o distintivo tentando.</li>\n<li><strong>A Frida:</strong> se escapou, o Odin pode acabar sabendo (ver <em>Apêndice</em>).</li>\n<li><strong>Os casais dos blocos de cima:</strong> livres, perdidos ou ainda na coleção, conforme o clímax.</li>\n</ul>\n</blockquote>\n<!-- -->\n\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/primeira-manha-seca.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.D2zzZ3gilYu9DJqM]{Abrir a cena: 4.3 Primeira manhã seca}</p>\n\n</div>",
+      "content": "<div class=\"mesa-alta o-som-da-chuva\"><figure class=\"adc-hero\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/as-portas-do-ararate.webp\"></figure>\n<h3>Camada 4 — \"Dois de cada, nunca um só\"</h3>\n<blockquote class=\"adc-summary\">\n<p><strong>Resumo:</strong> dia 40. Com as provas, os PJs levam o pedido do Elias à Madame Jade. No fim da tarde, as portas do Residencial se fecham diante da cidade inteira, e o que os PJs fizeram decide se a chuva para, se o Natan cai e o que acontece com os bebês.</p>\n</blockquote>\n<h4>4.1 O pedido do Elias — Águas de Jade</h4>\n<p><strong>Clima:</strong> as piscinas fervendo devagar, vapor espesso. A Madame Jade sabe que os PJs vêm. <strong>Obstáculo:</strong> ela só aceita o pedido com a prova do assassinato e as palavras do Elias. E quer saber quem matou.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> As Águas de Jade estão fechadas. A porta se abre sozinha. Lá dentro, o vapor é tão espesso que as luminárias viram manchas. A água das piscinas se move como se respirasse. A Madame Jade está de pé na borda da maior delas, descalça, esperando.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Madame Jade:</strong> \"Me mostrem. Eu só acredito no que posso pesar.\"</li>\n<li><strong>Madame Jade:</strong> \"Então ele queria parar. E eu nunca soube.\"</li>\n<li><strong>Madame Jade:</strong> \"O professor. O homem gentil. Ele vai entender o que é água.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>Para parar a chuva, os PJs precisam mostrar: que foi assassinato (a água falsa, o depoimento da Pietra ou da Frida) e o pedido do Elias (o caderno 48).</li>\n<li>Com as duas coisas, ela aceita: a chuva vai parar. Ela escolhe quando, e quer estar no Residencial quando acontecer.</li>\n<li>Se o relógio de atitude dela estiver em \"vingativa\", ela quer afogar o Natan, e qualquer um no caminho, no clímax.</li>\n<li>Os PJs podem negociar: o preço dela é o Natan entregue, vivo ou desmascarado.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> clímax (4.2).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/aguas-de-jade-fechadas.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.lVjERawROkCsGnxD]{Abrir a cena: 4.1 Águas de Jade fechadas}</p>\n\n<h4>4.2 Clímax — as portas fecham</h4>\n<p><strong>Clima:</strong> dia 40, fim de tarde. A água bate no pé do morro. Multidão no portão do Residencial, imprensa, o professor num palanque. <strong>Obstáculo:</strong> a cidade inteira está olhando. Atacar o Natan em público sem provas faz a multidão protegê-lo.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta:</strong> No 40º dia, a água chega ao pé do morro. Centenas de pessoas sobem a ladeira com o que conseguiram carregar. No alto, o Residencial brilha. Num palanque improvisado diante do portão, o professor fala ao microfone sobre esperança, e as câmeras de TV transmitem tudo. Atrás dele, os portões de ferro começam a se mover.</p>\n</blockquote>\n<div class=\"adc-falas\"><p class=\"adc-falas-h\">Falas:</p><ul>\n<li><strong>Natan Arcanjo:</strong> \"Hoje fechamos as portas para abrir um mundo novo.\"</li>\n<li><strong>Natan Arcanjo (se acuado):</strong> \"Vocês acham que eu fiz a chuva? Eu só fiz o barco.\"</li>\n<li><strong>Dona Celina:</strong> \"Deixem o professor em paz!\"</li>\n<li><strong>Madame Jade (se presente):</strong> \"Professor. O senhor me deve uma banheira.\"</li>\n</ul></div>\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li>Derrotar a figura, não o homem: expor o Natan diante das câmeras com provas mundanas, abrir os blocos de cima para a imprensa ou fazer a Frida falar em público.</li>\n<li>Atacar o Natan sem provas: a multidão o protege, e ele sai herói. Combate com moradores e seguranças.</li>\n<li>Se a Madame Jade aceitou o pedido, a chuva para aqui, diante de todos. Se estiver vingativa, a água sobe o morro atrás do Natan, e os casais dos blocos de cima estão no caminho.</li>\n<li>Os PJs decidem: abrir os portões para todos, deixar a arca fechar ou entregar o Natan à Enkidu.</li>\n<li>Ver <em>Relógios e finais possíveis</em>.</li>\n</ul>\n</blockquote>\n<p><strong>Saídas:</strong> epílogo (4.3).</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/as-portas-do-ararate.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.whQiyF5zr4EKhoC3]{Abrir a cena: 4.2 As portas do Ararate}</p>\n\n<figure class=\"adc-fig adc-map\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/mapas/as-portas-do-ararate.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.BLwO6xCkbIpqIkLb]{Abrir a cena: 4.2 As portas do Ararate}</p>\n\n<h4>4.3 Epílogo — o som da chuva</h4>\n<p><strong>Clima:</strong> depende do final. Pode ser a primeira manhã seca em 40 dias, ou a chuva caindo para sempre.</p>\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta (se a chuva parou):</strong> De manhã, a cidade acorda com um som que ninguém reconhece: nenhum. Sem chuva no telhado, sem goteira no balde. Só gente abrindo janelas e falando alto, todos ao mesmo tempo.</p>\n</blockquote>\n<!-- -->\n\n<blockquote class=\"adc-aloud\">\n<p><strong>Leia em voz alta (se a chuva continua):</strong> O Residencial está fechado. Lá embaixo, a água sobe mais um degrau. A chuva cai do mesmo jeito que caiu ontem, e vai cair amanhã. A cidade aprendeu a falar baixo.</p>\n</blockquote>\n<!-- -->\n\n<blockquote class=\"adc-postit\">\n<p class=\"adc-postit-h\">Dicas</p>\n<ul>\n<li><strong>Os bebês:</strong> o que a cidade faz com eles? Um destino possível: o Instituto Fólkvangr vira um centro de adoção, talvez dirigido pela Pietra, que desperta de vez como a mãe de uma humanidade nova.</li>\n<li><strong>O Elias:</strong> com o caso reaberto, as reportagens dele voltam a valer. A vereadora e outros perdem a proteção.</li>\n<li><strong>A Enkidu:</strong> reabre o caso, ou perde o distintivo tentando.</li>\n<li><strong>A Frida:</strong> se escapou, o Odin pode acabar sabendo (ver <em>Apêndice</em>).</li>\n<li><strong>Os casais dos blocos de cima:</strong> livres, perdidos ou ainda na coleção, conforme o clímax.</li>\n</ul>\n</blockquote>\n<!-- -->\n\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/o-som-da-chuva/cenas/primeira-manha-seca.webp\"></figure>\n<p class=\"adc-cap\">@UUID[Scene.D2zzZ3gilYu9DJqM]{Abrir a cena: 4.3 Primeira manhã seca}</p>\n\n</div>",
       "markdown": ""
      },
      "image": {},
@@ -3063,7 +3405,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<div class=\"mesa-alta o-som-da-chuva\">\n<p>O caso tem duas vitórias separadas. <strong>A chuva para</strong> quando a Madame Jade recebe a prova do assassinato e o pedido do Elias. <strong>O Natan cai</strong> quando a Enkidu recebe provas mundanas suficientes para reabrir o caso. Não há contagem fixa: o MC decide, pela narrativa, quando as provas bastam.</p>\n<h3>Provas do crime</h3>\n<table>\n<thead>\n<tr>\n<th>Prova</th>\n<th>Onde</th>\n<th>Serve para</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>A água da banheira (de bueiro, registro fechado)</td>\n<td>1.1</td>\n<td>Jade: assinatura falsa. Enkidu: não foi acidente</td>\n</tr>\n<tr>\n<td>Página arrancada do caderno 48</td>\n<td>1.6</td>\n<td>Liga a morte à enfermeira e à doutora</td>\n</tr>\n<tr>\n<td>Depoimento da Pietra</td>\n<td>2.1</td>\n<td>Jade e Enkidu: o motivo e a ligação com a clínica</td>\n</tr>\n<tr>\n<td>Caderno 48 na gaveta do professor</td>\n<td>2.3</td>\n<td>Jade: as palavras do Elias. Enkidu: o Natan estava com o caderno do morto</td>\n</tr>\n<tr>\n<td>E-mails da pressão para arquivar</td>\n<td>2.3</td>\n<td>Enkidu: obstrução</td>\n</tr>\n<tr>\n<td>Fichas dos casais com o campo \"espécie\"</td>\n<td>3.1</td>\n<td>Enkidu: coleta sem consentimento</td>\n</tr>\n<tr>\n<td>Prontuários dos bebês</td>\n<td>3.4</td>\n<td>Enkidu: experimentos ilegais</td>\n</tr>\n<tr>\n<td>Depoimento da Frida</td>\n<td>3.5</td>\n<td>Enkidu: álibi falso e horário do Natan na noite do crime</td>\n</tr>\n</tbody>\n</table>\n<h3>Relógios</h3>\n<ul>\n<li><strong>Os 40 dias (5 segmentos):</strong> um segmento por dia, a partir do dia 35. Avança quando os PJs gastam tempo (tocaia, travessia, noite em claro) ou num movimento duro. Ao fechar, as portas do Residencial se fecham.</li>\n<li><strong>A água sobe (efeito visual):</strong> a cada segmento, um bairro, local ou NPC sai do mapa. Sugestão: dia 36 a redação alaga; dia 37 o bairro da Pietra fica ilhado; dia 38 o apartamento do Elias some; dia 39 a água chega ao centro.</li>\n<li><strong>Atitude da Madame Jade, da Frida e da Pietra (ocultos):</strong> ver <em>Elenco</em>.</li>\n<li><strong>Suspeita do Natan (4 segmentos):</strong> avança quando os PJs fazem perguntas demais na triagem, invadem o posto ou a sala dele. Cheio: ele antecipa o fechamento para o dia 39 e manda a Frida sumir com as provas.</li>\n</ul>\n<h3>Finais possíveis</h3>\n<table>\n<thead>\n<tr>\n<th>Chuva</th>\n<th>Natan</th>\n<th>O que acontece</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Para</td>\n<td>Cai</td>\n<td>A cidade seca, o caso é reaberto, as reportagens do Elias voltam a valer. Melhor final</td>\n</tr>\n<tr>\n<td>Para</td>\n<td>Livre</td>\n<td>A cidade seca, mas o professor sai como o herói que segurou a cidade. A coleção recomeça em outro lugar</td>\n</tr>\n<tr>\n<td>Não para</td>\n<td>Cai</td>\n<td>O Natan é preso, mas a chuva cai para sempre. O Residencial vira o único lugar seco, agora sem dono</td>\n</tr>\n<tr>\n<td>Não para</td>\n<td>Livre</td>\n<td>As portas fecham, a cidade afunda, o Natan vence. A arca é o mundo novo dele</td>\n</tr>\n</tbody>\n</table>\n<p>Em todos os finais, os PJs também decidem o destino dos bebês, da Pietra e dos casais dos blocos de cima. A Madame Jade vingativa pode transformar qualquer final num desastre: a chuva para, mas leva o Residencial junto.</p>\n</div>",
+      "content": "<div class=\"mesa-alta o-som-da-chuva\">\n<p>O caso tem duas vitórias separadas. <strong>A chuva para</strong> quando a Madame Jade recebe a prova do assassinato e o pedido do Elias. <strong>O Natan cai</strong> quando a Enkidu recebe provas mundanas suficientes para reabrir o caso. Não há contagem fixa: o MC decide, pela narrativa, quando as provas bastam.</p>\n<h3>Provas do crime</h3>\n<table>\n<thead>\n<tr>\n<th>Prova</th>\n<th>Onde</th>\n<th>Serve para</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>A água da banheira (de bueiro, registro fechado)</td>\n<td>1.1</td>\n<td>Jade: assinatura falsa. Enkidu: não foi acidente</td>\n</tr>\n<tr>\n<td>Página arrancada do caderno 48</td>\n<td>1.6</td>\n<td>Liga a morte à enfermeira e à doutora</td>\n</tr>\n<tr>\n<td>Depoimento da Pietra</td>\n<td>2.1</td>\n<td>Jade e Enkidu: o motivo e a ligação com a clínica</td>\n</tr>\n<tr>\n<td>Caderno 48 na gaveta do professor</td>\n<td>2.3</td>\n<td>Jade: as palavras do Elias. Enkidu: o Natan estava com o caderno do morto</td>\n</tr>\n<tr>\n<td>E-mails da pressão para arquivar</td>\n<td>2.3</td>\n<td>Enkidu: obstrução</td>\n</tr>\n<tr>\n<td>Fichas dos casais com o campo \"espécie\"</td>\n<td>3.1</td>\n<td>Enkidu: coleta sem consentimento</td>\n</tr>\n<tr>\n<td>Prontuários dos bebês</td>\n<td>3.4</td>\n<td>Enkidu: experimentos ilegais</td>\n</tr>\n<tr>\n<td>Depoimento da Frida</td>\n<td>3.5</td>\n<td>Enkidu: álibi falso e horário do Natan na noite do crime</td>\n</tr>\n</tbody>\n</table>\n<h3>Relógios</h3>\n<ul>\n<li><strong>Os 40 dias (5 segmentos):</strong> um segmento por dia, a partir do dia 35. Avança quando os PJs gastam tempo (tocaia, travessia, noite em claro) ou num movimento forte. Ao fechar, as portas do Residencial se fecham.</li>\n<li><strong>A água sobe (efeito visual):</strong> a cada segmento, um bairro, local ou NPC sai do mapa. Sugestão: dia 36 a redação alaga; dia 37 o bairro da Pietra fica ilhado; dia 38 o apartamento do Elias some; dia 39 a água chega ao centro.</li>\n<li><strong>Atitude da Madame Jade, da Frida e da Pietra (ocultos):</strong> ver <em>Elenco</em>.</li>\n<li><strong>Suspeita do Natan (4 segmentos):</strong> avança quando os PJs fazem perguntas demais na triagem, invadem o posto ou a sala dele. Cheio: ele antecipa o fechamento para o dia 39 e manda a Frida sumir com as provas.</li>\n</ul>\n<h3>Finais possíveis</h3>\n<table>\n<thead>\n<tr>\n<th>Chuva</th>\n<th>Natan</th>\n<th>O que acontece</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Para</td>\n<td>Cai</td>\n<td>A cidade seca, o caso é reaberto, as reportagens do Elias voltam a valer. Melhor final</td>\n</tr>\n<tr>\n<td>Para</td>\n<td>Livre</td>\n<td>A cidade seca, mas o professor sai como o herói que segurou a cidade. A coleção recomeça em outro lugar</td>\n</tr>\n<tr>\n<td>Não para</td>\n<td>Cai</td>\n<td>O Natan é preso, mas a chuva cai para sempre. O Residencial vira o único lugar seco, agora sem dono</td>\n</tr>\n<tr>\n<td>Não para</td>\n<td>Livre</td>\n<td>As portas fecham, a cidade afunda, o Natan vence. A arca é o mundo novo dele</td>\n</tr>\n</tbody>\n</table>\n<p>Em todos os finais, os PJs também decidem o destino dos bebês, da Pietra e dos casais dos blocos de cima. A Madame Jade vingativa pode transformar qualquer final num desastre: a chuva para, mas leva o Residencial junto.</p>\n</div>",
       "markdown": ""
      },
      "image": {},
@@ -3100,7 +3442,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<div class=\"mesa-alta o-som-da-chuva\">\n<h3>Perigos sociais</h3>\n<p>Cada perigo social tem uma <strong>trava</strong>: um espectro que fica bloqueado até os PJs terem a prova certa ou estarem na cena certa. Uma rolagem alta dá vantagem, não pula etapas.</p>\n<p><strong>Madame Jade, a intermediária</strong></p><p class=\"adc-cap\">@UUID[Actor.OXRy9DlR4l3djK0R]{Abrir a ficha}</p>\n<ul>\n<li><em>Espectros:</em> Convencida 4 (parar a chuva) · Fala 2 (revelar o pacto) · Vingativa 3</li>\n<li><em>Trava:</em> Fala só avança a partir da Sessão 2 e com a amostra da banheira. Convencida só completa com a prova do assassinato e o caderno 48.</li>\n<li><em>Movimentos suaves:</em> cobrar um favor em troca de informação; apresentar os PJs a alguém que vai cobrar depois.</li>\n<li><em>Movimentos duros:</em> encerrar a conversa e fechar as Águas de Jade para eles; avançar Vingativa e partir sozinha atrás do Natan.</li>\n</ul>\n<p><strong>Prof. Natan Arcanjo, o benfeitor</strong></p><p class=\"adc-cap\">@UUID[Actor.HQCSaaMT4kJx9cdw]{Abrir a ficha}</p>\n<ul>\n<li><em>Espectros:</em> Desmascarado 5 (diante da cidade) · Suspeita (relógio do Natan)</li>\n<li><em>Trava:</em> Desmascarado não passa de 2 antes do clímax. Acima disso, só com provas mundanas mostradas em público.</li>\n<li><em>Movimentos suaves:</em> ler o Mythos de um PJ e dizer o nome do mito em voz alta; oferecer vaga na arca.</li>\n<li><em>Movimentos duros:</em> virar a cidade contra os PJs na TV; ligar para o reitor e tirar a Enkidu do caso; antecipar o fechamento.</li>\n</ul>\n<p><strong>Dra. Frida Vanir, a cientista</strong></p><p class=\"adc-cap\">@UUID[Actor.zdERk0BoSYHPmevw]{Abrir a ficha}</p>\n<ul>\n<li><em>Espectros:</em> Traição 3 (entregar o Natan) · Recuo 2 (abandonar o projeto)</li>\n<li><em>Trava:</em> sem mencionar o Odin, Traição não passa de 1.</li>\n<li><em>Movimentos suaves:</em> encantar, oferecer tratamento ou ajuda; mandar o Bruno \"acompanhar\" os PJs.</li>\n<li><em>Movimentos duros:</em> mandar sumir com as provas do subsolo; levar a Pietra de volta.</li>\n</ul>\n<p><strong>A multidão do Ararate</strong> (clímax)</p><p class=\"adc-cap\">@UUID[Actor.xzSK9DjxSdBpRXH1]{Abrir a ficha}</p>\n<ul>\n<li><em>Espectros:</em> Virada 4 (a multidão passa a duvidar do professor)</li>\n<li><em>Trava:</em> só avança com provas mostradas às câmeras ou com moradores dos blocos de cima falando por si.</li>\n<li><em>Movimento duro:</em> a multidão protege o Natan fisicamente; alguém se machuca e as câmeras culpam os PJs.</li>\n</ul>\n<h3>Perigos de combate</h3>\n<p>O caso é social. O combate aparece só em cinco cenas, e nunca contra os bebês nem contra a multidão desarmada.</p>\n<p><strong>Seguranças da Frida (2.1, 3.2, 3.4)</strong></p><p class=\"adc-cap\">@UUID[Actor.GsgC3wOlFk7qWOEX]{Abrir a ficha}</p>\n<ul>\n<li><em>Versão narrativa:</em> profissionais, educados e firmes. Preferem cercar e levar a Pietra a lutar. Recuam se o tiroteio chamar atenção.</li>\n<li><em>Perfil:</em> Ferido 3 · Contido 3. Movimentos suaves: cercar, cortar a rota de fuga. Movimentos duros: tirar alguém do jogo com um golpe, levar a Pietra, chamar reforço (Bruno).</li>\n</ul>\n<p><strong>Bruno, chefe da segurança</strong></p><p class=\"adc-cap\">@UUID[Actor.HdE5BPsEIIvE2gA6]{Abrir a ficha}</p>\n<ul>\n<li><em>Perfil:</em> Ferido 4 · Convencido 3 (ele não sabe de tudo e pode desistir ao ver o subsolo). Movimento duro: atirar para assustar e derrubar quem estiver na água.</li>\n</ul>\n<p><strong>Correnteza (1.4, 2.1, 4.2)</strong></p><p class=\"adc-cap\">@UUID[Actor.qYBAankSakacr4hQ]{Abrir a ficha}</p>\n<ul>\n<li><em>Versão narrativa:</em> a água não luta, mas leva. É travessia, não inimigo.</li>\n<li><em>Perfil:</em> Arrastado 3. Movimento duro: separar o grupo, levar um objeto ou uma prova.</li>\n</ul>\n<p><strong>Seguranças e moradores fiéis do Residencial (4.2)</strong></p><p class=\"adc-cap\">@UUID[Actor.xzSK9DjxSdBpRXH1]{Abrir a ficha}</p>\n<ul>\n<li><em>Versão narrativa:</em> gente que acredita no professor. Machucar um deles avança o relógio contra os PJs e protege o Natan.</li>\n<li><em>Perfil:</em> Contido 3 · Dispersos 3. Movimento duro: a multidão empurra, alguém cai, as câmeras gravam.</li>\n</ul>\n</div>",
+      "content": "<div class=\"mesa-alta o-som-da-chuva\">\n<h3>Perigos sociais</h3>\n<p>Cada perigo social tem uma <strong>trava</strong>: um espectro que fica bloqueado até os PJs terem a prova certa ou estarem na cena certa. Uma rolagem alta dá vantagem, não pula etapas.</p>\n<p><strong>Madame Jade, Chalchiuhtlicue</strong> (Sessões 1, 2 e 4). <em>Calma, cortês e sempre negociando. Nunca diz não, diz \"isso tem um preço\"; quando descobre que foi usada, a calma vira água parada.</em></p><p class=\"adc-cap\">@UUID[Actor.OXRy9DlR4l3djK0R]{Abrir a ficha}</p>\n<ul>\n<li>Espectros: Convencida 4 (trava: só completa com a prova do assassinato e o caderno 48) · Revelou o Pacto 2 (trava: só avança a partir da Sessão 2 e com a amostra da banheira) · Vingativa 3. Quando Convencida completa, ela aceita o pedido do Elias e a chuva para.</li>\n<li>Especial, Contrato de água: a chuva só obedece a quem a pediu. Nenhum poder, nem o dela, a para sem o pedido do Elias.</li>\n<li>Fortes: portas fechadas (encerra a conversa e fecha as Águas de Jade para a galera); atrás do professor (avança Vingativa e parte sozinha atrás do Natan, e a água sobe com ela); a água leva (Arrastado 2 ou Encharcado 2 em quem a ameaça)</li>\n<li>Fracos: cobrar um favor em troca de informação; apresentar a galera a alguém que vai cobrar depois; lembrar que todo acordo tem preço</li>\n</ul>\n<p><strong>Prof. Natan Arcanjo, Noé</strong> (Sessões 1 a 4). <em>Professor gentil que explica demais. Faz perguntas sobre a história de cada um, acerta o mito por trás e nunca levanta a voz.</em></p><p class=\"adc-cap\">@UUID[Actor.HQCSaaMT4kJx9cdw]{Abrir a ficha}</p>\n<ul>\n<li>Espectros: Desmascarado 5 (trava: não passa de 2 antes do clímax; acima disso, só com provas mundanas mostradas em público) · Ferido 3. Quando Desmascarado completa, a cidade vê o colecionador por trás do benfeitor. O relógio Suspeita do Natan fica em <em>Relógios</em>.</li>\n<li>Especial, Dois de cada: ele reconhece o Mythos de quem conversa com ele. O PJ recebe Catalogado 1, e o Natan passa a saber o que esse PJ teme perder.</li>\n<li>Fortes: virar a cidade (na TV, aponta a galera como oportunista: Desacreditado 2); um telefonema (liga para o reitor e tira a Enkidu do caso); antecipar o fechamento (as portas do Residencial fecham um dia antes)</li>\n<li>Fracos: dizer em voz alta o nome do mito por trás de um PJ; oferecer vaga na arca, se houver um par; servir chá e mudar de assunto</li>\n</ul>\n<p><strong>Dra. Frida Vanir, Freyja</strong> (Sessões 3 e 4). <em>Sedutora e objetiva, general disfarçada de médica. Trata os bebês como \"o futuro\"; só a ideia de o Odin descobrir a faz hesitar.</em></p><p class=\"adc-cap\">@UUID[Actor.zdERk0BoSYHPmevw]{Abrir a ficha}</p>\n<ul>\n<li>Espectros: Traiu o Natan 3 (trava: sem mencionar o Odin, não passa de 1) · Recuou 2 · Ferida 3. Quando Traiu o Natan completa, ela entrega o álibi falso dele e o horário em que ele saiu na noite do dia 32. Ela nunca entrega os bebês.</li>\n<li>Fortes: sumir com as provas (o subsolo é limpo, e uma prova da 3.4 desaparece); levar a Pietra de volta; encanto (Confiante Demais 2 ou Em Dívida 2 em quem aceita a ajuda dela)</li>\n<li>Fracos: oferecer tratamento ou ajuda; mandar o Bruno \"acompanhar\" a galera; elogiar o que um PJ tem de mais raro</li>\n</ul>\n<p><strong>A multidão do Ararate</strong> (cena 4.2). <em>Moradores gratos e seguranças do Residencial. Ninguém ali é mau, e machucar um deles protege o Natan e avança o relógio contra a galera.</em></p><p class=\"adc-cap\">@UUID[Actor.xzSK9DjxSdBpRXH1]{Abrir a ficha}</p>\n<ul>\n<li>Espectros: Virada 4 (trava: só avança com provas mostradas às câmeras ou com moradores dos blocos de cima falando por si) · Contidos 3 · Dispersos 3. Quando Virada completa, a multidão abre caminho e passa a duvidar do professor.</li>\n<li>Fortes: proteger o professor (um muro humano se fecha em volta do Natan); as câmeras gravam (alguém cai, e as câmeras culpam a galera: Vilão da Noite 2); empurrar (Caído 2)</li>\n<li>Fracos: cantar o nome do professor; filmar tudo; pedir que a galera vá embora</li>\n</ul>\n<h3>Perigos de combate</h3>\n<p>O caso é social. O combate aparece só em cinco cenas, e nunca contra os bebês nem contra a multidão desarmada.</p>\n<p><strong>Seguranças da Frida</strong> (cenas 2.1, 3.2 e 3.4). <em>Profissionais, educados e firmes. Preferem cercar e levar a Pietra a lutar, e recuam se o tiroteio chamar atenção.</em></p><p class=\"adc-cap\">@UUID[Actor.GsgC3wOlFk7qWOEX]{Abrir a ficha}</p>\n<ul>\n<li>Espectros: Feridos 3 · Contidos 3</li>\n<li>Fortes: golpe (tiram alguém do jogo: Atordoado 3); levar a Pietra para a van; chamar reforço (chega o Bruno)</li>\n<li>Fracos: cercar; cortar a rota de fuga; falar baixo no rádio</li>\n</ul>\n<p><strong>Bruno, chefe da segurança</strong> (cenas 3.2 e 3.4). <em>Educado e firme. Não sabe de tudo, e ver os bebês no subsolo pode virar o jogo.</em></p><p class=\"adc-cap\">@UUID[Actor.HdE5BPsEIIvE2gA6]{Abrir a ficha}</p>\n<ul>\n<li>Espectros: Ferido 4 · Convencido 3. Quando Convencido completa, ele desiste ao ver o subsolo e deixa a galera passar.</li>\n<li>Fortes: tiro de aviso (derruba quem estiver na água: Caído 2); imobilizar (Imobilizado 2)</li>\n<li>Fracos: pedir hora marcada; falar no rádio; bloquear a porta</li>\n</ul>\n<p><strong>Correnteza</strong> (cenas 1.4, 2.1 e 4.2). <em>A água não luta, mas leva. É travessia, não inimigo.</em></p><p class=\"adc-cap\">@UUID[Actor.qYBAankSakacr4hQ]{Abrir a ficha}</p>\n<ul>\n<li>Espectros: Atravessada 3</li>\n<li>Fortes: separar o grupo (um PJ fica do outro lado); levar um objeto ou uma prova</li>\n<li>Fracos: o nível da água sobe um palmo; um carro boiando bloqueia o caminho</li>\n</ul>\n</div>",
       "markdown": ""
      },
      "image": {},
