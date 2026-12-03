@@ -310,7 +310,7 @@
    "sort": 0,
    "system": {
     "locked": false,
-    "biography": "<p>Bonito, sempre de taça na mão, nunca parece bêbado. Anfitrião perfeito: a ameaça vem sorrindo. Sem os favores de Victor, é descartável para a Mesa.</p><p><strong>Trava:</strong> Admitir o pacto fica em 3 sem os áudios do Fábio ou o caderno do agenciador. Humilhado diante do Plaut, pode mudar de lado.</p><p><em>“Ninguém sai do Tirso com sede. É a única regra da casa.”</em></p>",
+    "biography": "<p>Bonito, sempre de taça na mão, nunca parece bêbado. Anfitrião perfeito: a ameaça vem sorrindo. Sem os favores de Victor, é descartável para a Mesa.</p><p><strong>Trava:</strong> Admitiu o Pacto fica em 3 sem os áudios do Fábio ou o caderno do agenciador. Humilhado diante do Plaut, pode mudar de lado.</p><p><em>“Ninguém sai do Tirso com sede. É a única regra da casa.”</em></p>",
     "description": "",
     "short_description": "Cobra a dívida de Victor e vende os resultados à Mesa Alta.",
     "gmnotes": "",
@@ -357,8 +357,8 @@
    },
    "items": [
     {
-     "_id": "RXLxX9BCxnW7AWpC",
-     "name": "Admitir o pacto",
+     "_id": "9klVir9J7szgAnSK",
+     "name": "Ferido",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -369,7 +369,7 @@
       "locale_name": "",
       "systemName": "",
       "sourceBook": "",
-      "maxTier": 4
+      "maxTier": 3
      },
      "effects": [],
      "folder": null,
@@ -390,8 +390,8 @@
      }
     },
     {
-     "_id": "hp7hNFByBt8pHcBC",
-     "name": "Ferir ou Incapacitar",
+     "_id": "TAuj3kzdXnNaA0ZH",
+     "name": "Admitiu o Pacto",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -402,7 +402,7 @@
       "locale_name": "",
       "systemName": "",
       "sourceBook": "",
-      "maxTier": 3
+      "maxTier": 4
      },
      "effects": [],
      "folder": null,
@@ -575,6 +575,44 @@
      }
     },
     {
+     "_id": "fJ3lI5j1umod3ZNk",
+     "name": "A imprensa",
+     "type": "gmmove",
+     "img": "icons/svg/item-bag.svg",
+     "system": {
+      "description": "$name manda a imprensa atrás da galera.",
+      "locked": false,
+      "version": "1",
+      "free_content": false,
+      "locale_name": "",
+      "systemName": "",
+      "sourceBook": "",
+      "subtype": "hard",
+      "taglist": [],
+      "statuslist": [],
+      "hideName": false,
+      "header": "text",
+      "superMoveId": ""
+     },
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "ownership": {
+      "default": 0
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "city-of-mist",
+      "systemVersion": "4.5.3",
+      "coreVersion": "13.351",
+      "createdTime": 1795600000000,
+      "modifiedTime": 1795600000000,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null
+     }
+    },
+    {
      "_id": "QxtZG9ToiZYoZGc6",
      "name": "Um drink",
      "type": "gmmove",
@@ -676,7 +714,7 @@
    "sort": 0,
    "system": {
     "locked": false,
-    "biography": "<p>Empresário discreto, óculos escuros mesmo à noite. Fala de pessoas como números. Trata o Dênis como funcionário.</p><p><strong>Trava:</strong> Recuar fica em 4 sem o processo da Cornucópia Bet ligado às apostas. Atacá-lo em público faz a Mesa inteira olhar para os PJs.</p><p><em>“Eu não aposto. Eu sou a casa.”</em></p>",
+    "biography": "<p>Empresário discreto, óculos escuros mesmo à noite. Fala de pessoas como números. Trata o Dênis como funcionário.</p><p><strong>Trava:</strong> Recuou fica em 4 sem o processo da Cornucópia Bet ligado às apostas. Atacá-lo em público faz a Mesa inteira olhar para os PJs.</p><p><em>“Eu não aposto. Eu sou a casa.”</em></p>",
     "description": "",
     "short_description": "Quem encomenda as apostas. Quer o Pactolo F.C. barato.",
     "gmnotes": "",
@@ -723,8 +761,8 @@
    },
    "items": [
     {
-     "_id": "YRNjQuFQVnobJABp",
-     "name": "Recuar",
+     "_id": "n5P7g8FaLtq2Sw12",
+     "name": "Recuou",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -971,7 +1009,7 @@
    "sort": 0,
    "system": {
     "locked": false,
-    "biography": "<p>Viril e temperamental. Ameaçou Davi antes do jogo e estava colado nele no lance fatal. Viu o estádio inteiro parar por um segundo.</p><p><strong>Trava:</strong> Confiança fica em 1 enquanto alguém o tratar como suspeito.</p><p><strong>Relógio de atitude (oculto):</strong> aliado → instável → ameaça.</p><p><em>“Eu falei que ia parar ele. Não falei que ia matar!”</em></p>",
+    "biography": "<p>Viril e temperamental. Ameaçou Davi antes do jogo e estava colado nele no lance fatal. Viu o estádio inteiro parar por um segundo.</p><p><strong>Trava:</strong> Confiou fica em 1 enquanto alguém o tratar como suspeito.</p><p><strong>Relógio de atitude (oculto):</strong> aliado → instável → ameaça.</p><p><em>“Eu falei que ia parar ele. Não falei que ia matar!”</em></p>",
     "description": "",
     "short_description": "Suspeito plantado da morte de Davi. Desperta no meio do caso.",
     "gmnotes": "",
@@ -1018,8 +1056,8 @@
    },
    "items": [
     {
-     "_id": "aowZrSMG1q1V7ggh",
-     "name": "Confiança",
+     "_id": "hRyt6T47s1JL4hL2",
+     "name": "Ferido",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -1051,8 +1089,8 @@
      }
     },
     {
-     "_id": "ksmrkRmGH0aapSL6",
-     "name": "Ferir ou Incapacitar",
+     "_id": "wkPHmXaxmO6dEg1a",
+     "name": "Confiou",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -1165,7 +1203,7 @@
      "type": "gmmove",
      "img": "icons/svg/item-bag.svg",
      "system": {
-      "description": "$name parte para cima de quem o acusa: [machucado-2].",
+      "description": "$name parte para cima de quem o acusa: [ferido-2].",
       "locked": false,
       "version": "1",
       "free_content": false,
@@ -1308,8 +1346,8 @@
    },
    "items": [
     {
-     "_id": "mlMKPtN0zIUBxYqm",
-     "name": "Quebrar o transe",
+     "_id": "KWFgaYaX966QV6Io",
+     "name": "Transe Quebrado",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -1341,41 +1379,8 @@
      }
     },
     {
-     "_id": "pWuTOHychHcKycxt",
-     "name": "Ferir ou Incapacitar",
-     "type": "spectrum",
-     "img": "icons/svg/target.svg",
-     "system": {
-      "description": "",
-      "locked": false,
-      "version": "1",
-      "free_content": false,
-      "locale_name": "",
-      "systemName": "",
-      "sourceBook": "",
-      "maxTier": 3
-     },
-     "effects": [],
-     "folder": null,
-     "sort": 0,
-     "ownership": {
-      "default": 0
-     },
-     "flags": {},
-     "_stats": {
-      "systemId": "city-of-mist",
-      "systemVersion": "4.5.3",
-      "coreVersion": "13.351",
-      "createdTime": 1795600000000,
-      "modifiedTime": 1795600000000,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null
-     }
-    },
-    {
-     "_id": "14aURknQ7hxQ8WNm",
-     "name": "Perder o controle",
+     "_id": "pTD0VmrfU69Twr4O",
+     "name": "Ferido",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -1412,7 +1417,7 @@
      "type": "gmmove",
      "img": "icons/svg/item-bag.svg",
      "system": {
-      "description": "[machucado-2] em todos ao redor.",
+      "description": "[ferido-2] em todos ao redor.",
       "locked": false,
       "version": "1",
       "free_content": false,
@@ -1669,8 +1674,8 @@
    },
    "items": [
     {
-     "_id": "pjO22TWrLqfNu0nh",
-     "name": "Subjugar",
+     "_id": "W4wnRJkjY1MIW9Vx",
+     "name": "Ferido",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -1681,7 +1686,7 @@
       "locale_name": "",
       "systemName": "",
       "sourceBook": "",
-      "maxTier": 4
+      "maxTier": 3
      },
      "effects": [],
      "folder": null,
@@ -1702,8 +1707,8 @@
      }
     },
     {
-     "_id": "6ROPSWpdBiuTm6ho",
-     "name": "Ferir ou Incapacitar",
+     "_id": "fVJNYG0oU7rWg7kE",
+     "name": "Subjugados",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -1714,7 +1719,7 @@
       "locale_name": "",
       "systemName": "",
       "sourceBook": "",
-      "maxTier": 3
+      "maxTier": 4
      },
      "effects": [],
      "folder": null,
@@ -1997,8 +2002,8 @@
    },
    "items": [
     {
-     "_id": "NYjjnSP2Rme0fqaM",
-     "name": "Dispersar",
+     "_id": "OguLJi2PJm9D3QxS",
+     "name": "Dispersos",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -2030,8 +2035,8 @@
      }
     },
     {
-     "_id": "xg5Jub6BcQtqmtaH",
-     "name": "Ferir ou Incapacitar",
+     "_id": "IMtUNIyVqka11A3l",
+     "name": "Ferido",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -2068,7 +2073,7 @@
      "type": "gmmove",
      "img": "icons/svg/item-bag.svg",
      "system": {
-      "description": "[machucado-2].",
+      "description": "[ferido-2].",
       "locked": false,
       "version": "1",
       "free_content": false,
@@ -2325,8 +2330,8 @@
    },
    "items": [
     {
-     "_id": "QlqhRidN1chkSrQv",
-     "name": "Subjugar",
+     "_id": "XCBkFLN9am5UAyyt",
+     "name": "Ferido",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -2358,8 +2363,41 @@
      }
     },
     {
-     "_id": "k9quyVflMwcu1xak",
-     "name": "Convencer",
+     "_id": "qMnHC2NkEgH61iVu",
+     "name": "Subjugados",
+     "type": "spectrum",
+     "img": "icons/svg/target.svg",
+     "system": {
+      "description": "",
+      "locked": false,
+      "version": "1",
+      "free_content": false,
+      "locale_name": "",
+      "systemName": "",
+      "sourceBook": "",
+      "maxTier": 3
+     },
+     "effects": [],
+     "folder": null,
+     "sort": 0,
+     "ownership": {
+      "default": 0
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "city-of-mist",
+      "systemVersion": "4.5.3",
+      "coreVersion": "13.351",
+      "createdTime": 1795600000000,
+      "modifiedTime": 1795600000000,
+      "lastModifiedBy": null,
+      "compendiumSource": null,
+      "duplicateSource": null
+     }
+    },
+    {
+     "_id": "2KNOSMB2n5Pd01v9",
+     "name": "Convencidos",
      "type": "spectrum",
      "img": "icons/svg/target.svg",
      "system": {
@@ -2396,7 +2434,7 @@
      "type": "gmmove",
      "img": "icons/svg/item-bag.svg",
      "system": {
-      "description": "[machucado-2].",
+      "description": "[ferido-2].",
       "locked": false,
       "version": "1",
       "free_content": false,
@@ -3377,7 +3415,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<div class=\"mesa-alta a-casa-sempre-ganha\">\n<p>Cada perigo social tem uma <strong>trava</strong>: o espectro não passa de certo ponto até a galera ter a prova certa ou estar na cena certa. Assim, uma rolagem alta não pula etapas da investigação.</p>\n<p><strong>Victor Gordian</strong></p>\n<ul>\n<li>Espectros: Confissão 3</li>\n<li>Trava: Fica em 2 até a galera mostrar que sabe da falência (extratos) e da dívida (áudios).</li>\n<li>Quando completa: Conta tudo e aceita tentar a aposta paradoxal.</li>\n</ul>\n<p><strong>Dênis Bacarat</strong></p>\n<ul>\n<li>Espectros: Admitir o pacto 4</li>\n<li>Trava: Fica em 3 sem os áudios de Fábio ou o caderno do agenciador.</li>\n<li>Quando completa: Admite o pacto e revela o cliente. Se humilhado diante de Plaut, pode mudar de lado.</li>\n</ul>\n<p><strong>Augusto Plaut</strong></p>\n<ul>\n<li>Espectros: Recuar 5</li>\n<li>Trava: Fica em 4 sem o processo da Cornucópia Bet ligado às apostas.</li>\n<li>Quando completa: Desiste da compra para salvar a bet e o nome na Mesa.</li>\n</ul>\n<p><strong>Silvano Arcádio</strong></p>\n<ul>\n<li>Espectros: Confiança 3</li>\n<li>Trava: Fica em 1 enquanto alguém o tratar como suspeito.</li>\n<li>Quando completa: Vira aliado e ajuda na festa.</li>\n</ul>\n<p><strong>Movimentos de todos eles</strong></p>\n<ul>\n<li>Duros: chamar os seguranças; sumir com uma testemunha; mandar a imprensa atrás da galera; marcar dois segmentos na Paciência da Mesa.</li>\n<li>Suaves: mudar de assunto; oferecer um drink; citar um amigo poderoso; ganhar uma aposta boba para mostrar quem manda.</li>\n</ul>\n</div>",
+      "content": "<div class=\"mesa-alta a-casa-sempre-ganha\">\n<p>Cada perigo social tem uma <strong>trava</strong>: o espectro não passa de certo ponto até a galera ter a prova certa ou estar na cena certa. Assim, uma rolagem alta não pula etapas da investigação.</p>\n<p><strong>Victor Gordian, Midas</strong> (Sessões 1 a 3). <em>Charmoso e distante. Ganha tudo e não sorri quando ganha; pressionado, fala baixo, quase pedindo ajuda.</em></p><p class=\"adc-cap\">@UUID[Actor.ECqoK3SjHlZSeKs2]{Abrir a ficha}</p>\n<ul>\n<li>Espectros: Confissão 3 (trava: fica em 2 até a galera mostrar que sabe da falência, pelos extratos, e da dívida, pelos áudios). Quando completa, Victor conta tudo e aceita tentar a aposta paradoxal.</li>\n<li>Especial, Toque de Midas: tudo em que ele aposta acontece, custe o que custar. Só apostas sobre ele mesmo escapam do toque.</li>\n<li>Fortes: aposta absurda (aposta em algo impossível na cena, e acontece: algo se quebra, alguém se fere ou uma prova se perde); sumir (paga a conta e vai embora antes que alguém pergunte o nome dele)</li>\n<li>Fracos: fazer uma piada seca sobre sorte; mudar de assunto; apostar que alguém vai pagar a próxima rodada</li>\n</ul>\n<p><strong>Dênis Bacarat, Dionísio</strong> (Sessões 2 e 3). <em>Anfitrião perfeito, generoso e sedutor. A ameaça vem sorrindo, e ele fica tenso por um segundo quando a Mesa é citada.</em></p><p class=\"adc-cap\">@UUID[Actor.IGXgnwnUCihklSQu]{Abrir a ficha}</p>\n<ul>\n<li>Espectros: Ferido 3 · Admitiu o Pacto 4 (trava: fica em 3 sem os áudios de Fábio ou o caderno do agenciador). Quando completa, admite o pacto e revela o cliente. Humilhado diante de Plaut, pode mudar de lado.</li>\n<li>Especial, Êxtase: perto dele, as pessoas perdem a noção do tempo e do limite.</li>\n<li>Fortes: soltar as mênades (a festa vira multidão frenética contra a galera); mais uma taça (Embriagado 2 ou Perdido no Tempo 2 em quem aceita a bebida); a Mesa está olhando (marque dois segmentos na Paciência da Mesa); mandar a imprensa atrás da galera</li>\n<li>Fracos: oferecer um drink; citar amigos poderosos que não gostam de surpresas; mudar de assunto</li>\n</ul>\n<p><strong>Augusto Plaut, Pluto</strong> (Sessão 3). <em>Calmo e educado, fala de pessoas como números. Nunca levanta a voz e trata Dênis como funcionário.</em></p><p class=\"adc-cap\">@UUID[Actor.1OP97CWPEQbU6DLO]{Abrir a ficha}</p>\n<ul>\n<li>Espectros: Recuou 5 (trava: fica em 4 sem o processo da Cornucópia Bet ligado às apostas). Quando completa, desiste da compra para salvar a bet e o nome na Mesa. Atacá-lo em público faz a Mesa inteira olhar para a galera.</li>\n<li>Fortes: chamar os seguranças (os Seguranças de Plaut entram na cena); sumir com uma testemunha; a imprensa (Desacreditado 2 num PJ)</li>\n<li>Fracos: dizer quanto um PJ vale; esperar, calmo, que a galera erre; ganhar uma aposta boba para mostrar quem manda</li>\n</ul>\n<p><strong>Silvano Arcádio, Pã</strong> (Sessões 1 a 3). <em>Nervoso, defensivo e explosivo. Tratado com respeito, vira um aliado leal e rude.</em></p><p class=\"adc-cap\">@UUID[Actor.41vEFYC4uAod3J4e]{Abrir a ficha}</p>\n<ul>\n<li>Espectros: Ferido 3 · Confiou 3 (trava: fica em 1 enquanto alguém o tratar como suspeito). Quando completa, vira aliado e ajuda na festa.</li>\n<li>Especial, Pânico de Pã: quando ele se irrita, quem está perto sente vontade de fugir.</li>\n<li>Fortes: pânico (Em Pânico 2 em todos ao redor); explodir (parte para cima de quem o acusa: Ferido 2)</li>\n<li>Fracos: virar as costas; chutar a bola contra o alambrado; repetir que não matou ninguém</li>\n</ul>\n</div>",
       "markdown": ""
      },
      "image": {},
@@ -3414,7 +3452,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<div class=\"mesa-alta a-casa-sempre-ganha\">\n<p>O caso é social antes de tudo. O combate aparece onde a história pede, e quase sempre existe uma saída sem briga.</p>\n<h3>Torcida da Fúria do Rio</h3><p class=\"adc-cap\">@UUID[Actor.Ph63jyASsOX59SDF]{Abrir a ficha}</p>\n<p><strong>Versão narrativa:</strong> se provocada no protesto (1.5), a torcida vira uma onda de empurrões, sinalizadores e garrafas. O objetivo da galera é sair inteira, não vencer. <strong>Espectros:</strong> dispersar 3, ferir 3. <strong>Movimentos suaves:</strong> cercar, encurralar contra o portão, arrancar o celular de alguém. <strong>Movimentos duros:</strong> pisotear (ferir 2), jogar um sinalizador (ferir 2, queimadura), chamar mais gente.</p>\n<h3>Irmãos Brandão (agiotas)</h3><p class=\"adc-cap\">@UUID[Actor.EyoiXHHjVFFgGQIY]{Abrir a ficha}</p>\n<p><strong>Versão narrativa:</strong> grandes, pacientes e profissionais. Na cobertura (2.3), preferem negociar. Só partem para a violência se forem humilhados ou se Victor tentar fugir. <strong>Espectros:</strong> subjugar 3, convencer 2. <strong>Movimentos suaves:</strong> ameaçar Victor, quebrar um objeto caro, bloquear o elevador. <strong>Movimentos duros:</strong> golpe pesado (ferir 2), arremessar alguém contra a parede de vidro da varanda (ferir 3).</p>\n<h3>Seguranças de Plaut</h3><p class=\"adc-cap\">@UUID[Actor.4VMbXvCZ9mpDAu3o]{Abrir a ficha}</p>\n<p><strong>Versão narrativa:</strong> homens de terno escuro, armados e silenciosos. Aparecem quando a Paciência da Mesa enche ou na porta do salão VIP (3.4). Atacar Plaut em público os coloca em ação e deixa a Mesa inteira de olho. <strong>Espectros:</strong> subjugar 4, ferir 3. <strong>Movimentos suaves:</strong> revistar, separar o grupo, escoltar alguém para fora. <strong>Movimentos duros:</strong> sacar a arma (ferir 3), arrastar um PJ para um corredor de serviço, sumir com uma prova.</p>\n<h3>As mênades</h3><p class=\"adc-cap\">@UUID[Actor.8wEjSErUIxqZZWb5]{Abrir a ficha}</p>\n<p><strong>Versão narrativa:</strong> os convidados do Tirso, tomados pelo êxtase de Dênis. Não são vilões, são pessoas fora de si. Ferir a multidão tem um peso moral; o melhor é quebrar o transe (desligar a música, cortar o vinho, usar o pânico de Silvano) ou fugir. <strong>Espectros:</strong> quebrar o transe 4, ferir 3, perder o controle 3. <strong>Movimentos suaves:</strong> puxar um PJ para a dança, oferecer vinho, separar o grupo na pista. <strong>Movimentos duros:</strong> frenési (ferir 2 em todos ao redor), arrastar um PJ para o centro da multidão (perder o controle 2), derrubar alguém e pisotear.</p>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/a-casa-sempre-ganha/cenas/perigos-de-combate.webp\"></figure>\n\n</div>",
+      "content": "<div class=\"mesa-alta a-casa-sempre-ganha\">\n<p>O caso é social antes de tudo. O combate aparece onde a história pede, e quase sempre existe uma saída sem briga.</p>\n<p><strong>Torcida da Fúria do Rio</strong> (cena 1.5). <em>Provocada no protesto, vira uma onda de empurrões, sinalizadores e garrafas. O objetivo da galera é sair inteira, não vencer.</em></p><p class=\"adc-cap\">@UUID[Actor.Ph63jyASsOX59SDF]{Abrir a ficha}</p>\n<ul>\n<li>Espectros: Dispersos 3 · Ferido 3</li>\n<li>Fortes: pisotear (Ferido 2); sinalizador (Queimado 2); chamar mais gente</li>\n<li>Fracos: cercar; encurralar a galera contra o portão; arrancar o celular de alguém</li>\n</ul>\n<p><strong>Irmãos Brandão, agiotas</strong> (cena 2.3). <em>Grandes, pacientes e profissionais. Preferem negociar e só partem para a violência se forem humilhados ou se Victor tentar fugir.</em></p><p class=\"adc-cap\">@UUID[Actor.EyoiXHHjVFFgGQIY]{Abrir a ficha}</p>\n<ul>\n<li>Espectros: Ferido 3 · Subjugados 3 · Convencidos 2</li>\n<li>Fortes: golpe pesado (Ferido 2); contra o vidro (arremessam alguém contra a parede de vidro da varanda: Ferido 3)</li>\n<li>Fracos: ameaçar Victor; quebrar um objeto caro; bloquear o elevador</li>\n</ul>\n<p><strong>Seguranças de Plaut</strong> (Paciência da Mesa cheia; cena 3.4). <em>Homens de terno escuro, armados e silenciosos. Atacar Plaut em público os coloca em ação e deixa a Mesa inteira de olho.</em></p><p class=\"adc-cap\">@UUID[Actor.4VMbXvCZ9mpDAu3o]{Abrir a ficha}</p>\n<ul>\n<li>Espectros: Ferido 3 · Subjugados 4</li>\n<li>Fortes: sacar a arma (Ferido 3); arrastar um PJ para o corredor de serviço; sumir com uma prova</li>\n<li>Fracos: revistar; separar o grupo; escoltar alguém para fora</li>\n</ul>\n<p><strong>As mênades</strong> (cena 3.3). <em>Os convidados do Tirso, tomados pelo êxtase de Dênis. Não são vilões, são pessoas fora de si. Ferir a multidão tem peso moral; o melhor é quebrar o transe (desligar a música, cortar o vinho, usar o pânico de Silvano) ou fugir.</em></p><p class=\"adc-cap\">@UUID[Actor.8wEjSErUIxqZZWb5]{Abrir a ficha}</p>\n<ul>\n<li>Espectros: Transe Quebrado 4 · Ferido 3</li>\n<li>Fortes: frenesi (Ferido 2 em todos ao redor); para o centro (arrastam um PJ para o meio da multidão: Perdendo o Controle 2); pisotear quem cair</li>\n<li>Fracos: puxar um PJ para a dança; oferecer vinho; separar o grupo na pista</li>\n</ul>\n<figure class=\"adc-fig\"><img src=\"modules/mesa-alta/assets/a-casa-sempre-ganha/cenas/perigos-de-combate.webp\"></figure>\n\n</div>",
       "markdown": ""
      },
      "image": {},
@@ -3451,81 +3489,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<div class=\"mesa-alta a-casa-sempre-ganha\"><figure class=\"adc-hero\"><img src=\"modules/mesa-alta/assets/a-casa-sempre-ganha/cenas/tirso-de-dia.webp\"></figure>\n<p><em>A Casa Sempre Ganha</em> roda de forma independente. Se a mesa já jogou outros casos da série, use as ligações abaixo para costurar uma campanha em torno da Mesa Alta.</p>\n<ul>\n<li><strong>Asas de Cera:</strong> Augusto Plaut e Ray Sólaris se conhecem da Mesa. Se a galera derrubou Sólaris, Plaut sabe quem ela é e marca dois segmentos na Paciência da Mesa logo no começo. Uma das apostas antigas de Victor, encomendada por Sólaris, pode aparecer no caderno do agenciador.</li>\n<li><strong>Reflexos no Espelho:</strong> a festa do Tirso é o tipo de evento que vive de imagem e de lives. Um NPC daquele caso pode estar entre os convidados, ou ter sido cliente de Dênis.</li>\n<li><strong>O Som da Chuva:</strong> Odin, membro da Mesa, não aparece, mas Plaut cita \"o velho de um olho só\" como quem aprovou a compra do Pactolo. Se a chuva não parou no fim de <em>O Som da Chuva</em>, a chuva deste caso é a mesma, e ninguém mais estranha. Se parou, é só a temporada de chuvas de volta.</li>\n<li><strong>O rastro de Laufer:</strong> quem levou Victor ao Tirso na noite do pacto foi Lucas Laufer, o socialite do <em>Asas de Cera</em>. O áudio de Fábio que cita \"o Laufer\" paga essa pista em <em>Último Lugar à Mesa</em>.</li>\n<li><strong>Dênis como fio da campanha:</strong> descartado pela Mesa, Dênis guarda a lista de encomendas de dois anos. É um mapa de quem pediu o quê, e uma moeda valiosa para a galera em casos futuros.</li>\n<li><strong>Próximos casos:</strong> cada encomenda da lista de Dênis pode virar a semente de um caso novo sobre outro membro da Mesa.</li>\n</ul>\n</div>",
-      "markdown": ""
-     },
-     "image": {},
-     "video": {
-      "controls": true,
-      "volume": 0.5
-     },
-     "src": null,
-     "system": {},
-     "ownership": {
-      "default": -1
-     },
-     "flags": {},
-     "_stats": {
-      "systemId": "city-of-mist",
-      "systemVersion": "4.5.3",
-      "coreVersion": "13.351",
-      "createdTime": 1795600000000,
-      "modifiedTime": 1795600000000,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null
-     },
-     "category": null
-    },
-    {
-     "_id": "MhmhvrPQ7PxjHN1j",
-     "name": "Créditos",
-     "type": "text",
-     "sort": 1400000,
-     "title": {
-      "show": true,
-      "level": 1
-     },
-     "text": {
-      "format": 1,
-      "content": "<div class=\"mesa-alta a-casa-sempre-ganha\">\n<p>Texto e criação: Pedro Tostes. City of Mist é uma marca da Son of Oak Game Studio. Este é um material independente, sem afiliação com a Son of Oak.</p>\n</div>",
-      "markdown": ""
-     },
-     "image": {},
-     "video": {
-      "controls": true,
-      "volume": 0.5
-     },
-     "src": null,
-     "system": {},
-     "ownership": {
-      "default": -1
-     },
-     "flags": {},
-     "_stats": {
-      "systemId": "city-of-mist",
-      "systemVersion": "4.5.3",
-      "coreVersion": "13.351",
-      "createdTime": 1795600000000,
-      "modifiedTime": 1795600000000,
-      "lastModifiedBy": null,
-      "compendiumSource": null,
-      "duplicateSource": null
-     },
-     "category": null
-    },
-    {
-     "_id": "47id1T52oyvhFv5u",
-     "name": "Contracapa",
-     "type": "text",
-     "sort": 1500000,
-     "title": {
-      "show": true,
-      "level": 1
-     },
-     "text": {
-      "format": 1,
-      "content": "<div class=\"mesa-alta a-casa-sempre-ganha\">\n<p>Acréscimos. Sessenta mil pessoas de pé. O artilheiro arma o chute que salvaria o clube, e cai. Ninguém tocou nele. O coração estava perfeito.</p>\n<p>Para a cidade, é só mais uma tragédia. Para quem enxerga através das Brumas, é o começo de um padrão: mortes que chegam sempre na hora exata, resultados que ninguém poderia prever e um apostador elegante que acerta tudo e nunca sorri.</p>\n<p>Entre arquibancadas em fúria, coberturas de luxo e a festa mais disputada da noite, os jogadores vão descobrir que alguns jogos estão decididos antes de começar. E que, no fim, a casa sempre ganha.</p>\n<p><em>Um caso de City of Mist em três sessões, inspirado no mito do rei Midas.</em></p></div>",
+      "content": "<div class=\"mesa-alta a-casa-sempre-ganha\"><figure class=\"adc-hero\"><img src=\"modules/mesa-alta/assets/a-casa-sempre-ganha/cenas/tirso-de-dia.webp\"></figure>\n<p><em>A Casa Sempre Ganha</em> roda de forma independente. Se a mesa já jogou outros casos da série, use as ligações abaixo para costurar uma campanha em torno da Mesa Alta.</p>\n<ul>\n<li><strong>Asas de Cera:</strong> Augusto Plaut e Ray Sólaris se conhecem da Mesa. Se a galera derrubou Sólaris, Plaut sabe quem ela é e marca dois segmentos na Paciência da Mesa logo no começo. Uma das apostas antigas de Victor, encomendada por Sólaris, pode aparecer no caderno do agenciador.</li>\n<li><strong>Reflexos no Espelho:</strong> a festa do Tirso é o tipo de evento que vive de imagem e de lives. Um NPC daquele caso pode estar entre os convidados, ou ter sido cliente de Dênis.</li>\n<li><strong>O Som da Chuva:</strong> Odin, membro da Mesa, não aparece, mas Plaut cita \"o velho de um olho só\" como quem aprovou a compra do Pactolo. Se a chuva não parou no fim de <em>O Som da Chuva</em>, a chuva deste caso é a mesma, e ninguém mais estranha. Se parou, é só a temporada de chuvas de volta.</li>\n<li><strong>O rastro de Laufer:</strong> quem levou Victor ao Tirso na noite do pacto foi Lucas Laufer, o socialite do <em>Asas de Cera</em>. O áudio de Fábio que cita \"o Laufer\" paga essa pista em <em>Último Lugar à Mesa</em>.</li>\n<li><strong>Dênis como fio da campanha:</strong> descartado pela Mesa, Dênis guarda a lista de encomendas de dois anos. É um mapa de quem pediu o quê, e uma moeda valiosa para a galera em casos futuros.</li>\n<li><strong>Próximos casos:</strong> cada encomenda da lista de Dênis pode virar a semente de um caso novo sobre outro membro da Mesa.</li>\n</ul></div>",
       "markdown": ""
      },
      "image": {},

@@ -107,21 +107,22 @@ ACTORS = [
     actor("denis", "Dênis Bacarat — Dionísio", "adv", "denis-bacarat", "denis-bacarat", "Dionísio",
           "Dono do Tirso, casa noturna e cassino secreto", "Cobra a dívida de Victor e vende os resultados à Mesa Alta.",
           P("Bonito, sempre de taça na mão, nunca parece bêbado. Anfitrião perfeito: a ameaça vem sorrindo. Sem os favores de Victor, é descartável para a Mesa.",
-            "<strong>Trava:</strong> Admitir o pacto fica em 3 sem os áudios do Fábio ou o caderno do agenciador. Humilhado diante do Plaut, pode mudar de lado.",
+            "<strong>Trava:</strong> Admitiu o Pacto fica em 3 sem os áudios do Fábio ou o caderno do agenciador. Humilhado diante do Plaut, pode mudar de lado.",
             "<em>“Ninguém sai do Tirso com sede. É a única regra da casa.”</em>"),
-          [("Admitir o pacto", 4), ("Ferir ou Incapacitar", 3)],
+          [("Ferido", 3), ("Admitiu o Pacto", 4)],
           [("custom", "Êxtase", "Perto de $name, as pessoas perdem a noção do tempo e do limite."),
            ("hard", "Soltar as mênades", "A festa vira multidão frenética contra os PJs."),
            ("hard", "Mais uma taça", "Quem aceita a bebida dele recebe [embriagado-2] ou [perdido-no-tempo-2]."),
            ("hard", "A Mesa está olhando", "Marque dois segmentos na Paciência da Mesa."),
+           ("hard", "A imprensa", "$name manda a imprensa atrás da galera."),
            ("soft", "Um drink", "$name oferece uma bebida que ninguém consegue recusar.", True),
            ("soft", "Amigos importantes", "$name cita amigos poderosos que não gostam de surpresas.", True)]),
     actor("plaut", "Augusto Plaut — Pluto", "adv", "augusto-plaut", "augusto-plaut", "Pluto",
           "Dono da Cornucópia Bet, membro da Mesa Alta", "Quem encomenda as apostas. Quer o Pactolo F.C. barato.",
           P("Empresário discreto, óculos escuros mesmo à noite. Fala de pessoas como números. Trata o Dênis como funcionário.",
-            "<strong>Trava:</strong> Recuar fica em 4 sem o processo da Cornucópia Bet ligado às apostas. Atacá-lo em público faz a Mesa inteira olhar para os PJs.",
+            "<strong>Trava:</strong> Recuou fica em 4 sem o processo da Cornucópia Bet ligado às apostas. Atacá-lo em público faz a Mesa inteira olhar para os PJs.",
             "<em>“Eu não aposto. Eu sou a casa.”</em>"),
-          [("Recuar", 5)],
+          [("Recuou", 5)],
           [("hard", "Chamar os seguranças", "Os Seguranças de Plaut entram na cena."),
            ("hard", "Sumir com uma testemunha", "Alguém que podia depor desaparece."),
            ("hard", "A imprensa", "A mídia vira contra os PJs: [desacreditado-2]."),
@@ -130,20 +131,20 @@ ACTORS = [
     actor("silvano", "Silvano Arcádio — Pã", "adv", "silvano-arcadio", "silvano-arcadio", "Pã (despertando)",
           "Zagueiro do Sport Club Olímpico", "Suspeito plantado da morte de Davi. Desperta no meio do caso.",
           P("Viril e temperamental. Ameaçou Davi antes do jogo e estava colado nele no lance fatal. Viu o estádio inteiro parar por um segundo.",
-            "<strong>Trava:</strong> Confiança fica em 1 enquanto alguém o tratar como suspeito.",
+            "<strong>Trava:</strong> Confiou fica em 1 enquanto alguém o tratar como suspeito.",
             "<strong>Relógio de atitude (oculto):</strong> aliado → instável → ameaça.",
             "<em>“Eu falei que ia parar ele. Não falei que ia matar!”</em>"),
-          [("Confiança", 3), ("Ferir ou Incapacitar", 3)],
+          [("Ferido", 3), ("Confiou", 3)],
           [("custom", "Pânico de Pã", "Quando $name se irrita, quem está perto sente vontade de fugir."),
            ("hard", "Pânico", "Todos ao redor recebem [em-pânico-2]."),
-           ("hard", "Explodir", "$name parte para cima de quem o acusa: [machucado-2]."),
+           ("hard", "Explodir", "$name parte para cima de quem o acusa: [ferido-2]."),
            ("soft", "Recuar", "$name vira as costas e chuta a bola contra o alambrado.", True)], disposition=0),
     actor("menades", "Mênades", "adv", "menades", None, "", "Convidados do Tirso em êxtase",
           "Cena 3.3. Não são vilões, são pessoas fora de si.",
           P("Ferir a multidão tem peso moral. O melhor é quebrar o transe (desligar a música, cortar o vinho, usar o pânico de Silvano) ou fugir.",
             "<em>“Por que parar agora? A noite nem começou.”</em>"),
-          [("Quebrar o transe", 4), ("Ferir ou Incapacitar", 3), ("Perder o controle", 3)],
-          [("hard", "Frenesi", "[machucado-2] em todos ao redor."),
+          [("Transe Quebrado", 4), ("Ferido", 3)],
+          [("hard", "Frenesi", "[ferido-2] em todos ao redor."),
            ("hard", "Para o centro", "Um PJ é arrastado para o meio da multidão: [perdendo-o-controle-2]."),
            ("hard", "Pisotear", "Alguém cai e é pisoteado."),
            ("soft", "Dança", "Puxam um PJ para a dança.", True),
@@ -151,7 +152,7 @@ ACTORS = [
     actor("seg", "Seguranças de Plaut", "adv", "segurancas-plaut", None, "", "Homens de terno escuro, armados e silenciosos",
           "Paciência da Mesa cheia, porta do salão VIP (3.4).",
           P("Aparecem quando a Paciência da Mesa enche ou na porta do salão VIP. Atacar Plaut em público os coloca em ação."),
-          [("Subjugar", 4), ("Ferir ou Incapacitar", 3)],
+          [("Ferido", 3), ("Subjugados", 4)],
           [("hard", "Sacar a arma", "[ferido-3]."),
            ("hard", "Corredor de serviço", "Arrastam um PJ para o corredor de serviço."),
            ("hard", "Sumir com uma prova", "Uma prova desaparece."),
@@ -161,8 +162,8 @@ ACTORS = [
           "Cena 1.5. O objetivo é sair inteiro, não vencer.",
           P("Se provocada no protesto, vira uma onda de empurrões, sinalizadores e garrafas.",
             "<em>“Se o Pactolo cair, essa cidade pega fogo.”</em>"),
-          [("Dispersar", 3), ("Ferir ou Incapacitar", 3)],
-          [("hard", "Pisotear", "[machucado-2]."),
+          [("Dispersos", 3), ("Ferido", 3)],
+          [("hard", "Pisotear", "[ferido-2]."),
            ("hard", "Sinalizador", "[queimado-2]."),
            ("hard", "Chamar mais gente", "Chega mais torcida."),
            ("soft", "Cercar", "Encurralam os PJs contra o portão.", True),
@@ -171,8 +172,8 @@ ACTORS = [
           "Cena 2.3. Preferem negociar.",
           P("Grandes, pacientes e profissionais. Só partem para a violência se forem humilhados ou se Victor tentar fugir.",
             "<em>“A gente não tem pressa, doutor. Tem juros.”</em>"),
-          [("Subjugar", 3), ("Convencer", 2)],
-          [("hard", "Golpe pesado", "[machucado-2]."),
+          [("Ferido", 3), ("Subjugados", 3), ("Convencidos", 2)],
+          [("hard", "Golpe pesado", "[ferido-2]."),
            ("hard", "Contra o vidro", "Arremessam alguém contra a parede de vidro da varanda: [ferido-3]."),
            ("soft", "Ameaçar Victor", "Ameaçam Victor na frente de todos.", True),
            ("soft", "Bloquear o elevador", "Quebram um objeto caro ou bloqueiam o elevador.", True)], collective=2),
@@ -369,7 +370,7 @@ md = open(os.path.join(ROOT, "src", CASE, "caso.md"), encoding="utf-8").read()
 md = re.sub(r"^# A Casa Sempre Ganha\n+.*?@\w+\n", "", md, flags=re.S)
 md = re.sub(r"^\*\*Estilo visual[.:]\*\*.*\n", "", md, flags=re.M)
 md = md.replace(" Os prompts de arte servem para gerar as imagens no Midjourney.", "")
-md = md.split("\n### Créditos")[0]
+md = md.split("\n## Créditos")[0]
 # blockquotes seguidos não podem se fundir
 _l = md.split("\n"); _o = []
 for _i, _ln in enumerate(_l):
@@ -441,9 +442,14 @@ def actor_link(key, label="Abrir a ficha"):
 
 
 for prefix, key in [("Victor Gordian", "victor"), ("Dênis Bacarat", "denis"), ("Augusto Plaut", "plaut"),
-                    ("Silvano Arcádio", "silvano"), ("Fábio Junco", "fabio"), ("Torcida da Fúria do Rio", "torcida"),
-                    ("Irmãos Brandão", "brandao"), ("Seguranças de Plaut", "seg"), ("As mênades", "menades")]:
+                    ("Silvano Arcádio", "silvano"), ("Fábio Junco", "fabio")]:
     html = re.sub(r"(<h3>" + re.escape(prefix) + r"[^<]*</h3>)", lambda m: m.group(1) + actor_link(key), html, count=1)
+# Perigos (formato padrão: nome em negrito + lista)
+for name, key in [("Victor Gordian, Midas", "victor"), ("Dênis Bacarat, Dionísio", "denis"), ("Augusto Plaut, Pluto", "plaut"),
+                  ("Silvano Arcádio, Pã", "silvano"), ("Torcida da Fúria do Rio", "torcida"), ("Irmãos Brandão, agiotas", "brandao"),
+                  ("Seguranças de Plaut", "seg"), ("As mênades", "menades")]:
+    html, n_ = re.subn(r"(<p><strong>" + re.escape(name) + r"</strong>.*?</p>)", lambda m: m.group(1) + actor_link(key), html, count=1, flags=re.S)
+    assert n_ == 1, name
 html = html.replace("<h3>Os suspeitos mundanos</h3>", "<h3>Os suspeitos mundanos</h3>" + "".join(
     f'<p class="adc-cap">@UUID[Actor.{A[k_]}]{{{n_}}}</p>' for k_, n_ in
     [("hugo", "Rui Ambrosio"), ("silvano", "Silvano Arcádio"), ("wellington", "Wellington Souza")]), 1)
@@ -451,9 +457,6 @@ html = html.replace("<h3>Outros NPCs</h3>", "<h3>Outros NPCs</h3>" + "".join(
     f'<p class="adc-cap">@UUID[Actor.{A[k_]}]{{{n_}}}</p>' for k_, n_ in
     [("epidauro", "Dr. Caio Epidauro"), ("tavares", "Marcos Tavares"), ("helena", "Dra. Lúcia Barreto"),
      ("brandao", "Irmãos Brandão")]), 1)
-html = re.sub(r"(<h2>Perigos sociais</h2>.*?</table>)", lambda m: m.group(1) + "".join(
-    actor_link(k_, n_) for k_, n_ in [("victor", "Victor Gordian"), ("denis", "Dênis Bacarat"),
-                                       ("plaut", "Augusto Plaut"), ("silvano", "Silvano Arcádio")]), html, count=1, flags=re.S)
 
 OPEN = {"Visão geral": "abertura-do-caso", "Sessão 1": "estadio-do-pactolo", "Sessão 2": "festa-do-partido",
         "Sessão 3": "pista-do-tirso", "Provas": "casa-de-apostas-clandestina", "Apêndice": "tirso-de-dia"}

@@ -2,7 +2,7 @@
 
 *Um caso de City of Mist inspirado no mito do rei Midas.*
 
-Nov 24, 2026 · @Kachium
+Nov 24, 2026 · Pedro Tostes
 
 > **Arte — Capa do documento**
 
@@ -831,54 +831,60 @@ Os finais se combinam. O melhor resultado possível liberta Victor, isola Dênis
 
 Cada perigo social tem uma **trava**: o espectro não passa de certo ponto até a galera ter a prova certa ou estar na cena certa. Assim, uma rolagem alta não pula etapas da investigação.
 
-**Victor Gordian**
+**Victor Gordian, Midas** (Sessões 1 a 3). *Charmoso e distante. Ganha tudo e não sorri quando ganha; pressionado, fala baixo, quase pedindo ajuda.*
 
-- Espectros: Confissão 3
-- Trava: Fica em 2 até a galera mostrar que sabe da falência (extratos) e da dívida (áudios).
-- Quando completa: Conta tudo e aceita tentar a aposta paradoxal.
+- Espectros: Confissão 3 (trava: fica em 2 até a galera mostrar que sabe da falência, pelos extratos, e da dívida, pelos áudios). Quando completa, Victor conta tudo e aceita tentar a aposta paradoxal.
+- Especial, Toque de Midas: tudo em que ele aposta acontece, custe o que custar. Só apostas sobre ele mesmo escapam do toque.
+- Fortes: aposta absurda (aposta em algo impossível na cena, e acontece: algo se quebra, alguém se fere ou uma prova se perde); sumir (paga a conta e vai embora antes que alguém pergunte o nome dele)
+- Fracos: fazer uma piada seca sobre sorte; mudar de assunto; apostar que alguém vai pagar a próxima rodada
 
-**Dênis Bacarat**
+**Dênis Bacarat, Dionísio** (Sessões 2 e 3). *Anfitrião perfeito, generoso e sedutor. A ameaça vem sorrindo, e ele fica tenso por um segundo quando a Mesa é citada.*
 
-- Espectros: Admitir o pacto 4
-- Trava: Fica em 3 sem os áudios de Fábio ou o caderno do agenciador.
-- Quando completa: Admite o pacto e revela o cliente. Se humilhado diante de Plaut, pode mudar de lado.
+- Espectros: Ferido 3 · Admitiu o Pacto 4 (trava: fica em 3 sem os áudios de Fábio ou o caderno do agenciador). Quando completa, admite o pacto e revela o cliente. Humilhado diante de Plaut, pode mudar de lado.
+- Especial, Êxtase: perto dele, as pessoas perdem a noção do tempo e do limite.
+- Fortes: soltar as mênades (a festa vira multidão frenética contra a galera); mais uma taça (Embriagado 2 ou Perdido no Tempo 2 em quem aceita a bebida); a Mesa está olhando (marque dois segmentos na Paciência da Mesa); mandar a imprensa atrás da galera
+- Fracos: oferecer um drink; citar amigos poderosos que não gostam de surpresas; mudar de assunto
 
-**Augusto Plaut**
+**Augusto Plaut, Pluto** (Sessão 3). *Calmo e educado, fala de pessoas como números. Nunca levanta a voz e trata Dênis como funcionário.*
 
-- Espectros: Recuar 5
-- Trava: Fica em 4 sem o processo da Cornucópia Bet ligado às apostas.
-- Quando completa: Desiste da compra para salvar a bet e o nome na Mesa.
+- Espectros: Recuou 5 (trava: fica em 4 sem o processo da Cornucópia Bet ligado às apostas). Quando completa, desiste da compra para salvar a bet e o nome na Mesa. Atacá-lo em público faz a Mesa inteira olhar para a galera.
+- Fortes: chamar os seguranças (os Seguranças de Plaut entram na cena); sumir com uma testemunha; a imprensa (Desacreditado 2 num PJ)
+- Fracos: dizer quanto um PJ vale; esperar, calmo, que a galera erre; ganhar uma aposta boba para mostrar quem manda
 
-**Silvano Arcádio**
+**Silvano Arcádio, Pã** (Sessões 1 a 3). *Nervoso, defensivo e explosivo. Tratado com respeito, vira um aliado leal e rude.*
 
-- Espectros: Confiança 3
-- Trava: Fica em 1 enquanto alguém o tratar como suspeito.
-- Quando completa: Vira aliado e ajuda na festa.
-
-**Movimentos de todos eles**
-
-- Duros: chamar os seguranças; sumir com uma testemunha; mandar a imprensa atrás da galera; marcar dois segmentos na Paciência da Mesa.
-- Suaves: mudar de assunto; oferecer um drink; citar um amigo poderoso; ganhar uma aposta boba para mostrar quem manda.
+- Espectros: Ferido 3 · Confiou 3 (trava: fica em 1 enquanto alguém o tratar como suspeito). Quando completa, vira aliado e ajuda na festa.
+- Especial, Pânico de Pã: quando ele se irrita, quem está perto sente vontade de fugir.
+- Fortes: pânico (Em Pânico 2 em todos ao redor); explodir (parte para cima de quem o acusa: Ferido 2)
+- Fracos: virar as costas; chutar a bola contra o alambrado; repetir que não matou ninguém
 
 ## Perigos de combate
 
 O caso é social antes de tudo. O combate aparece onde a história pede, e quase sempre existe uma saída sem briga.
 
-### Torcida da Fúria do Rio
+**Torcida da Fúria do Rio** (cena 1.5). *Provocada no protesto, vira uma onda de empurrões, sinalizadores e garrafas. O objetivo da galera é sair inteira, não vencer.*
 
-**Versão narrativa:** se provocada no protesto (1.5), a torcida vira uma onda de empurrões, sinalizadores e garrafas. O objetivo da galera é sair inteira, não vencer. **Espectros:** dispersar 3, ferir 3. **Movimentos suaves:** cercar, encurralar contra o portão, arrancar o celular de alguém. **Movimentos duros:** pisotear (ferir 2), jogar um sinalizador (ferir 2, queimadura), chamar mais gente.
+- Espectros: Dispersos 3 · Ferido 3
+- Fortes: pisotear (Ferido 2); sinalizador (Queimado 2); chamar mais gente
+- Fracos: cercar; encurralar a galera contra o portão; arrancar o celular de alguém
 
-### Irmãos Brandão (agiotas)
+**Irmãos Brandão, agiotas** (cena 2.3). *Grandes, pacientes e profissionais. Preferem negociar e só partem para a violência se forem humilhados ou se Victor tentar fugir.*
 
-**Versão narrativa:** grandes, pacientes e profissionais. Na cobertura (2.3), preferem negociar. Só partem para a violência se forem humilhados ou se Victor tentar fugir. **Espectros:** subjugar 3, convencer 2. **Movimentos suaves:** ameaçar Victor, quebrar um objeto caro, bloquear o elevador. **Movimentos duros:** golpe pesado (ferir 2), arremessar alguém contra a parede de vidro da varanda (ferir 3).
+- Espectros: Ferido 3 · Subjugados 3 · Convencidos 2
+- Fortes: golpe pesado (Ferido 2); contra o vidro (arremessam alguém contra a parede de vidro da varanda: Ferido 3)
+- Fracos: ameaçar Victor; quebrar um objeto caro; bloquear o elevador
 
-### Seguranças de Plaut
+**Seguranças de Plaut** (Paciência da Mesa cheia; cena 3.4). *Homens de terno escuro, armados e silenciosos. Atacar Plaut em público os coloca em ação e deixa a Mesa inteira de olho.*
 
-**Versão narrativa:** homens de terno escuro, armados e silenciosos. Aparecem quando a Paciência da Mesa enche ou na porta do salão VIP (3.4). Atacar Plaut em público os coloca em ação e deixa a Mesa inteira de olho. **Espectros:** subjugar 4, ferir 3. **Movimentos suaves:** revistar, separar o grupo, escoltar alguém para fora. **Movimentos duros:** sacar a arma (ferir 3), arrastar um PJ para um corredor de serviço, sumir com uma prova.
+- Espectros: Ferido 3 · Subjugados 4
+- Fortes: sacar a arma (Ferido 3); arrastar um PJ para o corredor de serviço; sumir com uma prova
+- Fracos: revistar; separar o grupo; escoltar alguém para fora
 
-### As mênades
+**As mênades** (cena 3.3). *Os convidados do Tirso, tomados pelo êxtase de Dênis. Não são vilões, são pessoas fora de si. Ferir a multidão tem peso moral; o melhor é quebrar o transe (desligar a música, cortar o vinho, usar o pânico de Silvano) ou fugir.*
 
-**Versão narrativa:** os convidados do Tirso, tomados pelo êxtase de Dênis. Não são vilões, são pessoas fora de si. Ferir a multidão tem um peso moral; o melhor é quebrar o transe (desligar a música, cortar o vinho, usar o pânico de Silvano) ou fugir. **Espectros:** quebrar o transe 4, ferir 3, perder o controle 3. **Movimentos suaves:** puxar um PJ para a dança, oferecer vinho, separar o grupo na pista. **Movimentos duros:** frenési (ferir 2 em todos ao redor), arrastar um PJ para o centro da multidão (perder o controle 2), derrubar alguém e pisotear.
+- Espectros: Transe Quebrado 4 · Ferido 3
+- Fortes: frenesi (Ferido 2 em todos ao redor); para o centro (arrastam um PJ para o meio da multidão: Perdendo o Controle 2); pisotear quem cair
+- Fracos: puxar um PJ para a dança; oferecer vinho; separar o grupo na pista
 
 > **Arte — Perigos de combate**
 
