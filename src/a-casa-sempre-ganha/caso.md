@@ -1,6 +1,6 @@
 # A Casa Sempre Ganha
 
-*Um caso de City of Mist inspirado no mito do rei Midas — por Pedro Tostes*
+*Um caso de City of Mist inspirado no mito do rei Midas.*
 
 Nov 24, 2026 · @Kachium
 
@@ -42,7 +42,7 @@ Victor Gordian, Portal de Midas, não perde apostas: tudo em que ele aposta acon
 
 ### A noite do pacto (só para o MC)
 
-Há dois anos, Victor já era o apostador que nunca perdia. Rico, arrogante, entediado. Numa madrugada no Tirso, a casa noturna de Dênis, ele riu quando o anfitrião perguntou se ele conseguiria parar.
+Há dois anos, Victor já era o apostador que nunca perdia. Rico, arrogante, entediado. Numa madrugada no Tirso, a casa noturna de Dênis, aonde tinha chegado levado por um conhecido de festas, Lucas Laufer, ele riu quando o anfitrião perguntou se ele conseguiria parar.
 
 — Eu paro quando quiser. Aposto o que você quiser nisso.
 
@@ -58,7 +58,7 @@ O caso gira em torno de três apostas encomendadas por Augusto Plaut, Portal de 
 | --- | --- | --- | --- |
 | Marcos Tavares, segundo nas pesquisas, vence a eleição para prefeito | 6 semanas antes | O prefeito Roberto Lessa engasga e morre ao vivo na festa do partido, no instante em que a contagem o põe na frente. Os votos dele são anulados e Tavares assume. | Tavares é um fantoche da Mesa e promete flexibilizar leis de jogos e de zoneamento. |
 | O Pactolo F.C. perde para o Olímpico | Abertura do caso | Davi Febo infarta no lance do gol de empate. | A derrota deixa o Pactolo à beira do rebaixamento. Rebaixado, o clube vale pouco e Plaut o compra barato. |
-| O processo por fraude contra a Cornucópia Bet é arquivado | Durante a Sessão 2 | A juíza Helena Moura sofre um mal súbito na véspera do julgamento. Mesmo que a galera salve a vida dela, ela é afastada por saúde e o substituto arquiva o processo. | A Cornucópia Bet é a casa de apostas online de Plaut. |
+| O processo por fraude contra a Cornucópia Bet é arquivado | Durante a Sessão 2 | A juíza Lúcia Barreto sofre um mal súbito na véspera do julgamento. Mesmo que a galera salve a vida dela, ela é afastada por saúde e o substituto arquiva o processo. | A Cornucópia Bet é a casa de apostas online de Plaut. |
 
 A próxima aposta já está marcada: na festa do Tirso, véspera da última rodada, Victor deve apostar no rebaixamento do Pactolo.
 
@@ -78,7 +78,7 @@ No mito, Midas lavou o toque de ouro nas águas do rio Pactolo. Aqui, o "rio" é
 
 ### O iceberg
 
-- **Camada 1 — Superfície:** Davi Febo morreu sem causa. Os suspeitos mundanos (Hugo Ambrosio e Silvano Arcádio) não explicam o que aconteceu. Alguém apostou alto e acertou.
+- **Camada 1 — Superfície:** Davi Febo morreu sem causa. Os suspeitos mundanos (Rui Ambrosio e Silvano Arcádio) não explicam o que aconteceu. Alguém apostou alto e acertou.
 - **Camada 2 — Meio:** há um padrão de mortes que decidem apostas. O apostador é Victor Gordian, falido e endividado com Dênis Bacarat.
 - **Camada 3 — Fundo:** Dênis vende os resultados para a Mesa Alta. Quem encomendou tudo foi Augusto Plaut, que quer o clube, a prefeitura e o processo arquivado.
 
@@ -180,7 +180,7 @@ illustration for a tabletop RPG book, noir, suspense, portrait of a nervous youn
 
 Cada morte tem uma explicação mundana que parece servir e não serve. Juntos, eles não explicam o padrão.
 
-- **Hugo Ambrosio (preparador físico do Pactolo):** dava a Davi suplementos importados sem registro. Esconde porque são ilegais, mas são inofensivos, e os exames comprovam isso. Fala: "Era só vitamina! Eu dou para o time inteiro!"
+- **Rui Ambrosio (preparador físico do Pactolo):** dava a Davi suplementos importados sem registro. Esconde porque são ilegais, mas são inofensivos, e os exames comprovam isso. Fala: "Era só vitamina! Eu dou para o time inteiro!"
 - **Silvano Arcádio:** ameaçou Davi na semana do jogo. Veja acima.
 - **Wellington Souza (garçom do buffet):** serviu o prefeito na festa do partido e sumiu depois. Fugiu porque trabalhava sem registro e recebia seguro-desemprego. Fala: "Eu só servi o canapé, moço. O homem engasgou sozinho."
 
@@ -188,7 +188,7 @@ Cada morte tem uma explicação mundana que parece servir e não serve. Juntos, 
 
 - **Dr. Caio Epidauro (médico do Pactolo):** meticuloso e inconformado. Os exames de Davi eram perfeitos. Fala: "Eu assino embaixo: aquele coração não tinha nada."
 - **Marcos Tavares (prefeito eleito):** político medíocre e dormente, comprado pela Mesa. Nem imagina o que aconteceu. Fala: "Foi uma tragédia, mas a cidade precisa seguir em frente."
-- **Dra. Helena Moura (juíza):** séria, incorruptível, a única pedra no caminho da Cornucópia Bet. Fala: "Não me importa quem é o dono. Fraude é fraude."
+- **Dra. Lúcia Barreto (juíza):** séria, incorruptível, a única pedra no caminho da Cornucópia Bet. Fala: "Não me importa quem é o dono. Fraude é fraude."
 - **Irmãos Brandão (agiotas):** dois cobradores grandes e pacientes, credores de Victor. Fala: "A gente não tem pressa, doutor. Tem juros."
 
 ### Objeto de Mythos — o guardanapo
@@ -287,14 +287,14 @@ illustration for a tabletop RPG book, noir, suspense, a doctor in a white coat s
 
 #### 1.3 Vestiário do Pactolo — as vitaminas
 
-**Clima:** vestiário vazio, armário de Davi com flores e camisas de torcedores. **Obstáculo:** Hugo Ambrosio mente e tenta sumir com os potes de suplemento.
+**Clima:** vestiário vazio, armário de Davi com flores e camisas de torcedores. **Obstáculo:** Rui Ambrosio mente e tenta sumir com os potes de suplemento.
 
 > **Leia em voz alta:** O vestiário cheira a pomada e a flor velha. O armário de Davi virou um altar. Do outro lado, na sala de musculação, um homem enfia potes sem rótulo numa mochila, rápido demais para quem não tem nada a esconder.
 
 **Falas:**
 
-- **Hugo Ambrosio:** "Era só vitamina! Eu dou para o time inteiro!"
-- **Hugo Ambrosio:** "Se descobrirem que é importado sem registro, eu perco o emprego. Só isso."
+- **Rui Ambrosio:** "Era só vitamina! Eu dou para o time inteiro!"
+- **Rui Ambrosio:** "Se descobrirem que é importado sem registro, eu perco o emprego. Só isso."
 - **Roupeiro:** "O Davi era o único que ainda acreditava que a gente não ia cair."
 
 > **Post-it — Dicas**
@@ -517,15 +517,17 @@ illustrated top-down orthographic battlemap for a tabletop RPG, a luxury penthou
 **Falas:**
 
 - **Áudio do "barbeiro":** "A única aposta que ele perdeu foi para o dono da casa. Agora ele aposta no que mandam."
+- **Áudio do "barbeiro":** "Quem levou ele ao Tirso naquela noite foi o Laufer. Ele apresenta todo mundo a todo mundo, e depois some."
 - **Áudio do "barbeiro":** "A próxima é o processo. Ele apostou que vai ser arquivado. Deus ajude quem estiver no caminho."
 - **Fábio Junco (quando encontrado):** "Se o Dênis souber que eu falei, eu sumo."
 
 > **Post-it — Dicas**
 >
 > - **Prova:** os áudios. Eles contam a noite do pacto, a dívida e o nome "Dênis".
-> - A próxima aposta: o arquivamento do processo contra a Cornucópia Bet, julgado depois de amanhã pela juíza Helena Moura.
+> - A próxima aposta: o arquivamento do processo contra a Cornucópia Bet, julgado depois de amanhã pela juíza Lúcia Barreto.
 > - Fábio pode ser achado pelo horário dos áudios (sempre de madrugada, sempre perto do prédio de Victor).
 > - Se Fábio confiar na galera, conta que Victor "só consegue perder apostas sobre ele mesmo".
+> - Um áudio cita "o Laufer", que levou Victor ao Tirso na noite do pacto (rastro para campanhas; ver o Apêndice).
 
 **Saídas:** Fórum (2.5), Tirso (2.6).
 
@@ -539,12 +541,12 @@ illustration for a tabletop RPG book, noir, suspense, a smartphone screen glowin
 
 **Clima:** corredores de mármore, advogados apressados, a véspera de um julgamento importante. **Obstáculo:** a realidade está se dobrando para cumprir a aposta, e a juíza não acredita em nada disso.
 
-> **Leia em voz alta:** No gabinete do quinto andar, a Dra. Helena Moura revisa o processo da Cornucópia Bet com o rosto cansado. Lá fora, o elevador trava entre os andares, a luz pisca e o ar-condicionado faz um ruído estranho. Ela massageia o peito sem perceber.
+> **Leia em voz alta:** No gabinete do quinto andar, a Dra. Lúcia Barreto revisa o processo da Cornucópia Bet com o rosto cansado. Lá fora, o elevador trava entre os andares, a luz pisca e o ar-condicionado faz um ruído estranho. Ela massageia o peito sem perceber.
 
 **Falas:**
 
-- **Dra. Helena Moura:** "Não me importa quem é o dono. Fraude é fraude."
-- **Dra. Helena Moura:** "Vocês querem que eu acredite que uma aposta vai me matar?"
+- **Dra. Lúcia Barreto:** "Não me importa quem é o dono. Fraude é fraude."
+- **Dra. Lúcia Barreto:** "Vocês querem que eu acredite que uma aposta vai me matar?"
 - **Advogado da Cornucópia:** "Doutora, a senhora está pálida. Talvez seja melhor adiar."
 
 > **Post-it — Dicas**
@@ -829,14 +831,34 @@ Os finais se combinam. O melhor resultado possível liberta Victor, isola Dênis
 
 Cada perigo social tem uma **trava**: o espectro não passa de certo ponto até a galera ter a prova certa ou estar na cena certa. Assim, uma rolagem alta não pula etapas da investigação.
 
-| Perigo | Espectro | Trava | Quando cai |
-| --- | --- | --- | --- |
-| Victor Gordian | Confissão 3 | Fica em 2 até a galera mostrar que sabe da falência (extratos) e da dívida (áudios). | Conta tudo e aceita tentar a aposta paradoxal. |
-| Dênis Bacarat | Admitir o pacto 4 | Fica em 3 sem os áudios de Fábio ou o caderno do agenciador. | Admite o pacto e revela o cliente. Se humilhado diante de Plaut, pode mudar de lado. |
-| Augusto Plaut | Recuar 5 | Fica em 4 sem o processo da Cornucópia Bet ligado às apostas. | Desiste da compra para salvar a bet e o nome na Mesa. |
-| Silvano Arcádio | Confiança 3 | Fica em 1 enquanto alguém o tratar como suspeito. | Vira aliado e ajuda na festa. |
+**Victor Gordian**
 
-**Movimentos suaves:** mudar de assunto, oferecer um drink, citar um amigo poderoso, ganhar uma aposta boba para mostrar quem manda. **Movimentos duros:** chamar os seguranças, sumir com uma testemunha, mandar a imprensa atrás da galera, marcar dois segmentos na Paciência da Mesa.
+- Espectros: Confissão 3
+- Trava: Fica em 2 até a galera mostrar que sabe da falência (extratos) e da dívida (áudios).
+- Quando completa: Conta tudo e aceita tentar a aposta paradoxal.
+
+**Dênis Bacarat**
+
+- Espectros: Admitir o pacto 4
+- Trava: Fica em 3 sem os áudios de Fábio ou o caderno do agenciador.
+- Quando completa: Admite o pacto e revela o cliente. Se humilhado diante de Plaut, pode mudar de lado.
+
+**Augusto Plaut**
+
+- Espectros: Recuar 5
+- Trava: Fica em 4 sem o processo da Cornucópia Bet ligado às apostas.
+- Quando completa: Desiste da compra para salvar a bet e o nome na Mesa.
+
+**Silvano Arcádio**
+
+- Espectros: Confiança 3
+- Trava: Fica em 1 enquanto alguém o tratar como suspeito.
+- Quando completa: Vira aliado e ajuda na festa.
+
+**Movimentos de todos eles**
+
+- Duros: chamar os seguranças; sumir com uma testemunha; mandar a imprensa atrás da galera; marcar dois segmentos na Paciência da Mesa.
+- Suaves: mudar de assunto; oferecer um drink; citar um amigo poderoso; ganhar uma aposta boba para mostrar quem manda.
 
 ## Perigos de combate
 
@@ -868,17 +890,18 @@ illustration for a tabletop RPG book, noir, suspense, a frenzied nightclub crowd
 
 *A Casa Sempre Ganha* roda de forma independente. Se a mesa já jogou outros casos da série, use as ligações abaixo para costurar uma campanha em torno da Mesa Alta.
 
-- **Asas de Cera:** Augusto Plaut e Ray Sólari se conhecem da Mesa. Se a galera derrubou Sólari, Plaut sabe quem ela é e marca dois segmentos na Paciência da Mesa logo no começo. Uma das apostas antigas de Victor, encomendada por Sólari, pode aparecer no caderno do agenciador.
+- **Asas de Cera:** Augusto Plaut e Ray Sólaris se conhecem da Mesa. Se a galera derrubou Sólaris, Plaut sabe quem ela é e marca dois segmentos na Paciência da Mesa logo no começo. Uma das apostas antigas de Victor, encomendada por Sólaris, pode aparecer no caderno do agenciador.
 - **Reflexos no Espelho:** a festa do Tirso é o tipo de evento que vive de imagem e de lives. Um NPC daquele caso pode estar entre os convidados, ou ter sido cliente de Dênis.
-- **O Som da Chuva:** Odin, membro da Mesa, não aparece, mas Plaut cita "o velho de um olho só" como quem aprovou a compra do Pactolo. A chuva que não para em *A Casa Sempre Ganha* pode ser um eco do dilúvio.
+- **O Som da Chuva:** Odin, membro da Mesa, não aparece, mas Plaut cita "o velho de um olho só" como quem aprovou a compra do Pactolo. Se a chuva não parou no fim de *O Som da Chuva*, a chuva deste caso é a mesma, e ninguém mais estranha. Se parou, é só a temporada de chuvas de volta.
+- **O rastro de Laufer:** quem levou Victor ao Tirso na noite do pacto foi Lucas Laufer, o socialite do *Asas de Cera*. O áudio de Fábio que cita "o Laufer" paga essa pista em *Último Lugar à Mesa*.
 - **Dênis como fio da campanha:** descartado pela Mesa, Dênis guarda a lista de encomendas de dois anos. É um mapa de quem pediu o quê, e uma moeda valiosa para a galera em casos futuros.
 - **Próximos casos:** cada encomenda da lista de Dênis pode virar a semente de um caso novo sobre outro membro da Mesa.
 
-### Créditos
+## Créditos
 
 Texto e criação: Pedro Tostes. City of Mist é uma marca da Son of Oak Game Studio. Este é um material independente, sem afiliação com a Son of Oak.
 
-### Texto da contracapa
+## Contracapa
 
 Acréscimos. Sessenta mil pessoas de pé. O artilheiro arma o chute que salvaria o clube, e cai. Ninguém tocou nele. O coração estava perfeito.
 

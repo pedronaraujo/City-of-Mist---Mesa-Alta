@@ -10,7 +10,7 @@ Várias aventuras ao redor da lore da **Mesa Alta**, o clube secreto de deuses q
 
 Um bilionário cai em chamas diante de cem testemunhas que não lembram de nada. Uma detetive teimosa vê no caso a ponta de uma rede que manda na Cidade. E, no alto da torre mais brilhante, um sol que não aceita ser ofuscado.
 
-- Guia do MC em journal (11 páginas), 14 cenas de ambientação e 4 battlemaps com paredes, portas, vidros e luzes.
+- Guia do MC em journal (13 páginas, com o iceberg do caso), 14 cenas de ambientação e 4 battlemaps com paredes, portas, vidros e luzes.
 - 9 Perigos com espectros e movimentos, 10 NPCs e tokens já posicionados (adversários ocultos).
 
 ### Reflexos no Espelho

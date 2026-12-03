@@ -18,8 +18,6 @@ Nov 19, 2026 · @Kachium
 | 2 — O Olho do Sol | 3 | Dédalo, a caixa-preta, a Heliópolis; Ray Sólaris é o Rá | **Virada:** a Detetive Enkidu é incriminada e afastada |
 | 3 — A Barca da Noite | 4 e confronto | Alianças perigosas (Cobra-Noite, Set, Loki, Ísis) e as três frentes contra o Rá | A Mesa Alta julga se o Rá ainda merece o lugar |
 
-Detalhes que inventei para completar a sua ideia estão marcados com **\[revisar\]** quando mudam o rumo do caso.
-
 **Aviso de conteúdo:** morte de um personagem, queimaduras descritas, queda de grande altura, luto de um pai, corrupção policial, incriminação e prisão injusta, crime organizado. Combine com a mesa antes da Sessão 1 o que deve ficar “fora de cena”.
 
 **Como ler este caso:** os blocos **Leia em voz alta** são narração para os jogadores. As linhas em **Falas** são frases prontas para usar quando um NPC abrir a boca. Todo o resto é só para você.
@@ -50,7 +48,7 @@ Na manhã seguinte, todos os convidados lembravam da festa. Ninguém lembrava do
 
 **Dimitri Daidalos (Dédalo).** Pai de Ian, engenheiro e arquiteto. Construiu o traje de voo ÍCARO-1 e repetiu o mesmo aviso: “nem baixo demais, nem alto demais”. Foi ele quem, anos atrás, projetou as Galerias Creta, um shopping-labirinto hoje abandonado. É lá que se esconde.
 
-**Ray Sólaris (Rá).** CEO da Heliópolis Energia, dona de quase toda a eletricidade da Cidade. Membro antigo da Mesa Alta. Aceitou ir à gala de Ian só para dar uma lição pública. Sua fraqueza: ao cair da noite, ele enfraquece e precisa “descer” até a usina subterrânea da Heliópolis, o Duat, para renascer de manhã.
+**Ray Sólaris (Rá).** CEO da Heliópolis Energia, dona de quase toda a eletricidade da Cidade. Membro antigo da Mesa Alta. Aceitou ir à gala de Ian só para dar uma lição pública. Sua fraqueza: a partir das 23h50, ele enfraquece e precisa “descer” até a usina subterrânea da Heliópolis, o Duat, para renascer de manhã.
 
 **A Cobra-Noite (Apep).** Facção do crime que domina a noite: boates, geradores, gasolina, mercado negro de energia nos apagões. Há décadas trava uma guerra silenciosa com a Heliópolis. Na noite da gala, um olheiro dela fotografou o feixe do outro lado da avenida.
 
@@ -62,6 +60,12 @@ Na manhã seguinte, todos os convidados lembravam da festa. Ninguém lembrava do
 4. **23h47:** Ian veste as asas, salta e dá a volta na torre sob aplausos. Sobe até o Sky Deck. Ray ergue a mão e o feixe queima as asas. Ian cai na Avenida Zênite.
 5. **23h50 – 2h:** Leona Sekh, chefe de segurança de Ray, recolhe as câmeras do hotel. O Capitão Teles chega rápido demais e declara acidente com álcool. Dimitri, que assistia lá de baixo, recolhe a caixa-preta do traje nos destroços e foge.
 6. **Manhã seguinte:** a Detetive Enkidu recebe o caso com ordem de arquivá-lo em 48h. Ela suspeita que é a porta de entrada para os “donos da Cidade”. O caso começa.
+
+### O iceberg
+
+- **Superfície (Sessão 1):** um playboy bêbado caiu da própria festa. As Dicas mostram que o calor veio de fora e de cima, que a cena foi limpa e que Ian queria um lugar num clube acima da Cidade.
+- **Meio (Sessão 2):** Ray Sólaris é o Rá e disparou o feixe. Ele enfraquece toda noite no Duat, e a Heliópolis comprou a polícia.
+- **Fundo (Sessão 3):** a Mesa Alta protege quem é forte e descarta quem vira problema. Para derrubar o Rá, a galera precisa mostrá-lo fraco aos olhos dos próprios deuses.
 
 **O que as Brumas mostram:** um playboy bêbado com uma fantasia de asas caiu da sacada. O flash foi “fogos de artifício”. As queimaduras seriam “de uma pane elétrica no traje”.
 
@@ -114,7 +118,7 @@ noir comic book illustration, bold ink lines, cel shading, magenta and teal neon
 
 ### Ray Sólaris — Rá (o antagonista)
 
-CEO da Heliópolis Energia. Terno branco, sempre iluminado, nunca suado. **Quer:** que ninguém brilhe além do que ele permite. **Fraqueza:** à meia-noite fica cansado, frio e irritável; precisa descer ao Duat até o amanhecer. **Como interpretar:** gentil e paternal, como quem fala com crianças. Nunca ameaça: apenas “constata”.
+CEO da Heliópolis Energia. Terno branco, sempre iluminado, nunca suado. **Quer:** que ninguém brilhe além do que ele permite. **Fraqueza:** a partir das 23h50 fica cansado, frio e irritável; precisa descer ao Duat até o amanhecer. **Como interpretar:** gentil e paternal, como quem fala com crianças. Nunca ameaça: apenas “constata”.
 
 **Falas de Ray:**
 
@@ -184,15 +188,15 @@ noir comic book illustration, bold ink lines, cel shading, magenta and teal neon
 Cada um aparece na Sessão 2 ou 3 oferecendo ajuda contra o Rá. A galera escolhe um, nenhum ou vários (ver Sessão 3).
 
 - **Seth Desmond — Set:** vice-presidente da Heliópolis, irmão de conselho e rival. Quer o trono do Rá e será tão ruim quanto ele.
-- **Lucas Lokken — Loki:** socialite convidado da Mesa Alta por outro panteão. Filmou a queda com o celular. Ajuda por diversão e cobra um favor sem nome.
+- **Lucas Laufer — Loki:** socialite convidado da Mesa Alta por outro panteão. Filmou a queda com o celular. Ajuda por diversão e cobra um favor sem nome.
 - **Isadora Iset — Ísis:** curadora do Museu de Antiguidades e antiga consorte do Rá. Conhece o Nome Secreto dele. Oferece-o em troca de que a galera o use do jeito dela.
 
 **Falas dos traidores:**
 
 - **Seth:** “Meu irmão brilha há tempo demais. Até o deserto precisa de uma sombra de vez em quando.”
 - **Seth:** “Eu não quero que vocês confiem em mim. Quero que vocês precisem de mim. É mais honesto.”
-- **Lokken:** “Eu filmei tudo, claro! Que tipo de convidado não filma um homem pegando fogo?”
-- **Lokken:** “O preço? Um favor. Pequenininho. Eu escolho quando. Vocês vão adorar.”
+- **Laufer:** “Eu filmei tudo, claro! Que tipo de convidado não filma um homem pegando fogo?”
+- **Laufer:** “O preço? Um favor. Pequenininho. Eu escolho quando. Vocês vão adorar.”
 - **Isadora:** “Todo deus tem um nome que não diz nem para si mesmo. Eu sei o dele porque já dormi ao lado dele.”
 - **Isadora:** “Um nome é uma chave. Eu empresto a chave. A porta continua minha.”
 
@@ -202,7 +206,7 @@ Cada um aparece na Sessão 2 ou 3 oferecendo ajuda contra o Rá. A galera escolh
 noir comic book illustration, bold ink lines, cel shading, magenta and teal neon, portrait of a lean sharp-featured executive in a dark red suit, slicked-back black hair, long narrow face, desert-sand colored eyes, swirling dust and storm clouds behind him in a boardroom window, thin ambitious smile, waist-up portrait --ar 2:3 --style raw
 ```
 
-> **Arte — Lucas Lokken**
+> **Arte — Lucas Laufer**
 
 ```text
 noir comic book illustration, bold ink lines, cel shading, magenta and teal neon, portrait of a playful charming socialite in an unbuttoned green velvet tuxedo, messy red hair, mischievous smirk, holding up a smartphone recording, champagne glass in the other hand, a shadow on the wall behind him with long horned silhouette, party lights, waist-up portrait --ar 2:3 --style raw
@@ -217,16 +221,16 @@ noir comic book illustration, bold ink lines, cel shading, magenta and teal neon
 ### Figurantes
 
 - **Dra. Luísa Prado:** legista honesta e assustada. Viu as queimaduras e a cera.
-- **Nico, o olheiro:** garoto da Cobra-Noite que tirou a foto do feixe. Sabe demais e foge de todos.
+- **Tito, o olheiro:** garoto da Cobra-Noite que tirou a foto do feixe. Sabe demais e foge de todos.
 - **Valentina Rocha:** sócia e diretora financeira da Asas Ltda. Sabe dos e-mails para a Heliópolis e teme pela empresa.
 
 **Falas dos figurantes:**
 
 - **Dra. Luísa:** “Eu já vi gente queimada. Isso aqui não é queimadura de fio. É de forno. De dentro pra fora e de cima pra baixo.”
-- **Nico:** “Eu só tava lá pra vigiar a rua, juro. Aí o céu acendeu e eu apertei o botão.”
+- **Tito:** “Eu só tava lá pra vigiar a rua, juro. Aí o céu acendeu e eu apertei o botão.”
 - **Valentina:** “O Ian bebia água com gás antes de voar. Sempre. Ele era supersticioso com isso.”
 
-## Camada 0 — Ganchos
+## Ganchos para os PJs
 
 Cada personagem chega por um motivo próprio e todos convergem na Avenida Zênite, na manhã seguinte à queda, onde a fita amarela ainda cerca a calçada rachada.
 
@@ -247,7 +251,7 @@ Cada personagem chega por um motivo próprio e todos convergem na Avenida Zênit
 ### Ganchos genéricos (para outra galera)
 
 - **Mythos voltado à luz, ao fogo ou ao céu:** sente o feixe de luz como uma ferida no céu da Cidade.
-- **Investigador ou policial:** recebe um envelope anônimo com a foto borrada do feixe (enviado por Nico, o olheiro).
+- **Investigador ou policial:** recebe um envelope anônimo com a foto borrada do feixe (enviado por Tito, o olheiro).
 - **Jornalista ou influenciador:** cobria a gala e percebe que o próprio vídeo sumiu do celular.
 - **Criminoso ou da rua:** a Cobra-Noite contrata o personagem para “achar o velho Dédalo antes da Heliópolis”.
 - **Rico ou da alta sociedade:** foi convidado da gala e não consegue lembrar dos últimos dez minutos da noite.
@@ -267,7 +271,7 @@ A galera prova que Ian foi queimado no ar, que a cena foi limpa e que ele queria
 
 > **Resumo:** três locais abertos e protegidos só pela burocracia. As Dicas mostram que o calor veio de fora e de cima, que alguém sumiu com as provas e que falta uma peça do traje.
 
-#### 1. Avenida Zênite — a cena do crime
+#### 1.1 Avenida Zênite — a cena do crime
 
 **Clima:** manhã cinzenta, vapor subindo do asfalto, curiosos filmando. **Obstáculo:** Tiras do Capitão Teles liberando a rua às pressas; dois “peritos” sem crachá recolhendo destroços.
 
@@ -279,17 +283,17 @@ A galera prova que Ian foi queimado no ar, que a cena foi limpa e que ele queria
 - **Perito sem crachá:** “Propriedade privada da vítima. Está sendo devolvida à família.” (Ele não sabe dizer qual família.)
 - **Morador de rua:** “Um velho veio correndo, chorando feito criança. Pegou uma caixinha preta do moleque e se enfiou no metrô velho. Ninguém mais viu.”
 
-**Dicas:**
-
-- A armacão das asas está derretida só na face de cima. O calor não veio do traje.
-- O encaixe da caixa-preta nas costas do traje foi arrancado à mão, não pelo impacto.
-- Gotas de cera dourada e penas queimadas, coisa que nenhum traje de fibra deveria ter (sinal de Mythos).
-- Um morador de rua viu “um velho chorando” pegar uma caixa preta e correr para o metrô antigo.
-- Os “peritos” sem crachá usam um broche discreto de escaravelho dourado: a segurança da Heliópolis.
+> **Post-it — Dicas**
+>
+> - A armação das asas está derretida só na face de cima. O calor não veio do traje.
+> - O encaixe da caixa-preta nas costas do traje foi arrancado à mão, não pelo impacto.
+> - Gotas de cera dourada e penas queimadas, coisa que nenhum traje de fibra deveria ter (sinal de Mythos).
+> - Um morador de rua viu “um velho chorando” pegar uma caixa preta e correr para o metrô antigo.
+> - Os “peritos” sem crachá usam um broche discreto de escaravelho dourado: a segurança da Heliópolis.
 
 **Saídas:** Necrotério, Hotel Zênite, Asas Ltda.
 
-#### 2. Necrotério — a legista
+#### 1.2 Necrotério — a legista
 
 **Clima:** fluorescentes zumbindo, cheiro de ozônio que não sai do corpo. **Obstáculo:** a Dra. Luísa Prado recebeu ordem de assinar o laudo de Teles e está com medo.
 
@@ -301,12 +305,12 @@ A galera prova que Ian foi queimado no ar, que a cena foi limpa e que ele queria
 - **Dra. Luísa:** “Olhem o relógio. Vinte e três e quarenta e sete. O boletim diz que ele caiu meia-noite e dez. Alguém quis ganhar vinte minutos.”
 - **Dra. Luísa (com medo):** “Se vocês usarem meu nome, eu nego. Tenho uma filha.”
 
-**Dicas:**
-
-- Zero álcool no sangue. O laudo oficial diz o contrário, e foi reescrito por ordem de Teles.
-- Queimaduras nas costas no formato exato de um par de asas, como se elas fizessem parte do corpo.
-- O vidro do relógio de Ian fundiu: só temperaturas de fornalha fazem isso.
-- O relógio parou às 23h47, minutos antes do “horário da queda” do registro policial.
+> **Post-it — Dicas**
+>
+> - Zero álcool no sangue. O laudo oficial diz o contrário, e foi reescrito por ordem de Teles.
+> - Queimaduras nas costas no formato exato de um par de asas, como se elas fizessem parte do corpo.
+> - O vidro do relógio de Ian fundiu: só temperaturas de fornalha fazem isso.
+> - O relógio parou às 23h47, minutos antes do “horário da queda” do registro policial.
 
 **Saídas:** Delegacia (Teles), Hotel Zênite.
 
@@ -316,7 +320,7 @@ A galera prova que Ian foi queimado no ar, que a cena foi limpa e que ele queria
 noir comic book illustration, bold ink lines, cel shading, magenta and teal neon, cold city morgue at night, a nervous female medical examiner in a lab coat pulling back a sheet from a body, wing-shaped burn marks visible on the shoulders, a melted wristwatch in an evidence tray, flickering fluorescent lights, steel drawers, green-teal shadows --ar 16:9 --style raw
 ```
 
-#### 3. Hotel Zênite — o terraço e o Sky Deck
+#### 1.3 Hotel Zênite — o terraço e o Sky Deck
 
 **Clima:** brilho de champanhe derramado, decoração da gala meio desmontada, vento forte a 52 andares. **Obstáculo:** o gerente e a Segurança de Elite da Heliópolis bloqueiam o Sky Deck, que “está alugado até o fim do mês”.
 
@@ -326,15 +330,15 @@ noir comic book illustration, bold ink lines, cel shading, magenta and teal neon
 
 - **Gerente do hotel:** “O Sky Deck está alugado até o fim do mês. Por quem? Por alguém que pagou para que eu não respondesse isso.”
 - **Garçom:** “O homem de branco só levantou a mão. Assim. E virou dia. Depois… depois eu não lembro. Eu juro que não lembro.”
-- **Lucas Lokken:** “Detetives! Que delícia. Vocês vieram pela festa ou pelo churrasco? Brincadeira. Ou não.”
+- **Lucas Laufer:** “Detetives! Que delícia. Vocês vieram pela festa ou pelo churrasco? Brincadeira. Ou não.”
 
-**Dicas:**
-
-- As câmeras foram removidas com cortes limpos de profissional, não quebradas.
-- A lista de convidados tem Ray Sólaris, e o Sky Deck foi reservado pela Heliópolis só para aquela noite.
-- No guarda-corpo do Sky Deck, o metal tem uma mancha espelhada, como se tivesse derretido e esfriado.
-- Um garçom lembra que “o homem de branco ergueu a mão e virou dia por um segundo”. Depois disso, ele não lembra de mais nada (Brumas).
-- Lucas Lokken (Loki) está hospedado no hotel e puxa conversa com a galera, sorrindo demais. Ele não entrega o vídeo ainda.
+> **Post-it — Dicas**
+>
+> - As câmeras foram removidas com cortes limpos de profissional, não quebradas.
+> - A lista de convidados tem Ray Sólaris, e o Sky Deck foi reservado pela Heliópolis só para aquela noite.
+> - No guarda-corpo do Sky Deck, o metal tem uma mancha espelhada, como se tivesse derretido e esfriado.
+> - Um garçom lembra que “o homem de branco ergueu a mão e virou dia por um segundo”. Depois disso, ele não lembra de mais nada (Brumas).
+> - Lucas Laufer (Loki) está hospedado no hotel e puxa conversa com a galera, sorrindo demais. Ele não entrega o vídeo ainda.
 
 **Saídas:** Cobertura de Ian, Clube Meia-Noite (o garçom viu um rapaz fotografando do prédio em frente).
 
@@ -354,7 +358,7 @@ top-down orthographic battlemap, camera directly overhead at 90 degrees, flat 2D
 
 > **Resumo:** a galera entra na vida de Ian. Descobre o clube, o desafio do Rá, a foto da Cobra-Noite e o esconderijo de Dédalo. Quem protege estas Dicas já é perigoso.
 
-#### 4. Asas Ltda. — o hangar
+#### 1.4 Asas Ltda. — o hangar
 
 **Clima:** hangar enorme e silencioso, protótipos de asas pendurados como esqueletos. **Obstáculo:** Valentina Rocha está apavorada. Se a galera demorar, os Escaravelhos invadem à noite procurando a caixa-preta.
 
@@ -366,12 +370,12 @@ top-down orthographic battlemap, camera directly overhead at 90 degrees, flat 2D
 - **Valentina:** “O Dimitri? Sumiu. Quando o Dimitri sofre, ele some dentro das coisas que construiu. Ele fez aquele shopping, as Galerias Creta. Ninguém acha a saída de lá.”
 - **Valentina:** “A telemetria não vai pra nuvem. O Ian não confiava em nuvem. Tudo fica na caixa-preta, e só nela.”
 
-**Dicas:**
-
-- E-mails de Ian para a Heliópolis, cada vez mais insistentes. A única resposta de Ray: “Voe até mim e conversamos”.
-- Vídeos de teste: Dimitri grita “nem tão alto!” toda vez que Ian sobe demais.
-- Dimitri não aparece há dois dias. Valentina lembra que ele projetou as Galerias Creta e “sempre se esconde em labirintos quando sofre”.
-- Os dados de telemetria vão direto para a caixa-preta, não para a nuvem: ela é a única cópia.
+> **Post-it — Dicas**
+>
+> - E-mails de Ian para a Heliópolis, cada vez mais insistentes. A única resposta de Ray: “Voe até mim e conversamos”.
+> - Vídeos de teste: Dimitri grita “nem tão alto!” toda vez que Ian sobe demais.
+> - Dimitri não aparece há dois dias. Valentina lembra que ele projetou as Galerias Creta e “sempre se esconde em labirintos quando sofre”.
+> - Os dados de telemetria vão direto para a caixa-preta, não para a nuvem: ela é a única cópia.
 
 **Saídas:** Galerias Creta, Cobertura de Ian.
 
@@ -381,7 +385,7 @@ top-down orthographic battlemap, camera directly overhead at 90 degrees, flat 2D
 noir comic book illustration, bold ink lines, cel shading, magenta and teal neon, vast dark aircraft hangar at night, prototype carbon-fiber flight wings hanging from the ceiling like skeletons, workbenches with blueprints of a human wingsuit, a large company logo of stylized wings on the wall, a single worried businesswoman standing in a pool of light, rain on the skylights --ar 16:9 --style raw
 ```
 
-#### 5. Cobertura de Ian
+#### 1.5 Cobertura de Ian
 
 **Clima:** apartamento todo de vidro, uma cápsula de bronzeamento no meio da sala, fotos de Ian sempre contra o sol. **Obstáculo:** já foi revirada. Alguém procurou algo e não achou.
 
@@ -393,12 +397,12 @@ noir comic book illustration, bold ink lines, cel shading, magenta and teal neon
 - “O homem do sol respondeu. Três palavras. Voe até mim. Eu vou.”
 - “Papai jura que o labirinto dele é o único lugar onde o sol não entra. Talvez seja por isso que eu nunca gostei de lá.”
 
-**Dicas:**
-
-- Diário de Ian: “A Mesa Alta. Eles se sentam acima da Cidade e decidem tudo. Eu também vou sentar”.
-- Um cartão dourado com um disco solar gravado e a frase “Voe até mim”.
-- Um mapa da Cidade com cinco topos de torre marcados. Ian escreveu em um deles: “Rá”.
-- No diário: “Papai diz que o labirinto dele é o único lugar onde o sol não entra”.
+> **Post-it — Dicas**
+>
+> - Diário de Ian: “A Mesa Alta. Eles se sentam acima da Cidade e decidem tudo. Eu também vou sentar”.
+> - Um cartão dourado com um disco solar gravado e a frase “Voe até mim”.
+> - Um mapa da Cidade com cinco topos de torre marcados. Ian escreveu em um deles: “Rá”.
+> - No diário: “Papai diz que o labirinto dele é o único lugar onde o sol não entra”.
 
 **Saídas:** Galerias Creta, Clube Meia-Noite.
 
@@ -408,7 +412,7 @@ noir comic book illustration, bold ink lines, cel shading, magenta and teal neon
 noir comic book illustration, bold ink lines, cel shading, magenta and teal neon, ransacked glass penthouse at night, a futuristic tanning capsule glowing in the middle of the living room, framed photos of a man posing against the sun, a city map pinned to the wall with five skyscraper rooftops circled in red, a golden card with a sun disk engraving lying on the floor, overturned furniture --ar 16:9 --style raw
 ```
 
-#### 6. Clube Meia-Noite — a Cobra-Noite
+#### 1.6 Clube Meia-Noite — a Cobra-Noite
 
 **Clima:** boate iluminada só por velas e geradores, música grave, nada da Heliópolis entra aqui. **Obstáculo:** os Brutamontes da Cobra-Noite. Ápia só recebe quem tem algo a oferecer.
 
@@ -418,15 +422,15 @@ noir comic book illustration, bold ink lines, cel shading, magenta and teal neon
 
 - **Ápia:** “Gente do dia na minha casa. Que curioso. Vocês vieram falar do passarinho, não é?”
 - **Ápia:** “O sol janta com outros reis, lá no alto. E reis, meus queridos, não aceitam convidados.”
-- **Nico:** “Ela manda eu mostrar, eu mostro. Olha aí. Tá vendo a mão dele? Tá vendo a luz saindo da mão?”
+- **Tito:** “Ela manda eu mostrar, eu mostro. Olha aí. Tá vendo a mão dele? Tá vendo a luz saindo da mão?”
 - **Ápia:** “O velho entrou no labirinto dele. Achem antes dos besouros dourados, e eu fico devendo um favor. Achem depois, e eu cobro um.”
 
-**Dicas:**
-
-- Nico, o olheiro, tem a foto do feixe: um raio dourado saindo da mão de um homem de branco no Sky Deck.
-- Ápia conta, de forma enigmática, que “o sol janta com outros reis lá em cima” e que eles “não aceitam convidados”.
-- Ápia sabe que um velho foi visto entrando nas Galerias Creta. Ela quer ele antes da Heliópolis.
-- Preço da foto: um favor contra a Heliópolis no futuro (gancho para a Sessão 3).
+> **Post-it — Dicas**
+>
+> - Tito, o olheiro, tem a foto do feixe: um raio dourado saindo da mão de um homem de branco no Sky Deck.
+> - Ápia conta, de forma enigmática, que “o sol janta com outros reis lá em cima” e que eles “não aceitam convidados”.
+> - Ápia sabe que um velho foi visto entrando nas Galerias Creta. Ela quer ele antes da Heliópolis.
+> - Preço da foto: um favor contra a Heliópolis no futuro (gancho para a Sessão 3).
 
 **Saídas:** Galerias Creta.
 
@@ -446,9 +450,9 @@ A galera encontra Dédalo, prova que Ray Sólaris é o Rá e descobre que ele en
 
 > **Resumo:** as Dicas aqui são guardadas por Perigos de verdade (Leona Sekh, os Escaravelhos, o próprio labirinto). Cada passo da galera chama a atenção da Heliópolis.
 
-#### 7. Galerias Creta — o labirinto de Dédalo
+#### 2.1 Galerias Creta — o labirinto de Dédalo
 
-**Clima:** shopping abandonado dos anos 80, vitrines vazias, escadas rolantes paradas, nenhum feixe de luz natural. Os corredores mudam de lugar quando ninguém está olhando. **Obstáculo:** o Mythos de Dédalo protege o lugar. Quem entra sem convite se perde (condição perdido-2). Se a galera demorou, os Escaravelhos chegam no meio da conversa.
+**Clima:** shopping abandonado dos anos 80, vitrines vazias, escadas rolantes paradas, nenhum feixe de luz natural. Os corredores mudam de lugar quando ninguém está olhando. **Obstáculo:** o Mythos de Dédalo protege o lugar. Quem entra sem convite se perde (status perdido-2). Se a galera demorou, os Escaravelhos chegam no meio da conversa.
 
 > **Leia em voz alta — A entrada:** As Galerias Creta morreram nos anos 90, mas ninguém teve coragem de demolir. As portas de vidro estão acorrentadas, exceto uma, entreaberta, com um carretel de linha vermelha amarrado na maçaneta. Lá dentro, vitrines vazias refletem vocês em ângulos errados. A escada rolante sobe para um andar que, vocês têm certeza, não existia há um segundo. Ao longe, ecoa o som de um martelo batendo em metal, sempre no mesmo ritmo, como um coração.
 
@@ -463,12 +467,12 @@ A galera encontra Dédalo, prova que Ray Sólaris é o Rá e descobre que ele en
 
 > **Regra — O labirinto:** atravessá-lo pede Investigar ou Correr o Risco. Com 7–9, a galera chega, mas recebe perdido-2 ou dá tempo para os Escaravelhos. Quem segue o fio deixado por Dédalo (um carretel de linha vermelha na entrada, a ser notado) passa sem rolar.
 
-**Dicas:**
-
-- A caixa-preta do ÍCARO-1: às 23h47, um pico de 3.000 °C vindo de fora do traje, na direção do Sky Deck.
-- Testemunho de Dimitri: Ian subiu até o Sky Deck; Ray ergueu a mão e “o sol desceu sobre o meu filho”.
-- Dimitri explica a Mesa Alta: deuses antigos que dividem a Cidade e não aceitam ninguém novo. Ian sabia.
-- Dimitri sabe que Ray some toda noite à meia-noite: “desce para debaixo da usina e só volta com o sol”.
+> **Post-it — Dicas**
+>
+> - A caixa-preta do ÍCARO-1: às 23h47, um pico de 3.000 °C vindo de fora do traje, na direção do Sky Deck.
+> - Testemunho de Dimitri: Ian subiu até o Sky Deck; Ray ergueu a mão e “o sol desceu sobre o meu filho”.
+> - Dimitri explica a Mesa Alta: deuses antigos que dividem a Cidade e não aceitam ninguém novo. Ian sabia.
+> - Dimitri sabe que Ray some toda noite às 23h50: “desce para debaixo da usina e só volta com o sol”.
 
 > **Dica do MC — Proteger Dédalo:** Dimitri só entrega a caixa-preta e aceita testemunhar se a galera prometer protegê-lo. Se ninguém prometer, ele entrega só a caixa e some de novo no labirinto. Se a galera deixar Escaravelhos vivos para trás, ele pode ser capturado (movimento forte guardado para a Sessão 3).
 
@@ -484,7 +488,7 @@ noir comic book illustration, bold ink lines, cel shading, magenta and teal neon
 top-down orthographic battlemap, camera directly overhead at 90 degrees, flat 2D floor plan, hidden workshop inside an abandoned shopping mall seen from above, a former department store floor full of shelving arranged as a maze, a central workbench with blueprints and tools, a cot and a camping stove, wing prototypes lying on the floor, three narrow corridor exits, broken glass storefront walls, noir comic book illustration, bold ink lines, cel shading, magenta and teal neon --ar 16:9 --style raw --no perspective, isometric, 3d, front view, side view, elevation
 ```
 
-#### 8. Torre da Heliópolis Energia
+#### 2.2 Torre da Heliópolis Energia
 
 **Clima:** sede de vidro dourado que nunca apaga, lobby quente como meio-dia mesmo à noite, imagens de sol em toda parede. **Obstáculo:** Sistema de Segurança, Escaravelhos e, no andar da segurança, a própria Leona Sekh. Entrar exige Agir na Encolha, um disfarce ou um convite de Seth Desmond.
 
@@ -496,12 +500,12 @@ top-down orthographic battlemap, camera directly overhead at 90 degrees, flat 2D
 - **Escaravelho (segurança):** “Este andar é restrito. Vou ter que pedir para vocês me acompanharem. Agora.”
 - **Seth Desmond:** “Relaxem, eles trabalham para mim também. Às vezes. Venham, vamos conversar onde meu irmão não escuta. Ele escuta quase tudo, mas não tudo.”
 
-**Dicas:**
-
-- Registros de Leona: “limpeza Zênite — câmeras, laudo, imprensa”, com valores pagos a Teles.
-- A agenda de Ray: todas as noites, “23h50 — Descida”, com destino ao subsolo da usina central, o Duat.
-- Relatórios internos da guerra com a Cobra-Noite: ataques a subestações, sempre à noite.
-- Seth Desmond (Set) intercepta a galera e propõe uma aliança: “vocês querem o sol fora do céu, eu também”.
+> **Post-it — Dicas**
+>
+> - Registros de Leona: “limpeza Zênite — câmeras, laudo, imprensa”, com valores pagos a Teles.
+> - A agenda de Ray: todas as noites, “23h50 — Descida”, com destino ao subsolo da usina central, o Duat.
+> - Relatórios internos da guerra com a Cobra-Noite: ataques a subestações, sempre à noite.
+> - Seth Desmond (Set) intercepta a galera e propõe uma aliança: “vocês querem o sol fora do céu, eu também”.
 
 > **Arte — Torre da Heliópolis (ambientação)**
 
@@ -509,7 +513,7 @@ top-down orthographic battlemap, camera directly overhead at 90 degrees, flat 2D
 noir comic book illustration, bold ink lines, cel shading, magenta and teal neon with dominant gold light, colossal golden glass corporate tower glowing like a sun in the middle of a dark rainy city, a giant sun-disk logo at its crown, beams of light shooting up into the clouds, the surrounding streets in deep shadow, low-angle dramatic shot --ar 2:3 --style raw
 ```
 
-#### 9. Delegacia — Teles e o arquivo
+#### 2.3 Delegacia — Teles e o arquivo
 
 **Clima:** delegacia lotada, café velho, todo mundo de olho no relógio das 48 horas. **Obstáculo:** Teles e os Tiras dele.
 
@@ -521,13 +525,13 @@ noir comic book illustration, bold ink lines, cel shading, magenta and teal neon
 - **Teles (pressionado):** “Cinco casos? Coincidência! Gente rica cai de lugar alto, é estatística!”
 - **Teles (quebrando):** “A Heliópolis paga a reforma desta delegacia. Paga meu bônus. Paga o silêncio de metade do prédio. Vocês acham mesmo que eu sou o problema?”
 
-**Dicas:**
+> **Post-it — Dicas**
+>
+> - Pressionado (Convencer ou Virar o Jogo), Teles confessa que recebe da Heliópolis, mas jura que “só arquiva”.
+> - No arquivo, outros cinco casos de “acidentes” de gente que desafiou a Heliópolis, todos fechados por ele.
+> - A mesa de Enkidu está sendo vigiada por alguém de fora: um homem com broche de escaravelho.
 
-- Pressionado (Convencer ou Virar o Jogo), Teles confessa que recebe da Heliópolis, mas jura que “só arquiva”.
-- No arquivo, outros cinco casos de “acidentes” de gente que desafiou a Heliópolis, todos fechados por ele.
-- A mesa de Enkidu está sendo vigiada por alguém de fora: um homem com broche de escaravelho.
-
-### A virada — Enkidu vira alvo
+#### 2.4 A virada — Enkidu vira alvo
 
 No fim da Sessão 2, assim que a galera tiver a caixa-preta ou o testemunho de Dimitri, Leona Sekh reage. Ela planta dinheiro da Cobra-Noite no armário de Enkidu e vaza uma foto montada dela com Ápia Nox. Teles a suspende e emite um mandado de prisão. Nesta noite, o apartamento de Enkidu pega fogo “por curto-circuito”.
 
@@ -558,7 +562,7 @@ Sem polícia e caçada pela Heliópolis, a galera precisa de aliados perigosos. 
 
 > **Resumo:** a verdade final não é um nome, é uma regra: a Mesa Alta protege quem é forte e descarta quem vira problema. Para abalar o Rá, a galera precisa mostrá-lo fraco aos olhos dos próprios deuses.
 
-**Dicas da Camada 4** (vindas de Ápia, Isadora, Seth, Lokken ou do emissário):
+**Dicas da Camada 4** (vindas de Ápia, Isadora, Seth, Laufer ou do emissário):
 
 - Toda noite, às 23h50, Ray desce num vagão de metrô privativo, a Barca, até o Duat, sob a usina central. Ali, até o amanhecer, ele é quase mortal.
 - A Mesa Alta mandou um observador: Hugo Corvino, um homem de um olho só que aparece onde a galera vai. Ele só observa e anota (gancho de Odin para a série).
@@ -584,17 +588,17 @@ noir comic book illustration, bold ink lines, cel shading, magenta and teal neon
 
 | Frente | Passos possíveis | Preço |
 | --- | --- | --- |
-| **Escândalo** (prova mundana) | Garantir o testemunho de Dimitri ou de Teles; conseguir o vídeo de Lokken; publicar a foto e a telemetria (jornalista, Ministério Público, redes) | A Heliópolis processa e caça quem vazou; as Brumas tentam apagar o escândalo em dias |
+| **Escândalo** (prova mundana) | Garantir o testemunho de Dimitri ou de Teles; conseguir o vídeo de Laufer; publicar a foto e a telemetria (jornalista, Ministério Público, redes) | A Heliópolis processa e caça quem vazou; as Brumas tentam apagar o escândalo em dias |
 | **A Noite** (Cobra-Noite) | Fechar acordo com Ápia; sabotar a Barca; ferir o Rá no Duat antes do amanhecer | A Cobra-Noite domina a noite: apagões, extorsão, um favor devido a Ápia |
-| **Traição** (Mesa Alta) | Aceitar a ajuda de Seth, Lokken ou Isadora; usar o que eles oferecem; fazer o Rá perder a compostura diante de um membro | Quem ajudou cobra: Seth vira o novo sol, Lokken pede um favor sem nome, Isadora passa a controlar o Rá |
+| **Traição** (Mesa Alta) | Aceitar a ajuda de Seth, Laufer ou Isadora; usar o que eles oferecem; fazer o Rá perder a compostura diante de um membro | Quem ajudou cobra: Seth vira o novo sol, Laufer pede um favor sem nome, Isadora passa a controlar o Rá |
 
 **Os três traidores e o que oferecem:**
 
 - **Seth Desmond (Set):** crachás, plantas e acesso à Barca e à Assembleia. Quer o cargo de Ray. Vai trair a galera logo depois.
-- **Lucas Lokken (Loki):** o vídeo da queda e um jeito de exibi-lo no telão da Assembleia. Quer ver o circo pegar fogo.
+- **Lucas Laufer (Loki):** o vídeo da queda e um jeito de exibi-lo no telão da Assembleia. Quer ver o circo pegar fogo.
 - **Isadora Iset (Ísis):** o Nome Secreto do Rá, num papiro do Museu. Exige que a galera o pronuncie diante da Mesa Alta e que ela fique com a guarda do papiro depois.
 
-#### 10. Museu de Antiguidades — Isadora
+#### 3.1 Museu de Antiguidades — Isadora
 
 **Clima:** salões egípcios fechados ao público, só luz de lanterna. **Obstáculo:** Isadora testa a galera com enigmas e só entrega o papiro a quem entender o preço.
 
@@ -612,7 +616,7 @@ noir comic book illustration, bold ink lines, cel shading, magenta and teal neon
 noir comic book illustration, bold ink lines, cel shading, magenta and teal neon, closed Egyptian hall of a city museum at night, sarcophagi and statues of falcon-headed gods in shadow, a glass case holding an ancient papyrus glowing faintly gold, a regal woman with a winged gold collar standing beside it holding a flashlight, moonlight through high windows --ar 16:9 --style raw
 ```
 
-#### 11. O Duat — sob a usina central
+#### 3.2 O Duat — sob a usina central
 
 **Clima:** subsolo imenso de turbinas e canais de água escura, só a luz fraca e avermelhada do Rá cansado. Doze portões, um por hora da noite. **Obstáculo:** Leona Sekh e os Escaravelhos guardam a Barca. A Cobra-Noite chega pelos canais, se a galera tiver feito acordo.
 
@@ -638,11 +642,11 @@ noir comic book illustration, bold ink lines, cel shading, magenta and teal neon
 top-down orthographic battlemap, camera directly overhead at 90 degrees, flat 2D floor plan, underground power plant platform seen from above, a private subway car on rails along one side, a wide concrete platform with control consoles, large circular turbine housings seen from above, narrow catwalks over black water canals, a massive gate at each end of the tracks, pipes and cable trays along the walls, noir comic book illustration, bold ink lines, cel shading, magenta and teal neon --ar 16:9 --style raw --no perspective, isometric, 3d, front view, side view, elevation
 ```
 
-#### 12. Assembleia da Alvorada — o confronto final
+#### 3.3 Assembleia da Alvorada — o confronto final
 
 **Clima:** Sky Deck da Torre Heliópolis ao nascer do sol, champanhe, câmeras, acionistas. Entre eles, figuras que não parecem humanas por muito tempo. Hugo Corvino observa da beirada. **Obstáculo:** Ray Sólaris, de volta ao auge com o sol, e Leona Sekh, se ainda estiver de pé.
 
-> **Leia em voz alta:** O sol nasce atrás da Torre Heliópolis, e por um momento é impossível saber onde termina o céu e começa o prédio. No Sky Deck, acionistas brindam, câmeras piscam e um quarteto toca algo triunfal. Ray Sólaris sobe ao púlpito, de terno branco impecável, e a luz da manhã se curva em volta dele como um halo. Entre os convidados, há rostos que vocês não conseguem encarar por muito tempo: um homem de barba ruiva com cheiro de tempestade, uma mulher de olhos de coruja, um velho de tapa-olho na beirada, com o caderninho aberto. Todos estão esperando para ver quem vai cair hoje.
+> **Leia em voz alta:** O sol nasce atrás da Torre Heliópolis, e por um momento é impossível saber onde termina o céu e começa o prédio. No Sky Deck, acionistas brindam, câmeras piscam e um quarteto toca algo triunfal. Ray Sólaris sobe ao púlpito, de terno branco impecável, e a luz da manhã se curva em volta dele como um halo. Entre os convidados, há rostos que vocês não conseguem encarar por muito tempo: uma senhora de toga com o ar estalando em volta dela, um senhor de óculos escuros que não olha para ninguém, um velho de tapa-olho na beirada, com o caderninho aberto. Todos estão esperando para ver quem vai cair hoje.
 
 **Falas:**
 
@@ -676,74 +680,58 @@ noir comic book illustration, bold ink lines, cel shading, magenta and teal neon
 
 ## Perigos
 
-Sete Perigos cobrem o caso. Para os mundanos, use os perfis genéricos do capítulo 3 do Guia da MC e anote a página ao lado de cada um **\[revisar\]**.
+Sete Perigos cobrem o caso. Para os mundanos, use os perfis genéricos do capítulo 3 do Guia do MC.
 
 ### Ray Sólaris — Rá, o Sol da Cidade
 
 Sessão 3 (Duat e Assembleia). De dia, é quase intocável. À noite, use os valores entre parênteses.
 
-| Espectro | Nível |
-| --- | --- |
-| FERIR OU INCAPACITAR | 6 (4 à noite) |
-| CONVENCER OU ENGANAR | 5 (3) |
-| HUMILHAR EM PÚBLICO (tira a compostura) | 3 |
-| EXPOR NO LOGOS (escândalo) | 4 |
-
-- **Movimento customizado — Ninguém olha para o sol:** quem encara Ray de frente sob a luz do dia recebe ofuscado-2 antes de agir.
-- **Movimentos fortes:** Feixe do Sol (queimado-4 em um alvo, ou queime um rótulo de equipamento: “ele derrete”); Eu sou o dia (remove até três níveis de condições dele ao amanhecer); Comprar a Cidade (a galera perde um aliado mundano, demitido, preso ou comprado).
-- **Movimentos fracos:** uma lâmpada acende sobre o personagem que tenta se esconder; Ray oferece, com gentileza, um emprego à galera; o calor da sala sobe até todos suarem.
+- Espectros: Ferir ou Incapacitar 6 (4 à noite) · Convencer ou Enganar 5 (3 à noite) · Humilhar em público 3 (tira a compostura) · Expor no Logos 4 (escândalo)
+- Customizado — Ninguém olha para o sol: quem encara Ray de frente sob a luz do dia recebe *ofuscado-2* antes de agir.
+- Duros: Feixe do Sol (*queimado-4* em um alvo, ou queime uma tag de equipamento: "ele derrete"); Eu sou o dia (remove até três níveis de status dele ao amanhecer); Comprar a Cidade (a galera perde um aliado mundano, demitido, preso ou comprado).
+- Suaves: uma lâmpada acende sobre o personagem que tenta se esconder; Ray oferece, com gentileza, um emprego à galera; o calor da sala sobe até todos suarem.
 
 ### Leona Sekh — Sekhmet, o Olho do Rá
 
 Sessões 2 e 3.
 
-| Espectro | Nível |
-| --- | --- |
-| FERIR OU INCAPACITAR | 4 |
-| CONVENCER (a trair o Rá) | 5 |
-| ENGANAR OU DESPISTAR | 3 |
-
-- **Movimento customizado — A leoa caça:** quando a galera foge dela, Leona sempre sabe para onde foram, a menos que tenham passado por água ou escuridão total.
-- **Movimentos fortes:** Garras de fogo (feridas-3 ou queimado-3); Sede de sangue (ataca dois personagens de uma vez); Incriminar (atribui procurado-3 a um personagem com provas forjadas).
-- **Movimentos fracos:** ruge e o ar treme; para tudo para cheirar o ar; deixa um sinal de que esteve ali (marcas de garra na porta).
+- Espectros: Ferir ou Incapacitar 4 · Convencer (a trair o Rá) 5 · Enganar ou Despistar 3
+- Customizado — A leoa caça: quando a galera foge dela, Leona sempre sabe para onde foram, a menos que tenham passado por água ou escuridão total.
+- Duros: Garras de fogo (*feridas-3* ou *queimado-3*); Sede de sangue (ataca dois personagens de uma vez); Incriminar (dá *procurado-3* a um personagem com provas forjadas).
+- Suaves: ruge e o ar treme; para tudo para cheirar o ar; deixa um sinal de que esteve ali (marcas de garra na porta).
 
 ### Escaravelhos — segurança da Heliópolis
 
-Perfil genérico: **Segurança de Elite** (Guia da MC, cap. 3). Coletivo, tamanho 2 a 3. Broche de escaravelho dourado, ternos claros. Movimento extra: Limpar a cena (some com uma prova antes de a galera alcançá-la).
+Perfil genérico: **Segurança de Elite** (Guia do MC, cap. 3). Coletivo, tamanho 2 a 3. Broche de escaravelho dourado, ternos claros.
+
+- Duro extra: Limpar a cena (some com uma prova antes de a galera alcançá-la).
 
 ### Tiras do Capitão Teles
 
-Perfil genérico: **Tiras / Seguranças** (Guia da MC, cap. 3). Teles em si usa o perfil **Detetive**, com CONVENCER 2: é fácil de pressionar. Movimento extra: Arquivar (fecha um local da investigação com uma ordem judicial).
+Perfil genérico: **Tiras / Seguranças** (Guia do MC, cap. 3). Teles em si usa o perfil **Detetive**, com Convencer 2: é fácil de pressionar.
+
+- Duro extra: Arquivar (fecha um local da investigação com uma ordem judicial).
 
 ### Ápia Nox e a Cobra-Noite
 
-Ápia raramente luta; seus Brutamontes lutam por ela.
+Ápia raramente luta; seus Brutamontes lutam por ela. Brutamontes da Cobra-Noite: perfil genérico **Brutamontes** (Guia do MC, cap. 3), coletivo 2.
 
-| Espectro | Nível |
-| --- | --- |
-| FERIR OU INCAPACITAR (Ápia) | 4 |
-| CONVENCER OU NEGOCIAR | 3 |
-| ENGANAR | 5 |
-
-- **Brutamontes da Cobra-Noite:** perfil genérico **Brutamontes** (Guia da MC, cap. 3), coletivo 2.
-- **Movimento customizado — Apagão:** Ápia apaga as luzes de um quarteirão inteiro. Todos ganham no-escuro-2, exceto a Cobra-Noite.
-- **Movimentos fortes:** Veneno lento (envenenado-3, que sobe um nível por cena sem tratamento); Cobrar a dívida (exige o favor prometido no pior momento possível).
-- **Movimentos fracos:** uma cobra passa por baixo da mesa; todos os geradores falham por um segundo; Ápia sorri e não responde.
+- Espectros (Ápia): Ferir ou Incapacitar 4 · Convencer ou Negociar 3 · Enganar 5
+- Customizado — Apagão: Ápia apaga as luzes de um quarteirão inteiro. Todos ganham *no-escuro-2*, exceto a Cobra-Noite.
+- Duros: Veneno lento (*envenenado-3*, que sobe um nível por cena sem tratamento); Cobrar a dívida (exige o favor prometido no pior momento possível).
+- Suaves: uma cobra passa por baixo da mesa; todos os geradores falham por um segundo; Ápia sorri e não responde.
 
 ### O Labirinto de Dédalo (Perigo de ambiente)
 
-| Espectro | Nível |
-| --- | --- |
-| ATRAVESSAR | 3 |
-
-- **Movimentos fortes:** Os corredores mudam (perdido-2); Separar a galera (um personagem fica sozinho numa ala distante).
-- **Movimentos fracos:** um eco repete a fala de alguém; uma vitrine reflete Ian voando.
+- Espectros: Atravessar 3
+- Duros: Os corredores mudam (*perdido-2*); Separar a galera (um personagem fica sozinho numa ala distante).
+- Suaves: um eco repete a fala de alguém; uma vitrine reflete Ian voando.
 
 ### Heliópolis Energia (Perigo institucional)
 
 Use entre as cenas, como pressão.
 
-- **Movimentos fortes:** Processo (uma advogada da empresa, perfil **Advogada Particular**, congela um aliado ou prova); Corte de energia (o esconderijo da galera fica sem luz e sem internet); Imprensa comprada (a galera vira suspeita na TV).
+- Duros: Processo (uma advogada da empresa, perfil **Advogada Particular**, congela um aliado ou prova); Corte de energia (o esconderijo da galera fica sem luz e sem internet); Imprensa comprada (a galera vira suspeita na TV).
 
 ## Epílogo e ganchos para a série
 
@@ -759,11 +747,11 @@ Ao fim da Assembleia, Hugo Corvino fecha o caderninho, toca a aba do chapéu par
 
 **Consequências conforme o caminho:**
 
-- **Dédalo:** se foi protegido, ele constrói algo para a galera (um rótulo de equipamento ou um esconderijo no labirinto). Se foi capturado, vira o próximo resgate.
+- **Dédalo:** se foi protegido, ele constrói algo para a galera (um rótulo de equipamento ou um esconderijo no labirinto).
 - **Enkidu:** inocentada, volta à delegacia com o lugar de Teles; ou segue foragida, agora como vigilante.
 - **O lugar vazio do sol:** Seth assume a Heliópolis (um Rá pior e mais esperto), Isadora vira o poder por trás do trono, ou a empresa se divide e a Cidade enfrenta apagões.
-- **A Cobra-Noite:** se ajudou, cresce e cobra o favor no próximo caso.
-- **Lokken:** se ajudou, lembra a galera do “favor sem nome” na hora menos conveniente.
+- **A Cobra-Noite:** se ajudou, cresce e cobra o favor mais adiante na campanha (ver Último Lugar à Mesa).
+- **Laufer:** se ajudou, lembra a galera do “favor sem nome” na hora menos conveniente.
 
 **Ganchos para casos futuros:**
 
@@ -794,11 +782,11 @@ Cada conclusão importante tem pelo menos três Dicas, em locais diferentes. Se 
 | Ian queria entrar num clube acima da Cidade | Cobertura (diário) · Asas Ltda. (e-mails) · Clube Meia-Noite · Galerias Creta |
 | Ray o desafiou e estava no Sky Deck | Hotel (lista de convidados) · Asas Ltda. (“Voe até mim”) · Cobertura (cartão) · Clube (foto) |
 | Dédalo está nas Galerias Creta | Asas Ltda. (Valentina) · Cobertura (diário) · Clube (Ápia) · Avenida (fuga para o metrô antigo) |
-| Ray é o Rá e disparou o feixe | Galerias (caixa-preta e Dimitri) · Clube (foto) · Hotel (garçom) · Lokken (vídeo) |
+| Ray é o Rá e disparou o feixe | Galerias (caixa-preta e Dimitri) · Clube (foto) · Hotel (garçom) · Laufer (vídeo) |
 | O Rá enfraquece à noite, no Duat | Galerias (Dimitri) · Torre Heliópolis (agenda) · Ápia · Isadora |
 | A Mesa Alta descarta quem vira fraqueza | Dimitri · Ápia · Hugo Corvino · os três traidores |
 
-### Condições prontas
+### Status prontos
 
 queimado-3 · queimado-4 · ofuscado-2 · perdido-2 · no-escuro-2 · envenenado-3 · feridas-3 · procurado-3 · afastada-3
 
@@ -824,8 +812,12 @@ Poderes de investigação podem pular etapas. Isso é bom: deixe funcionar, mas 
 - Para manter o mesmo rosto em várias cenas (Ray, Leona, Enkidu), gere o retrato primeiro e use-o como referência de personagem nas cenas seguintes.
 - A Detetive Enkidu não tem prompt: use a arte oficial do folio do Starter Box.
 
-### Pontos para você revisar
+## Créditos
 
-- Os nomes mundanos (Ian Caruso, Ray Sólaris, Leona Sekh, Ápia Nox e os outros) e os nomes de lugares são sugestões minhas.
-- O Relógio do Eclipse é uma regra nova e opcional. Sem ela, decida o julgamento da Mesa Alta pela narrativa.
-- Anote as páginas dos perfis genéricos do capítulo 3 do Guia da MC ao lado de cada Perigo mundano.
+Texto e criação: Pedro Tostes. City of Mist é uma marca da Son of Oak Game Studio. Este é um material independente, sem afiliação com a Son of Oak.
+
+## Contracapa
+
+Um bilionário cai em chamas diante de cem testemunhas que não lembram de nada. Uma detetive teimosa vê no caso a ponta de uma rede que manda na Cidade. E, no alto da torre mais brilhante, um sol que não aceita ser ofuscado.
+
+*Um caso de City of Mist em três sessões.*

@@ -116,20 +116,20 @@ ACTORS = [
            ("soft", "Marca de garra", "Deixa um sinal de que esteve ali: marcas de garra na porta.", True)]),
     actor("escaravelhos", "Escaravelhos — Segurança da Heliópolis", "adv", "escaravelhos", None, "", "Segurança de Elite",
           "Ternos claros, broche de escaravelho dourado.",
-          P("Coletivo. Baseado no perfil genérico <strong>Segurança de Elite</strong> do Guia da MC (cap. 3): ajuste os espectros aos do livro."),
+          P("Coletivo. Baseado no perfil genérico <strong>Segurança de Elite</strong> do Guia do MC (cap. 3): ajuste os espectros aos do livro."),
           [("Ferir ou Incapacitar", 3), ("Convencer ou Subornar", 3), ("Despistar", 2)],
           [("hard", "Golpe treinado", "Imobilizam ou espancam: [ferido-2] ou [imobilizado-2]."),
            ("hard", "Limpar a cena", "Somem com uma prova antes de a galera alcançá-la."),
            ("soft", "Rádio", "Um deles fala baixo no rádio: reforços a caminho.", True)], collective=2),
     actor("tiras", "Tiras do Capitão Teles", "adv", "tiras", None, "", "Polícia comprada",
           "Policiais que arquivam casos para quem paga.",
-          P("Coletivo. Baseado no perfil genérico <strong>Tiras / Seguranças</strong> do Guia da MC (cap. 3)."),
+          P("Coletivo. Baseado no perfil genérico <strong>Tiras / Seguranças</strong> do Guia do MC (cap. 3)."),
           [("Ferir ou Incapacitar", 2), ("Convencer", 2)],
           [("hard", "Algemas", "[detido-3]."), ("soft", "Circulando", "“Circulando, gente. Acidente.”", True)],
           collective=2),
     actor("teles", "Capitão Ambrósio Teles", "adv", "capitao-teles", "capitao-teles", "", "Capitão de polícia",
           "Chefe de Enkidu. Covarde, não cruel.",
-          P("Arquiva casos para a Heliópolis. Perfil <strong>Detetive</strong> do Guia da MC, com Convencer baixo: é fácil de pressionar.",
+          P("Arquiva casos para a Heliópolis. Perfil <strong>Detetive</strong> do Guia do MC, com Convencer baixo: é fácil de pressionar.",
             "<em>“Eu só arquivo! Eles mandam a pasta, eu fecho a pasta.”</em>"),
           [("Convencer ou Intimidar", 2), ("Ferir ou Incapacitar", 2)],
           [("hard", "Arquivar", "Fecha um local da investigação com uma ordem judicial."),
@@ -147,7 +147,7 @@ ACTORS = [
            ("soft", "Sorriso", "$name sorri e não responde.", True)], disposition=0),
     actor("brutamontes", "Brutamontes da Cobra-Noite", "adv", "brutamontes", None, "", "Capangas",
           "Os punhos da Rainha da Meia-Noite.",
-          P("Coletivo. Baseado no perfil genérico <strong>Brutamontes</strong> do Guia da MC (cap. 3)."),
+          P("Coletivo. Baseado no perfil genérico <strong>Brutamontes</strong> do Guia do MC (cap. 3)."),
           [("Ferir ou Incapacitar", 3), ("Intimidar", 2)],
           [("hard", "Pancadaria", "[ferido-3]."), ("soft", "Estalar os dedos", "Estalam os dedos e fecham a porta.", True)],
           collective=2),
@@ -177,7 +177,7 @@ NPCS = [
     ("seth", "Seth Desmond — Set", "seth-desmond", "seth-desmond", "Set", "Vice-presidente da Heliópolis",
      "Quer o trono do Rá. Oferece crachás, plantas e acesso à Barca e à Assembleia. Vai trair a galera logo depois.",
      "<em>“Eu não quero que vocês confiem em mim. Quero que vocês precisem de mim.”</em>"),
-    ("lokken", "Lucas Lokken — Loki", "lucas-lokken", "lucas-lokken", "Loki", "Socialite",
+    ("lokken", "Lucas Laufer — Loki", "lucas-laufer", "lucas-laufer", "Loki", "Socialite",
      "Filmou a queda. Ajuda por diversão e cobra um favor sem nome.", "<em>“Que tipo de convidado não filma um homem pegando fogo?”</em>"),
     ("isadora", "Isadora Iset — Ísis", "isadora-iset", "isadora-iset", "Ísis", "Curadora do Museu de Antiguidades",
      "Conhece o Nome Secreto do Rá e o troca pelo direito de guardar o papiro.", "<em>“Um nome é uma chave. Eu empresto a chave. A porta continua minha.”</em>"),
@@ -185,7 +185,7 @@ NPCS = [
      "Só observa e anota. Gancho de Odin para a série.", "<em>“Não me peçam ajuda. Me deem algo para anotar.”</em>"),
     ("luisa", "Dra. Luísa Prado", "luisa", None, "", "Legista", "Honesta e assustada. Viu as queimaduras e a cera.",
      "<em>“Isso aqui não é queimadura de fio. É de forno.”</em>"),
-    ("nico", "Nico, o olheiro", "nico", None, "", "Olheiro da Cobra-Noite", "Tirou a foto do feixe. Sabe demais e foge de todos.",
+    ("nico", "Tito, o olheiro", "tito", None, "", "Olheiro da Cobra-Noite", "Tirou a foto do feixe. Sabe demais e foge de todos.",
      "<em>“Aí o céu acendeu e eu apertei o botão.”</em>"),
     ("valentina", "Valentina Rocha", "valentina", None, "", "Sócia da Asas Ltda.", "Sabe dos e-mails para a Heliópolis e teme pela empresa.",
      "<em>“O Ian bebia água com gás antes de voar. Sempre.”</em>"),
@@ -260,19 +260,19 @@ def T(skey, i, akey, x, y, s, grid, hidden=False):
 
 
 SCENES = []
-AMB = [("capa", "00 Capa", "capa-do-caso", 1792, 2688, ""),
-       ("crime", "01 Avenida Zênite — Cena do crime", "cena-do-crime-na-avenida-zenite", 2944, 1648, "rain"),
-       ("necro", "02 Necrotério", "necroterio", 2944, 1648, ""),
-       ("terraco-amb", "03 Hotel Zênite — Terraço", "terraco-do-hotel-zenite", 2944, 1648, ""),
-       ("hangar", "04 Asas Ltda. — Hangar", "hangar-da-asas-ltda", 2944, 1648, ""),
-       ("cobertura", "05 Cobertura de Ian", "cobertura-de-ian", 2944, 1648, ""),
-       ("galerias", "07 Galerias Creta", "galerias-creta", 2944, 1648, ""),
-       ("torre", "08 Torre da Heliópolis", "torre-da-heliopolis", 1792, 2688, "rain"),
-       ("enkidu", "09 A queda de Enkidu", "a-queda-de-enkidu", 2960, 1648, "rain"),
-       ("museu", "10 Museu de Antiguidades — Sala egípcia", "sala-egipcia-do-museu", 2944, 1648, ""),
-       ("duat", "11 O Duat", "o-duat", 2944, 1648, ""),
-       ("alvorada", "12 Assembleia da Alvorada", "assembleia-da-alvorada", 2944, 1648, ""),
-       ("epilogo", "13 Epílogo", "epilogo", 2944, 1648, ""),
+AMB = [("capa", "0.1 Capa", "capa-do-caso", 1792, 2688, ""),
+       ("crime", "1.1 Avenida Zênite — Cena do crime", "cena-do-crime-na-avenida-zenite", 2944, 1648, "rain"),
+       ("necro", "1.2 Necrotério", "necroterio", 2944, 1648, ""),
+       ("terraco-amb", "1.3 Hotel Zênite — Terraço", "terraco-do-hotel-zenite", 2944, 1648, ""),
+       ("hangar", "1.4 Asas Ltda. — Hangar", "hangar-da-asas-ltda", 2944, 1648, ""),
+       ("cobertura", "1.5 Cobertura de Ian", "cobertura-de-ian", 2944, 1648, ""),
+       ("galerias", "2.1 Galerias Creta", "galerias-creta", 2944, 1648, ""),
+       ("torre", "2.2 Torre da Heliópolis", "torre-da-heliopolis", 1792, 2688, "rain"),
+       ("enkidu", "2.4 A queda de Enkidu", "a-queda-de-enkidu", 2960, 1648, "rain"),
+       ("museu", "3.1 Museu de Antiguidades — Sala egípcia", "sala-egipcia-do-museu", 2944, 1648, ""),
+       ("duat", "3.2 O Duat", "o-duat", 2944, 1648, ""),
+       ("alvorada", "3.3 Assembleia da Alvorada", "assembleia-da-alvorada", 2944, 1648, ""),
+       ("epilogo", "3.4 Epílogo", "epilogo", 2944, 1648, ""),
        ("contracapa", "Fim — Contracapa", "contracapa", 1792, 2688, "")]
 for i, (k, n, img, w, h, wx) in enumerate(AMB):
     SCENES.append(scene(k, n, "amb", f"{MOD}/assets/asas-de-cera/cenas/{img}.webp", w, h, weather=wx, sort=i * 10))
@@ -280,7 +280,7 @@ for i, (k, n, img, w, h, wx) in enumerate(AMB):
 # Terraço do Hotel Zênite (4096x2737) — exibição 1200 -> fator 3.4133
 s = 4096 / 1200
 k = "map-terraco"
-SCENES.append(scene(k, "03 Terraço do Hotel Zênite", "map", f"{MOD}/assets/asas-de-cera/mapas/terraco-do-hotel-zenite.webp", 4096, 2737,
+SCENES.append(scene(k, "1.3 Terraço do Hotel Zênite", "map", f"{MOD}/assets/asas-de-cera/mapas/terraco-do-hotel-zenite.webp", 4096, 2737,
     grid=150, battle=True, darkness=0.55, sort=10,
     walls=walls(k, s, [
         ("glass", [(40, 40), (970, 40)]), ("glass", [(40, 40), (40, 745)]), ("glass", [(40, 745), (1165, 745)]),
@@ -298,7 +298,7 @@ SCENES.append(scene(k, "03 Terraço do Hotel Zênite", "map", f"{MOD}/assets/asa
 # Clube Meia-Noite (2560x1440)
 s = 2560 / 1200
 k = "map-clube"
-SCENES.append(scene(k, "06 Clube Meia-Noite", "map", f"{MOD}/assets/asas-de-cera/mapas/clube-meia-noite.webp", 2560, 1440,
+SCENES.append(scene(k, "1.6 Clube Meia-Noite", "map", f"{MOD}/assets/asas-de-cera/mapas/clube-meia-noite.webp", 2560, 1440,
     grid=110, battle=True, darkness=0.7, sort=20,
     walls=walls(k, s, [
         ("wall", [(15, 15), (855, 15)]), ("wall", [(15, 15), (15, 590), (575, 590)]),
@@ -319,7 +319,7 @@ SCENES.append(scene(k, "06 Clube Meia-Noite", "map", f"{MOD}/assets/asas-de-cera
 
 # Oficina escondida de Dédalo (2560x1440)
 k = "map-oficina"
-SCENES.append(scene(k, "07 Oficina escondida de Dédalo", "map", f"{MOD}/assets/asas-de-cera/mapas/oficina-escondida-de-dedalo.webp", 2560, 1440,
+SCENES.append(scene(k, "2.1 Oficina escondida de Dédalo", "map", f"{MOD}/assets/asas-de-cera/mapas/oficina-escondida-de-dedalo.webp", 2560, 1440,
     grid=100, battle=True, darkness=0.65, sort=30,
     walls=walls(k, s, [
         ("wall", [(95, 70), (185, 70)]), ("glass", [(185, 70), (545, 70)]), ("wall", [(545, 70), (555, 70)]),
@@ -340,7 +340,7 @@ SCENES.append(scene(k, "07 Oficina escondida de Dédalo", "map", f"{MOD}/assets/
 
 # A Barca no Duat (2560x1440)
 k = "map-barca"
-SCENES.append(scene(k, "11 A Barca no Duat", "map", f"{MOD}/assets/asas-de-cera/mapas/a-barca-no-duat.webp", 2560, 1440,
+SCENES.append(scene(k, "3.2 A Barca no Duat", "map", f"{MOD}/assets/asas-de-cera/mapas/a-barca-no-duat.webp", 2560, 1440,
     grid=100, battle=True, darkness=0.75, sort=40,
     walls=walls(k, s, [
         ("wall", [(115, 195), (380, 195), (380, 20), (810, 20), (810, 195), (1085, 195)]),
@@ -363,7 +363,7 @@ md = open(os.path.join(ROOT, "src", "asas-de-cera", "caso.md"), encoding="utf-8"
 md = re.sub(r"^# Asas de Cera\n+\*Um caso.*?\*\n+.*?@\w+\n", "", md, flags=re.S)
 md = re.sub(r"\nDetalhes que inventei.*?\n", "\n", md)
 md = re.sub(r"\s*\*\*\\\[revisar\\\]\*\*", "", md)
-md = re.sub(r"\n### Como usar os prompts no Midjourney.*", "\n", md, flags=re.S)
+md = re.sub(r"\n### Como usar os prompts no Midjourney.*?(?=\n## )", "\n", md, flags=re.S)
 md = md.replace(" Todos os retratos usam o mesmo estilo e proporção 2:3, para virar token depois.", "")
 PORTRAITS = set(x[:-5] for x in os.listdir(os.path.join(ROOT, "assets", "asas-de-cera", "retratos")))
 SCENE_BY_IMG = {}
@@ -396,11 +396,13 @@ def bq(m):
     inner = m.group(1)
     txt = re.sub("<.*?>", "", inner).strip()
     cls = "adc-box"
-    for key, c in [("Leia em voz alta", "adc-aloud"), ("Regra", "adc-rule"), ("Dica do MC", "adc-tip"),
+    for key, c in [("Leia em voz alta", "adc-aloud"), ("Post-it", "adc-postit"), ("Regra", "adc-rule"), ("Dica do MC", "adc-tip"),
                    ("Resumo", "adc-summary"), ("Palestrinha", "adc-tip")]:
         if txt.startswith(key):
             cls = c
             break
+    if cls == "adc-postit":
+        inner = re.sub(r"<p><strong>Post-it — Dicas</strong></p>", '<p class="adc-postit-h">Dicas</p>', inner)
     return f'<blockquote class="{cls}">{inner}</blockquote>'
 
 
@@ -420,10 +422,10 @@ for title, key in LINKS.items():
 for prefix, key in [("Detetive Enkidu", "enkidu"), ("Ian Caruso", "ian"), ("Dimitri Daidalos", "dimitri"), ("Ray Sólaris — Rá (", "ray"),
                     ("Leona Sekh — Sekhmet (", "leona"), ("Capitão Ambrósio Teles", "teles"), ("Ápia Nox — Apep", "apia")]:
     html = re.sub(r"(<h3>" + re.escape(prefix) + r"[^<]*</h3>)", lambda m: m.group(1) + f'<p class="adc-cap">@UUID[Actor.{A[key]}]{{Abrir a ficha}}</p>', html, count=1)
-for name, key in [("Seth Desmond", "seth"), ("Lucas Lokken", "lokken"), ("Isadora Iset", "isadora")]:
+for name, key in [("Seth Desmond", "seth"), ("Lucas Laufer", "lokken"), ("Isadora Iset", "isadora")]:
     html = html.replace(f"<strong>{name} — ", f"@UUID[Actor.{A[key]}]{{{name}}} <strong>— ", 1)
 
-OPEN = {"Por trás das cortinas": "torre-da-heliopolis", "Sessão 1": "terraco-do-hotel-zenite",
+OPEN = {"Contracapa": "contracapa", "Por trás das cortinas": "torre-da-heliopolis", "Sessão 1": "terraco-do-hotel-zenite",
         "Sessão 2": "galerias-creta", "Sessão 3": "o-duat", "Epílogo": "epilogo", "Visão geral": "capa-do-caso"}
 chunks = re.split(r"(?=<h2>)", html)
 pages = []
@@ -437,9 +439,9 @@ for ch in chunks:
     if hero:
         body = f'<figure class="adc-hero"><img src="{MOD}/assets/asas-de-cera/cenas/{hero}.webp"></figure>' + body
     pages.append((title, body))
-    if title.startswith("Por trás das cortinas"):
+    if title.startswith("Ganchos"):
         pages.append(("O Iceberg do Caso", f'<figure class="adc-fig"><img src="{MOD}/assets/asas-de-cera/journal/iceberg.webp"></figure>'
-                      '<p>Cada fio vermelho é uma saída: a Dica de um local aponta para o próximo. Quanto mais fundo, mais protegida está a verdade.</p>'))
+                      '<p>Cada fio vermelho é uma saída: a Dica de um local aponta para o próximo. Superfície, Meio e Fundo correspondem às três sessões; quanto mais fundo, mais protegida está a verdade.</p>'))
 
 JID = gid("journal", "guia")
 journal = {

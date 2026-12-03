@@ -97,7 +97,7 @@ Terapeuta discreto das celebridades, sessentão, óculos escuros, cardigã e voz
 
 - "Leia de novo, por favor. Devagar. Está ouvindo? As palavras são dele. A voz, não."
 - "Eu não enxergo telas. Talvez por isso eu tenha sido o único a ver o Nico."
-- "Ele me disse que queria parar de se olhar. Três dias depois, estava morto. Eu não acredito em coincidências. Acredito em profecias mal escutadas."
+- "Ele me disse que queria parar de se olhar. Uma semana depois, estava morto. Eu não acredito em coincidências. Acredito em profecias mal escutadas."
 - (Ao descobrir o cheque) "Fui eu, não fui? Fui eu que ensinei ele a se conhecer."
 
 > **Arte — Dr. Tiago Resende**
@@ -193,7 +193,7 @@ illustration for a tabletop RPG book, noir, suspense, portrait of a young art cu
 
 ### O espelho de obsidiana (objeto de Mythos)
 
-Um disco de obsidiana polida do tamanho de uma mão, que solta uma fumaça fina e fria. Sustenta a persona de Nico em Elisa. Só Portais e despertos o enxergam; para os dormentes, é uma peça decorativa sem graça. Quem olha nele vê o que mais deseja, e por um segundo acredita.
+Um disco de obsidiana polida do tamanho de uma mão, que solta uma fumaça fina e fria. Sustenta a persona de Nico em Elisa. Só Portais e despertos o enxergam; para os dormentes, é uma peça decorativa sem graça. Quem olha nele vê o que mais deseja, e por um segundo acredita. Tezca ganhou o disco de um “amigo de festas” que ele só conhece como L, com um cartão sem nome assinado só com essa letra. Não é o pequeno espelho que ele usa no pescoço.
 
 > **Arte — O espelho de obsidiana**
 
@@ -268,6 +268,8 @@ A galera investiga um "assassinato" e descobre que não houve luta, que o vídeo
 #### 1.2 Hotel Aqua Miragem — a suíte e a piscina
 
 **Clima:** luxo silencioso, cheiro de cloro e flores frescas, a piscina de borda infinita brilhando como se não tivesse fim. **Obstáculo:** o gerente Rafael quer abafar tudo e trata qualquer pergunta como ameaça à reputação do hotel.
+
+O hotel tem duas piscinas. Nico caiu na piscina de borda infinita do terraço, alguns andares abaixo da varanda da suíte. A outra fica no rooftop, andares acima, e é lá que acontece a Sessão 3.
 
 > **Leia em voz alta:** O elevador abre no 31º andar com um silêncio caro. A suíte 3101 ainda tem a fita amarela atravessada na porta, mas alguém já trocou as flores do aparador. A varanda dá direto para o vazio, e lá embaixo a piscina de borda infinita parece derramar água na Cidade inteira. O parapeito de vidro é baixo, baixo demais para quem gosta de se debruçar. Na água, por um instante, vocês têm a impressão de ver um rosto boiando de olhos abertos. Quando piscam, é só o reflexo das luzes.
 
@@ -541,7 +543,7 @@ illustrated top-down orthographic battlemap for a tabletop RPG, camera directly 
 
 ## Sessão 3 — Tóxcatl
 
-A galera encara Tezca, junta as provas da obra forjada e disputa a narrativa no lançamento da *Espelho*, no rooftop do Aqua Miragem, sobre a mesma piscina onde Nico morreu.
+A galera encara Tezca, junta as provas da obra forjada e disputa a narrativa no lançamento da *Espelho*, no rooftop do Aqua Miragem, andares acima da piscina onde Nico morreu.
 
 ### Camada 3 — "O espelho não mostra. Ele é visto."
 
@@ -559,6 +561,7 @@ A galera encara Tezca, junta as provas da obra forjada e disputa a narrativa no 
 - **Tezca:** "Vocês querem a verdade. Eu entendo. Mas me digam: qual verdade vocês querem que o público veja?"
 - **Tezca (olhando um PJ nos olhos):** "Todo mundo tem um desejo escrito no rosto. O seu é bem bonito, sabia?"
 - **Clara, a curadora (em voz baixa):** "O conceito era outro. Mudou na semana em que ele morreu."
+- **Tezca (se perguntado sobre o disco):** "Presente de um amigo de festas. Eu só o conheço como L. Ele adora dar o presente certo."
 
 > **Post-it — Dicas**
 >
@@ -567,6 +570,7 @@ A galera encara Tezca, junta as provas da obra forjada e disputa a narrativa no 
 > - Rascunhos da *Espelho* com data de dois meses antes da morte de Nico (**prova 3**).
 > - A curadora está desconfortável e solta que o conceito mudou de última hora.
 > - Tezca usa Gentileza envenenada: oferece a um PJ exatamente o que ele deseja.
+> - Numa gaveta do escritório de Tezca, o cartão que veio com o disco de obsidiana: sem nome, assinado só com um L (rastro para campanhas; ver o Apêndice).
 
 **Saídas:** os arquivos de Tirésias, a curadora em fuga, a montagem.
 
@@ -622,7 +626,7 @@ illustration for a tabletop RPG book, noir, suspense, pristine white contemporar
 
 **Clima:** rooftop do Aqua Miragem à noite, andaimes, cabos, telão gigante coberto por uma lona preta, a piscina de borda infinita iluminada por baixo. **Obstáculo:** a Segurança da exposição em versão pesada (Perigo de combate). Tezca não pode deixar nada vazar.
 
-> **Leia em voz alta:** O rooftop do Aqua Miragem parece um palco antes do show. Andaimes, caixas de som, cabos grossos correndo pelo chão até uma sala técnica de vidro fumê. No fundo, um telão do tamanho de um prédio pequeno está coberto por uma lona preta, que estala ao vento. Logo abaixo, a piscina de borda infinita brilha, iluminada por dentro, exatamente onde Nico caiu. Seguranças de preto circulam em duplas, com pontos no ouvido. Cada um que passa olha primeiro para a piscina, depois para as sombras.
+> **Leia em voz alta:** O rooftop do Aqua Miragem parece um palco antes do show. Andaimes, caixas de som, cabos grossos correndo pelo chão até uma sala técnica de vidro fumê. No fundo, um telão do tamanho de um prédio pequeno está coberto por uma lona preta, que estala ao vento. A piscina do rooftop brilha, iluminada por dentro. Quem se debruça no parapeito vê, andares abaixo, a outra piscina, aquela onde Nico caiu. Seguranças de preto circulam em duplas, com pontos no ouvido. Cada um que passa olha primeiro para a piscina, depois para as sombras.
 
 **Falas:**
 
@@ -913,6 +917,17 @@ Tezca quer um lugar na Mesa Alta. A *Espelho* não é só a busca dele por devo�
 - Tirésias também atendeu o Portal de Ícaro, e conhece os dois lados da Mesa sem saber.
 - A Galeria Quinto Sol recebeu financiamento de uma empresa ligada ao Portal de Rá.
 - Um PJ do *Asas de Cera* recebe o convite da *Espelho* por indicação de alguém da Mesa, que quer ver como os PJs reagem.
+- **O rastro de Laufer:** o “amigo de festas” que Tezca só conhece como L é Lucas Laufer, o socialite do *Asas de Cera*. Ele deu o disco de obsidiana a Tezca de propósito, para ter um candidato de fora forçando a porta da Mesa. O cartão assinado com um L paga essa pista em *Último Lugar à Mesa*.
+
+## Créditos
+
+Texto e criação: Pedro Tostes. City of Mist é uma marca da Son of Oak Game Studio. Este é um material independente, sem afiliação com a Son of Oak.
+
+## Contracapa
+
+Nico Valença tinha dois milhões de seguidores e nenhum espelho em casa. Três dias depois de cair na piscina de borda infinita do Hotel Aqua Miragem, ele faz uma live. Um terapeuta que nunca teve celular diz que aquela não é a voz dele. E, num rooftop da Cidade, alguém prepara a obra de arte do ano.
+
+*Um caso de City of Mist em três sessões, que transpõe o mito de Narciso e Eco para a cultura dos influencers.*
 
 > **Arte — Contracapa do documento (última página)**
 

@@ -101,7 +101,7 @@ ACTORS = [
           [("Desmascarado (diante da cidade)", 5), ("Suspeita (relógio do Natan)", 4), ("Ferir ou Incapacitar", 3)],
           [("custom", "Mártir", "Sempre que um personagem fere ou ataca $name em público sem provas, a multidão o protege e ele ganha [herói-da-enchente] no mesmo nível."),
            ("hard", "Virar a cidade", "Na TV, $name pede calma e aponta os PJs como oportunistas: [desacreditado-2]."),
-           ("hard", "Um telefonema", "$name liga para o reitor: a Enkidou é afastada do caso."),
+           ("hard", "Um telefonema", "$name liga para o reitor: a Enkidu é afastada do caso."),
            ("hard", "Antecipar o fechamento", "As portas do Residencial fecham um dia antes."),
            ("soft", "O nome do mito", "$name diz em voz alta o nome do mito por trás de um PJ.", True),
            ("soft", "Uma vaga na arca", "$name oferece abrigo a um PJ, se houver um par.", True)]),
@@ -170,7 +170,7 @@ NPCS = [
     ("pietra", "Pietra — Pirra", "pietra", "pietra", "Pirra (despertando)", "Enfermeira do posto e da clínica",
      "A ponte. Escondida num bairro que alaga, caçada pela Frida. Sabe o caminho do subsolo. Relógio de atitude: aliada → instável → ameaça.",
      "<em>“Se ninguém cuidar deles, quem vai?”</em>"),
-    ("enkidou", "Detetive Enkidou", "enkidou", None, "", "Detetive responsável pelo caso",
+    ("enkidou", "Detetive Enkidu", "enkidou", None, "", "Detetive responsável pelo caso",
      "Viu a banheira, sabe que não foi acidente e foi mandada arquivar. Não pode registrar Mythos como prova.",
      "<em>“Torneira fechada. Banheira cheia. Água de rio. Me explica.”</em>"),
     ("otavio", "Otávio Brandt", "otavio", None, "", "Editor do jornal",
@@ -463,7 +463,7 @@ def actor_link(key, label="Abrir a ficha"):
 
 
 for prefix, key in [("Elias Lil", "elias"), ("Madame Jade", "jade"), ("Prof. Dr. Natan Arcanjo", "natan"),
-                    ("Dra. Frida Vanir", "frida"), ("Pietra", "pietra"), ("Detetive Enkidou", "enkidou")]:
+                    ("Dra. Frida Vanir", "frida"), ("Pietra", "pietra"), ("Detetive Enkidu", "enkidou")]:
     html = re.sub(r"(<h3>" + re.escape(prefix) + r"[^<]*</h3>)", lambda m: m.group(1) + actor_link(key), html, count=1)
 html = html.replace("<h3>Figurantes</h3>", "<h3>Figurantes</h3>" + "".join(
     f'<p class="adc-cap">@UUID[Actor.{A[k_]}]{{{n_}}}</p>' for k_, n_ in
