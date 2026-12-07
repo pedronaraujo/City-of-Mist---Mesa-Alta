@@ -45,6 +45,14 @@ A Cidade queima aos pedaços, e cada fogo escolhe o que come. Um contador morreu
 - 7 Perigos com espectros, travas e movimentos, 6 NPCs e tokens já posicionados (adversários ocultos). Na Subestação Leste, as luzes começam ocultas por causa do apagão: revele quando a luz voltar.
 - Apêndice para ligar o caso aos outros casos da Mesa Alta, com o rastro de Lucas Laufer.
 
+### Último Lugar à Mesa
+
+O homem mais rico da Cidade morreu na própria banheira. Os deuses que dividem a Cidade dizem que foi assassinato, e cada um tem a prova contra o outro. No alto da torre mais alta, uma cadeira ficou vazia: a Lei quer ocupá-la, e quem está acima da Lei também. O caso que encerra a campanha da Mesa Alta.
+
+- Guia do MC em journal (10 páginas, com o iceberg do caso e a ficha Como está a sua Mesa), 18 cenas de ambientação e 7 battlemaps com paredes, portas e luzes (a cobertura de Plaut, o tribunal, os quatro andares da torre e o salão da Mesa Alta).
+- 13 Perigos com espectros, travas e movimentos, 13 NPCs e tokens já posicionados (adversários ocultos). Os NPCs que voltam dos outros casos usam os retratos e tokens desses casos.
+- No andar técnico, Seth, Ray e Leona estão todos posicionados e ocultos: revele só quem a sua Mesa tiver (ver Como está a sua Mesa).
+
 ## Instalação
 
 No Foundry: *Add-on Modules → Install Module* e cole o manifesto:
@@ -74,6 +82,9 @@ python3 tools/build_a_casa_sempre_ganha.py        # src/packs/a-casa-sempre-ganh
 python3 tools/prep_fogo_trocado.py "<pasta com as artes>"  # artes de Fogo Trocado -> assets/
 python3 tools/tokens_fogo_trocado.py              # tokens redondos (Fogo Trocado)
 python3 tools/build_fogo_trocado.py               # src/packs/fogo-trocado a partir de src/fogo-trocado/caso.md
+python3 tools/prep_ultimo_lugar.py "<pasta Imagens>"  # artes de Último Lugar à Mesa -> assets/
+python3 tools/tokens_ultimo_lugar.py              # tokens redondos (Último Lugar à Mesa)
+python3 tools/build_ultimo_lugar_a_mesa.py        # src/packs/ultimo-lugar-a-mesa a partir de src/ultimo-lugar-a-mesa/caso.md
 python3 tools/preview.py reflexos-no-espelho      # confere paredes, luzes e tokens dos battlemaps
 node tools/pack.mjs                               # compila os compêndios LevelDB em packs/
 # depois gere dist/mesa-alta.zip com module.json, README.md, styles, assets e packs

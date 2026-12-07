@@ -1,8 +1,8 @@
 {
   "id": "mesa-alta",
   "title": "City of Mist — Mesa Alta",
-  "description": "Várias aventuras de City of Mist ao redor da lore da Mesa Alta, o clube secreto de deuses que manda na Cidade. Cada caso vem num compêndio próprio e é importado separadamente, com Guia do MC em journal, cenas de ambientação, battlemaps com paredes e luzes, Perigos com ficha e tokens já posicionados. Inclui: Asas de Cera, Reflexos no Espelho, O Som da Chuva, A Casa Sempre Ganha e Fogo Trocado.",
-  "version": "2.3.5",
+  "description": "Várias aventuras de City of Mist ao redor da lore da Mesa Alta, o clube secreto de deuses que manda na Cidade. Cada caso vem num compêndio próprio e é importado separadamente, com Guia do MC em journal, cenas de ambientação, battlemaps com paredes e luzes, Perigos com ficha e tokens já posicionados. Inclui: Asas de Cera, Reflexos no Espelho, O Som da Chuva, A Casa Sempre Ganha, Fogo Trocado e Último Lugar à Mesa, o caso que encerra a campanha.",
+  "version": "2.4.0",
   "authors": [
     {
       "name": "Pedro Tostes",
@@ -92,6 +92,19 @@
       },
       "flags": {},
       "banner": "modules/mesa-alta/assets/fogo-trocado/banner.webp"
+    },
+    {
+      "name": "ultimo-lugar-a-mesa",
+      "label": "Último Lugar à Mesa (Aventura)",
+      "path": "packs/ultimo-lugar-a-mesa",
+      "type": "Adventure",
+      "system": "city-of-mist",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "banner": "modules/mesa-alta/assets/ultimo-lugar-a-mesa/banner.webp"
     }
   ],
   "packFolders": [
@@ -103,7 +116,8 @@
         "reflexos-no-espelho",
         "o-som-da-chuva",
         "a-casa-sempre-ganha",
-        "fogo-trocado"
+        "fogo-trocado",
+        "ultimo-lugar-a-mesa"
       ],
       "folders": []
     }
