@@ -364,6 +364,7 @@ md = re.sub(r"^# Asas de Cera\n+\*Um caso.*?\*\n+.*?@\w+\n", "", md, flags=re.S)
 md = re.sub(r"\nDetalhes que inventei.*?\n", "\n", md)
 md = re.sub(r"\s*\*\*\\\[revisar\\\]\*\*", "", md)
 md = re.sub(r"\n### Como usar os prompts no Midjourney.*?(?=\n## )", "\n", md, flags=re.S)
+md = md.split("\n## Créditos")[0]
 md = md.replace(" Todos os retratos usam o mesmo estilo e proporção 2:3, para virar token depois.", "")
 PORTRAITS = set(x[:-5] for x in os.listdir(os.path.join(ROOT, "assets", "asas-de-cera", "retratos")))
 SCENE_BY_IMG = {}
@@ -425,7 +426,7 @@ for prefix, key in [("Detetive Enkidu", "enkidu"), ("Ian Caruso", "ian"), ("Dimi
 for name, key in [("Seth Desmond", "seth"), ("Lucas Laufer", "lokken"), ("Isadora Iset", "isadora")]:
     html = html.replace(f"<strong>{name} — ", f"@UUID[Actor.{A[key]}]{{{name}}} <strong>— ", 1)
 
-OPEN = {"Contracapa": "contracapa", "Por trás das cortinas": "torre-da-heliopolis", "Sessão 1": "terraco-do-hotel-zenite",
+OPEN = {"Por trás das cortinas": "torre-da-heliopolis", "Sessão 1": "terraco-do-hotel-zenite",
         "Sessão 2": "galerias-creta", "Sessão 3": "o-duat", "Epílogo": "epilogo", "Visão geral": "capa-do-caso"}
 chunks = re.split(r"(?=<h2>)", html)
 pages = []
